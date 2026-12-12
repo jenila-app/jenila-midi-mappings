@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.digital-jockey-2-ce",
+  "manufacturer": "Reloop",
+  "model": "Digital Jockey 2 CE",
+  "portNames": [
+    "Reloop Digital Jockey 2",
+    "Digital Jockey 2 CE"
+  ],
+  "deckCount": 2,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Reloop Digital Jockey 2 CE Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.sync",
+      "fig": "C1",
+      "label": "SYNC (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 61
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C2",
+      "label": "SYNC (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "browser.load",
+      "fig": "C3",
+      "label": "LOAD (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 79
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C4",
+      "label": "TRIM (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 62
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C5",
+      "label": "EQ HIGH (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 63
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C6",
+      "label": "EQ MID (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 64
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C7",
+      "label": "EQ LOW (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 65
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C8",
+      "label": "CH FADER (Deck 2)",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "browser.load",
+      "fig": "C9",
+      "label": "LOAD (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 19
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C10",
+      "label": "TRIM (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C11",
+      "label": "EQ HIGH (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C12",
+      "label": "EQ MID (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C13",
+      "label": "EQ LOW (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C14",
+      "label": "CH FADER (Deck 1)",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.headphonesMix",
+      "fig": "C15",
+      "label": "HEADPHONES MIX",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 17
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "C16",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 18
+      },
+      "page": 1
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for Reloop Digital Jockey 2 CE."
+    }
+  },
+  "mapping": {
+    "id": "reloop-digital-jockey-2-ce",
+    "name": "Digital Jockey 2 CE",
+    "profileId": "factory.reloop-digital-jockey-2-ce",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 2,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "deck.sync",
+        "scope": "deckB",
+        "action": "transport.sync",
+        "deck": 2
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckA",
+        "action": "transport.sync",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckB",
+        "action": "mixer.trim",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckB",
+        "action": "mixer.eqHigh",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckB",
+        "action": "mixer.eqMid",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckB",
+        "action": "mixer.eqLow",
+        "deck": 2
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckB",
+        "action": "mixer.channelVolume",
+        "deck": 2
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckA",
+        "action": "mixer.trim",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckA",
+        "action": "mixer.eqHigh",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckA",
+        "action": "mixer.eqMid",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckA",
+        "action": "mixer.eqLow",
+        "deck": 1
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckA",
+        "action": "mixer.channelVolume",
+        "deck": 1
+      },
+      {
+        "control": "mixer.headphonesMix",
+        "scope": "mixer",
+        "action": "cueMix"
+      },
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      }
+    ]
+  }
+}

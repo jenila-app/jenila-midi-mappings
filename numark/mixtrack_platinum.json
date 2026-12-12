@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "id": "numark.mixtrack-platinum",
+  "manufacturer": "Numark",
+  "model": "Mixtrack Platinum",
+  "portNames": [
+    "Mixtrack Platinum",
+    "Numark Mixtrack Platinum"
+  ],
+  "deckCount": 4,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Numark Mixtrack Platinum Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.jog.touch",
+      "fig": "C1",
+      "label": "JOG TOUCH (Deck 1)",
+      "gesture": "touch",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C2",
+      "label": "JOG TOUCH (Deck 2)",
+      "gesture": "touch",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C3",
+      "label": "JOG TOUCH (Deck 3)",
+      "gesture": "touch",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C4",
+      "label": "JOG TOUCH (Deck 4)",
+      "gesture": "touch",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "C5",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": 16,
+      "message": {
+        "type": "cc",
+        "number": 8
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.headphonesMix",
+      "fig": "C6",
+      "label": "HEADPHONES MIX",
+      "gesture": "rotate",
+      "channel": 16,
+      "message": {
+        "type": "cc",
+        "number": 13
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C7",
+      "label": "CH FADER (Deck 1)",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C8",
+      "label": "CH FADER (Deck 2)",
+      "gesture": "slide",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C9",
+      "label": "CH FADER (Deck 3)",
+      "gesture": "slide",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C10",
+      "label": "CH FADER (Deck 4)",
+      "gesture": "slide",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 4
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for Numark Mixtrack Platinum."
+    }
+  },
+  "mapping": {
+    "id": "numark-mixtrack-platinum",
+    "name": "Mixtrack Platinum",
+    "profileId": "factory.numark-mixtrack-platinum",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 4,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckA",
+        "action": "transport.jogTouch",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckB",
+        "action": "transport.jogTouch",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckC",
+        "action": "transport.jogTouch",
+        "deck": 3,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckD",
+        "action": "transport.jogTouch",
+        "deck": 4,
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      },
+      {
+        "control": "mixer.headphonesMix",
+        "scope": "mixer",
+        "action": "cueMix"
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckA",
+        "action": "mixer.channelVolume",
+        "deck": 1
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckB",
+        "action": "mixer.channelVolume",
+        "deck": 2
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckC",
+        "action": "mixer.channelVolume",
+        "deck": 3
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckD",
+        "action": "mixer.channelVolume",
+        "deck": 4
+      }
+    ]
+  }
+}

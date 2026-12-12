@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "id": "numark.v7",
+  "manufacturer": "Numark",
+  "model": "V7",
+  "portNames": [
+    "Numark V7",
+    "V7"
+  ],
+  "deckCount": 2,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Numark V7 Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.cue",
+      "fig": "C1",
+      "label": "CUE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C2",
+      "label": "SYNC (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 15
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C3",
+      "label": "CUE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 49
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C4",
+      "label": "SYNC (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 48
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C5",
+      "label": "KEY LOCK (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 27
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C6",
+      "label": "KEY LOCK (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 60
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "browser.rotate",
+      "fig": "C7",
+      "label": "BROWSE",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "relative",
+        "number": 68,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.select",
+      "fig": "C8",
+      "label": "BROWSE PUSH",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "fig": "C9",
+      "label": "LOAD (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 12
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "browser.load",
+      "fig": "C10",
+      "label": "LOAD (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 14
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C11",
+      "label": "AUTO LOOP (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 36
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C12",
+      "label": "AUTO LOOP (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 69
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C13",
+      "label": "LOOP HALVE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 34
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C14",
+      "label": "LOOP DOUBLE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 35
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C15",
+      "label": "LOOP HALVE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 67
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C16",
+      "label": "LOOP DOUBLE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 68
+      },
+      "page": 1,
+      "deck": 2
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for Numark V7."
+    }
+  },
+  "mapping": {
+    "id": "numark-v7",
+    "name": "V7",
+    "profileId": "factory.numark-v7",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 2,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "deck.cue",
+        "scope": "deckA",
+        "action": "transport.cue",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckA",
+        "action": "transport.sync",
+        "deck": 1
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckB",
+        "action": "transport.cue",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckB",
+        "action": "transport.sync",
+        "deck": 2
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckA",
+        "action": "transport.keyLock",
+        "deck": 1
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckB",
+        "action": "transport.keyLock",
+        "deck": 2
+      },
+      {
+        "control": "browser.rotate",
+        "scope": "library",
+        "action": "browse"
+      },
+      {
+        "control": "browser.select",
+        "scope": "library",
+        "action": "openOrEnter"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckA",
+        "action": "loop.auto",
+        "deck": 1
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckB",
+        "action": "loop.auto",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckA",
+        "action": "loop.halve",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckA",
+        "action": "loop.double",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckB",
+        "action": "loop.halve",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckB",
+        "action": "loop.double",
+        "deck": 2
+      }
+    ]
+  }
+}

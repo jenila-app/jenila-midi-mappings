@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.cdj-2000",
+  "manufacturer": "Pioneer DJ",
+  "model": "CDJ-2000",
+  "portNames": [
+    "CDJ-2000",
+    "Pioneer CDJ-2000"
+  ],
+  "deckCount": 2,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Pioneer DJ CDJ-2000 Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2
+    ]
+  },
+  "controls": [
+    {
+      "id": "browser.load",
+      "fig": "C1",
+      "label": "LOAD (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 51
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C2",
+      "label": "CUE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C3",
+      "label": "HOT CUE 1 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C4",
+      "label": "HOT CUE 2 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 41
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C5",
+      "label": "HOT CUE 3 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 42
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C6",
+      "label": "HOT CUE 4 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C7",
+      "label": "KEY LOCK (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C8",
+      "label": "LOOP DOUBLE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C9",
+      "label": "LOOP HALVE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 12
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C10",
+      "label": "LOOP IN (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C11",
+      "label": "LOOP OUT (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C12",
+      "label": "PLAY/PAUSE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.tempo",
+      "fig": "C13",
+      "label": "TEMPO (Deck 1)",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 29
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C14",
+      "label": "AUTO LOOP (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "browser.load",
+      "fig": "C15",
+      "label": "LOAD (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 51
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C16",
+      "label": "CUE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C17",
+      "label": "HOT CUE 1 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C18",
+      "label": "HOT CUE 2 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 41
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C19",
+      "label": "HOT CUE 3 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 42
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C20",
+      "label": "HOT CUE 4 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C21",
+      "label": "KEY LOCK (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C22",
+      "label": "LOOP DOUBLE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C23",
+      "label": "LOOP HALVE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 12
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C24",
+      "label": "LOOP IN (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C25",
+      "label": "LOOP OUT (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C26",
+      "label": "PLAY/PAUSE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.tempo",
+      "fig": "C27",
+      "label": "TEMPO (Deck 2)",
+      "gesture": "slide",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 29
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C28",
+      "label": "AUTO LOOP (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for Pioneer DJ CDJ-2000."
+    }
+  },
+  "mapping": {
+    "id": "pioneer-cdj-2000",
+    "name": "CDJ-2000",
+    "profileId": "factory.pioneer-cdj-2000",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 2,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckA",
+        "action": "transport.cue",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckA",
+        "action": "pads.hotCue1",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckA",
+        "action": "pads.hotCue2",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckA",
+        "action": "pads.hotCue3",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckA",
+        "action": "pads.hotCue4",
+        "deck": 1
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckA",
+        "action": "transport.keyLock",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckA",
+        "action": "loop.double",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckA",
+        "action": "loop.halve",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckA",
+        "action": "loop.in",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckA",
+        "action": "loop.out",
+        "deck": 1
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckA",
+        "action": "transport.playPause",
+        "deck": 1
+      },
+      {
+        "control": "deck.tempo",
+        "scope": "deckA",
+        "action": "transport.tempo",
+        "deck": 1
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckA",
+        "action": "loop.auto",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckB",
+        "action": "transport.cue",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckB",
+        "action": "pads.hotCue1",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckB",
+        "action": "pads.hotCue2",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckB",
+        "action": "pads.hotCue3",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckB",
+        "action": "pads.hotCue4",
+        "deck": 2
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckB",
+        "action": "transport.keyLock",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckB",
+        "action": "loop.double",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckB",
+        "action": "loop.halve",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckB",
+        "action": "loop.in",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckB",
+        "action": "loop.out",
+        "deck": 2
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckB",
+        "action": "transport.playPause",
+        "deck": 2
+      },
+      {
+        "control": "deck.tempo",
+        "scope": "deckB",
+        "action": "transport.tempo",
+        "deck": 2
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckB",
+        "action": "loop.auto",
+        "deck": 2
+      }
+    ]
+  }
+}

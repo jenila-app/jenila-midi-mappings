@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "id": "american-audio.vms4",
+  "manufacturer": "American Audio",
+  "model": "VMS4",
+  "portNames": [
+    "American Audio VMS4",
+    "VMS4"
+  ],
+  "deckCount": 4,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx American Audio VMS4 Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.sync",
+      "fig": "C1",
+      "label": "SYNC (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C2",
+      "label": "CUE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 12
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C3",
+      "label": "PLAY/PAUSE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 13
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C4",
+      "label": "LOOP IN (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 31
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C5",
+      "label": "LOOP OUT (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 32
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C6",
+      "label": "AUTO LOOP (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 33
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C7",
+      "label": "QUANTIZE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C8",
+      "label": "LOOP HALVE (Deck 1)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C9",
+      "label": "LOOP DOUBLE (Deck 1)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 41
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "browser.load",
+      "fig": "C10",
+      "label": "LOAD (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 101
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C11",
+      "label": "SYNC (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 51
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C12",
+      "label": "CUE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 46
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C13",
+      "label": "PLAY/PAUSE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 47
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C14",
+      "label": "LOOP IN (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 65
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C15",
+      "label": "LOOP OUT (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C16",
+      "label": "AUTO LOOP (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 67
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C17",
+      "label": "QUANTIZE (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 72
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C18",
+      "label": "LOOP HALVE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 74
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C19",
+      "label": "LOOP DOUBLE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 75
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "browser.load",
+      "fig": "C20",
+      "label": "LOAD (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 102
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.headphonesMix",
+      "fig": "C21",
+      "label": "HEADPHONES MIX",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 34
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C22",
+      "label": "TRIM (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C23",
+      "label": "EQ HIGH (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C24",
+      "label": "EQ MID (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C25",
+      "label": "EQ LOW (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C26",
+      "label": "PFL (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 43
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C27",
+      "label": "TRIM (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 10
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C28",
+      "label": "EQ HIGH (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C29",
+      "label": "EQ MID (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 12
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C30",
+      "label": "EQ LOW (Deck 2)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 13
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C31",
+      "label": "PFL (Deck 2)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 44
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C32",
+      "label": "TRIM (Deck 3)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 0
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C33",
+      "label": "EQ HIGH (Deck 3)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 1
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C34",
+      "label": "EQ MID (Deck 3)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C35",
+      "label": "EQ LOW (Deck 3)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C36",
+      "label": "PFL (Deck 3)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 42
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C37",
+      "label": "TRIM (Deck 4)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 15
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C38",
+      "label": "EQ HIGH (Deck 4)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C39",
+      "label": "EQ MID (Deck 4)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 17
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C40",
+      "label": "EQ LOW (Deck 4)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 18
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C41",
+      "label": "PFL (Deck 4)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 45
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for American Audio VMS4."
+    }
+  },
+  "mapping": {
+    "id": "american-audio-vms4",
+    "name": "VMS4",
+    "profileId": "factory.american-audio-vms4",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 4,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "deck.sync",
+        "scope": "deckA",
+        "action": "transport.sync",
+        "deck": 1
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckA",
+        "action": "transport.cue",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckA",
+        "action": "transport.playPause",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckA",
+        "action": "loop.in",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckA",
+        "action": "loop.out",
+        "deck": 1
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckA",
+        "action": "loop.auto",
+        "deck": 1
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckA",
+        "action": "transport.quantize",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckA",
+        "action": "loop.halve",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckA",
+        "action": "loop.double",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckB",
+        "action": "transport.sync",
+        "deck": 2
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckB",
+        "action": "transport.cue",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckB",
+        "action": "transport.playPause",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckB",
+        "action": "loop.in",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckB",
+        "action": "loop.out",
+        "deck": 2
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckB",
+        "action": "loop.auto",
+        "deck": 2
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckB",
+        "action": "transport.quantize",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckB",
+        "action": "loop.halve",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckB",
+        "action": "loop.double",
+        "deck": 2
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "mixer.headphonesMix",
+        "scope": "mixer",
+        "action": "cueMix"
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckA",
+        "action": "mixer.trim",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckA",
+        "action": "mixer.eqHigh",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckA",
+        "action": "mixer.eqMid",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckA",
+        "action": "mixer.eqLow",
+        "deck": 1
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckA",
+        "action": "monitoring.headphoneCue",
+        "deck": 1
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckB",
+        "action": "mixer.trim",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckB",
+        "action": "mixer.eqHigh",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckB",
+        "action": "mixer.eqMid",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckB",
+        "action": "mixer.eqLow",
+        "deck": 2
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckB",
+        "action": "monitoring.headphoneCue",
+        "deck": 2
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckC",
+        "action": "mixer.trim",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckC",
+        "action": "mixer.eqHigh",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckC",
+        "action": "mixer.eqMid",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckC",
+        "action": "mixer.eqLow",
+        "deck": 3
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckC",
+        "action": "monitoring.headphoneCue",
+        "deck": 3
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckD",
+        "action": "mixer.trim",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckD",
+        "action": "mixer.eqHigh",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckD",
+        "action": "mixer.eqMid",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckD",
+        "action": "mixer.eqLow",
+        "deck": 4
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckD",
+        "action": "monitoring.headphoneCue",
+        "deck": 4
+      }
+    ]
+  }
+}

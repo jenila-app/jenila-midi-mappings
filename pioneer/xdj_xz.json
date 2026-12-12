@@ -1,0 +1,4090 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.xdj-xz",
+  "manufacturer": "Pioneer DJ",
+  "model": "XDJ-XZ",
+  "portNames": [
+    "XDJ-XZ",
+    "Pioneer XDJ-XZ"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-spec",
+  "sources": {
+    "midi-spec": {
+      "kind": "manufacturer",
+      "title": "Pioneer DJ XDJ-XZ MIDI Message List",
+      "edition": "1.0"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pad": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "effect": [
+      5
+    ],
+    "browser": [
+      7
+    ]
+  },
+  "controls": [
+    {
+      "id": "browser.rotate",
+      "fig": "B1",
+      "label": "Rotary Selector",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "relative",
+        "number": 64,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.rotate",
+      "modifier": "shift",
+      "fig": "B1",
+      "label": "Rotary Selector",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "relative",
+        "number": 100,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 1,
+      "fig": "B1-L",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 70
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 1,
+      "modifier": "shift",
+      "fig": "B1-L",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 93
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 3,
+      "fig": "B1-L",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 72
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 3,
+      "modifier": "shift",
+      "fig": "B1-L",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 94
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 2,
+      "fig": "B1-R",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 71
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 2,
+      "modifier": "shift",
+      "fig": "B1-R",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 109
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 4,
+      "fig": "B1-R",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 73
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 4,
+      "modifier": "shift",
+      "fig": "B1-R",
+      "label": "Rotary Selector",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 111
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.back",
+      "fig": "B2",
+      "label": "BACK",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 101
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.back",
+      "modifier": "shift",
+      "fig": "B2",
+      "label": "BACK",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 102
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.loadPrepare",
+      "fig": "B3",
+      "label": "LOAD PREPARE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 122
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.loadPrepare",
+      "modifier": "shift",
+      "fig": "B3",
+      "label": "LOAD PREPARE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 104
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "D1",
+      "label": "PLAY/PAUSE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.playPause",
+      "modifier": "shift",
+      "fig": "D1",
+      "label": "PLAY/PAUSE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 71
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.cue",
+      "fig": "D2",
+      "label": "CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 12
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.cue",
+      "modifier": "shift",
+      "fig": "D2",
+      "label": "CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 72
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.jog.top",
+      "condition": "vinylOn",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 34,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.top",
+      "condition": "vinylOff",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 35,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.top",
+      "modifier": "grid",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 48,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.top",
+      "modifier": "shift",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 31,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "touch",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 54
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.touch",
+      "modifier": "shift",
+      "fig": "D3",
+      "label": "JOG (Platter)",
+      "gesture": "touch",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 103
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.side",
+      "fig": "D3",
+      "label": "JOG (Platter), side",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 33,
+        "encoding": "offsetBinary"
+      },
+      "page": 2,
+      "note": "Printed as a second JOG (Platter) row; it is the jog's side, turned without touching the top (verified on hardware 2026-09-28)."
+    },
+    {
+      "id": "deck.jog.side",
+      "modifier": "grid",
+      "fig": "D3",
+      "label": "JOG (Platter), side",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 49,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.jog.side",
+      "modifier": "shift",
+      "fig": "D3",
+      "label": "JOG (Platter), side",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 38,
+        "encoding": "offsetBinary"
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.tempo",
+      "fig": "D4",
+      "label": "Tempo",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 0,
+        "lsb": 32
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.tempo",
+      "modifier": "shift",
+      "fig": "D4",
+      "label": "Tempo",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 5,
+        "lsb": 37
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "D5",
+      "label": "KEY LOCK",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 26
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.keyLock",
+      "modifier": "long",
+      "fig": "D5",
+      "label": "KEY LOCK",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 65
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.keyLock",
+      "modifier": "shift",
+      "fig": "D5",
+      "label": "KEY LOCK",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 96
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.deckSelect",
+      "deck": 1,
+      "fig": "D6-L",
+      "label": "DECK SELECT 1/3",
+      "gesture": "press",
+      "channel": 3,
+      "printedChannels": [
+        1,
+        3
+      ],
+      "message": {
+        "type": "note",
+        "number": 114
+      },
+      "page": 2,
+      "status": "ambiguous",
+      "note": "Status byte 0x92 on both rows; the channel column prints 1 (deck 3 row) and 3 (deck 1 row). Read as note 114 on channel 3: ON with deck 3 selected, OFF with deck 1. Not yet checked on hardware."
+    },
+    {
+      "id": "deck.deckSelect",
+      "deck": 2,
+      "fig": "D6-R",
+      "label": "DECK SELECT 2/4",
+      "gesture": "press",
+      "channel": 4,
+      "printedChannels": [
+        2,
+        4
+      ],
+      "message": {
+        "type": "note",
+        "number": 114
+      },
+      "page": 2,
+      "status": "ambiguous",
+      "note": "Status byte 0x93 on both rows; the channel column prints 2 and 4. Read as note 114 on channel 4: ON with deck 4 selected, OFF with deck 2. Not yet checked on hardware."
+    },
+    {
+      "id": "deck.sync",
+      "fig": "D7",
+      "label": "SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 88
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.sync",
+      "modifier": "shift",
+      "fig": "D7",
+      "label": "SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 92
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.keySync",
+      "fig": "D8",
+      "label": "KEY SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 101
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.keySync",
+      "modifier": "shift",
+      "fig": "D8",
+      "label": "KEY SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.keyReset",
+      "fig": "D9",
+      "label": "KEY RESET",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 100
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.keyReset",
+      "modifier": "shift",
+      "fig": "D9",
+      "label": "KEY RESET",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 31
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "D10",
+      "label": "LOOP IN",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.loopIn",
+      "modifier": "shift",
+      "fig": "D10",
+      "label": "LOOP IN",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "D11",
+      "label": "LOOP OUT",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.loopOut",
+      "modifier": "shift",
+      "fig": "D11",
+      "label": "LOOP OUT",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 19
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "D12",
+      "label": "4 BEAT LOOP",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 20
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.beatLoop4",
+      "modifier": "shift",
+      "fig": "D12",
+      "label": "4 BEAT LOOP",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 80
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "D13",
+      "label": "QUANTIZE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 53
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.quantize",
+      "modifier": "shift",
+      "fig": "D13",
+      "label": "QUANTIZE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 57
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.slip",
+      "fig": "D14",
+      "label": "SLIP",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 64
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.slip",
+      "modifier": "shift",
+      "fig": "D14",
+      "label": "SLIP",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 23
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.censor",
+      "fig": "D15",
+      "label": "CENSOR",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 21
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.censor",
+      "modifier": "shift",
+      "fig": "D15",
+      "label": "CENSOR",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 56
+      },
+      "feedback": "sameAsInput",
+      "page": 2
+    },
+    {
+      "id": "deck.beatJumpBack",
+      "fig": "D16",
+      "label": "BEAT JUMP back",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 94
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.beatJumpBack",
+      "modifier": "shift",
+      "fig": "D16",
+      "label": "BEAT JUMP back",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 120
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.beatJumpForward",
+      "fig": "D17",
+      "label": "BEAT JUMP forward",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 95
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.beatJumpForward",
+      "modifier": "shift",
+      "fig": "D17",
+      "label": "BEAT JUMP forward",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 83
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.shift",
+      "fig": "D18",
+      "label": "SHIFT",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 63
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.gridAdjust",
+      "fig": "D19",
+      "label": "GRID ADJ/SLIDE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 13
+      },
+      "page": 2
+    },
+    {
+      "id": "deck.gridAdjust",
+      "modifier": "shift",
+      "fig": "D19",
+      "label": "GRID ADJ/SLIDE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 15
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "M1",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 31,
+        "lsb": 63
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "M2",
+      "label": "CH FADER",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 19,
+        "lsb": 51
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.faderStart.play",
+      "modifier": "shift",
+      "fig": "M1/M2",
+      "label": "CROSS FADER / CH FADER (Fader Start)",
+      "gesture": "slide",
+      "condition": "zeroToNotZero",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 102
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.faderStart.sync",
+      "modifier": "shift",
+      "fig": "M1/M2",
+      "label": "CROSS FADER / CH FADER (Fader Start)",
+      "gesture": "slide",
+      "condition": "zeroToNotZero",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 81
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.faderStart.cue",
+      "modifier": "shift",
+      "fig": "M1/M2",
+      "label": "CROSS FADER / CH FADER (Fader Start)",
+      "gesture": "slide",
+      "condition": "notZeroToZero",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 82
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "M3",
+      "label": "GAIN (TRIM)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 4,
+        "lsb": 36
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "M4",
+      "label": "EQ HI",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 7,
+        "lsb": 39
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "M5",
+      "label": "EQ MID",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 11,
+        "lsb": 43
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "M6",
+      "label": "EQ LOW",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 15,
+        "lsb": 47
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "M7",
+      "label": "CUE (Headphone)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 84
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "modifier": "shift",
+      "fig": "M7",
+      "label": "CUE (Headphone)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 104
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.masterLevel",
+      "fig": "M8",
+      "label": "MASTER LEVEL",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 8,
+        "lsb": 40
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.masterCue",
+      "fig": "M9",
+      "label": "MASTER CUE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 99
+      },
+      "page": 2,
+      "note": "The LED is lit by the unit itself or by MIDI-OUT."
+    },
+    {
+      "id": "mixer.masterCue",
+      "modifier": "shift",
+      "fig": "M9",
+      "label": "MASTER CUE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 98
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.boothLevel",
+      "fig": "M10",
+      "label": "BOOTH LEVEL",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 9,
+        "lsb": 41
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.crossfaderAssign",
+      "condition": "a",
+      "fig": "M11",
+      "label": "CRF ASSIGN",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 22
+      },
+      "page": 2,
+      "note": "A switch: the position chosen sends ON (0x7F), the two others OFF."
+    },
+    {
+      "id": "mixer.crossfaderAssign",
+      "condition": "thru",
+      "fig": "M11",
+      "label": "CRF ASSIGN",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 29
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.crossfaderAssign",
+      "condition": "b",
+      "fig": "M11",
+      "label": "CRF ASSIGN",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.headphonesMix",
+      "fig": "M12",
+      "label": "HEADPHONES MIX",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 12,
+        "lsb": 44
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.headphonesLevel",
+      "fig": "M13",
+      "label": "HEADPHONES LEVEL",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 13,
+        "lsb": 45
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.micEqHigh",
+      "fig": "M14",
+      "label": "MIC EQ HI",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 7,
+        "lsb": 39
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.micEqLow",
+      "fig": "M15",
+      "label": "MIC EQ LOW",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 15,
+        "lsb": 47
+      },
+      "page": 2
+    },
+    {
+      "id": "mixer.linePhono",
+      "decks": [
+        3,
+        4
+      ],
+      "fig": "M16",
+      "label": "LINE/PHONO SW",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 70
+      },
+      "page": 3,
+      "note": "OFF selects PHONO, ON selects LINE."
+    },
+    {
+      "id": "mixer.inputSelect",
+      "condition": "usbA",
+      "fig": "M17",
+      "label": "INPUT SELECT",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 85
+      },
+      "page": 3,
+      "note": "A switch: the position chosen sends ON (0x7F), the two others OFF."
+    },
+    {
+      "id": "mixer.inputSelect",
+      "condition": "lineOrPhono",
+      "fig": "M17",
+      "label": "INPUT SELECT",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 86
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.inputSelect",
+      "condition": "usbB",
+      "fig": "M17",
+      "label": "INPUT SELECT",
+      "gesture": "select",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 87
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.micMode",
+      "condition": "off",
+      "fig": "M18",
+      "label": "MIC OFF/ON/TALKOVER",
+      "gesture": "select",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 106
+      },
+      "page": 3,
+      "note": "A switch: the position chosen sends ON (0x7F), the two others OFF."
+    },
+    {
+      "id": "mixer.micMode",
+      "condition": "on",
+      "fig": "M18",
+      "label": "MIC OFF/ON/TALKOVER",
+      "gesture": "select",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 107
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.micMode",
+      "condition": "talkover",
+      "fig": "M18",
+      "label": "MIC OFF/ON/TALKOVER",
+      "gesture": "select",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 108
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.samplerCue",
+      "fig": "M19",
+      "label": "SAMPLER CUE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 105
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.samplerCue",
+      "modifier": "shift",
+      "fig": "M19",
+      "label": "SAMPLER CUE",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 110
+      },
+      "page": 3
+    },
+    {
+      "id": "mixer.samplerVolume",
+      "fig": "M20",
+      "label": "SAMPLER VOL",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc",
+        "number": 73
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFxParameter",
+      "deck": 1,
+      "fig": "F1-1",
+      "label": "COLOR FX Parameter (CH1)",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 23,
+        "lsb": 55
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFxParameter",
+      "deck": 2,
+      "fig": "F1-2",
+      "label": "COLOR FX Parameter (CH2)",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 24,
+        "lsb": 56
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFxParameter",
+      "deck": 3,
+      "fig": "F1-3",
+      "label": "COLOR FX Parameter (CH3)",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 25,
+        "lsb": 57
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFxParameter",
+      "deck": 4,
+      "fig": "F1-4",
+      "label": "COLOR FX Parameter (CH4)",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "cc14",
+        "msb": 26,
+        "lsb": 58
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "dubEcho",
+      "fig": "F2",
+      "label": "COLOR FX (D-ECHO)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "dubEcho",
+      "modifier": "shift",
+      "fig": "F2",
+      "label": "COLOR FX (D-ECHO)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "pitch",
+      "fig": "F3",
+      "label": "COLOR FX (PITCH)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "pitch",
+      "modifier": "shift",
+      "fig": "F3",
+      "label": "COLOR FX (PITCH)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "noise",
+      "fig": "F4",
+      "label": "COLOR FX (NOISE)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "noise",
+      "modifier": "shift",
+      "fig": "F4",
+      "label": "COLOR FX (NOISE)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 10
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "filter",
+      "fig": "F5",
+      "label": "COLOR FX (FILTER)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.colorFx",
+      "condition": "filter",
+      "modifier": "shift",
+      "fig": "F5",
+      "label": "COLOR FX (FILTER)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatLeft",
+      "fig": "F6",
+      "label": "BEAT left",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 74
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatLeft",
+      "modifier": "shift",
+      "fig": "F6",
+      "label": "BEAT left",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 102
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatRight",
+      "fig": "F7",
+      "label": "BEAT right",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 75
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatRight",
+      "modifier": "shift",
+      "fig": "F7",
+      "label": "BEAT right",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 107
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "lowCutEcho",
+      "fig": "F8",
+      "label": "FX SELECT (LOW CUT ECHO)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 32
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "echo",
+      "fig": "F8",
+      "label": "FX SELECT (ECHO)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 33
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "mtDelay",
+      "fig": "F8",
+      "label": "FX SELECT (MT DELAY)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 34
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "spiral",
+      "fig": "F8",
+      "label": "FX SELECT (SPIRAL)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 35
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "reverb",
+      "fig": "F8",
+      "label": "FX SELECT (REVERB)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 36
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "trans",
+      "fig": "F8",
+      "label": "FX SELECT (TRANS)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 37
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "enigmaJet",
+      "fig": "F8",
+      "label": "FX SELECT (ENIGMA JET)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "flanger",
+      "fig": "F8",
+      "label": "FX SELECT (FLANGER)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 39
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "phaser",
+      "fig": "F8",
+      "label": "FX SELECT (PHASER)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "pitch",
+      "fig": "F8",
+      "label": "FX SELECT (PITCH)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 41
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "slipRoll",
+      "fig": "F8",
+      "label": "FX SELECT (SLIP ROLL)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 42
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "roll",
+      "fig": "F8",
+      "label": "FX SELECT (ROLL)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 43
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "mobiusSaw",
+      "fig": "F8",
+      "label": "FX SELECT (MOBIUS SAW)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 44
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.fxSelect",
+      "condition": "mobiusTri",
+      "fig": "F8",
+      "label": "FX SELECT (MOBIUS TRI)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 45
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "ch1",
+      "fig": "F9",
+      "label": "CH SELECT (CH1)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "ch2",
+      "fig": "F9",
+      "label": "CH SELECT (CH2)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "ch3",
+      "fig": "F9",
+      "label": "CH SELECT (CH3)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "ch4",
+      "fig": "F9",
+      "label": "CH SELECT (CH4)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 19
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "master",
+      "fig": "F9",
+      "label": "CH SELECT (MASTER)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 20
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "mic",
+      "fig": "F9",
+      "label": "CH SELECT (MIC)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 21
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.channelSelect",
+      "condition": "sampler",
+      "fig": "F9",
+      "label": "CH SELECT (SAMPLER)",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 22
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.levelDepth",
+      "fig": "F10",
+      "label": "LEVEL/DEPTH",
+      "gesture": "rotate",
+      "channel": "effect",
+      "message": {
+        "type": "cc14",
+        "msb": 2,
+        "lsb": 34
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatFxOnOff",
+      "fig": "F11",
+      "label": "BEAT FX ON/OFF",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 71
+      },
+      "page": 3
+    },
+    {
+      "id": "effect.beatFxOnOff",
+      "modifier": "shift",
+      "fig": "F11",
+      "label": "BEAT FX ON/OFF",
+      "gesture": "press",
+      "channel": "effect",
+      "message": {
+        "type": "note",
+        "number": 67
+      },
+      "page": 3
+    },
+    {
+      "id": "pads.pad",
+      "condition": "hotCue",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "hotCue",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "roll",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "roll",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "slicer",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 32
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "slicer",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "sampler",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 48
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "sampler",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 56
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "cueLoop",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 64
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "cueLoop",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 72
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "savedLoop",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 80
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "savedLoop",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 88
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "slicerLoop",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 96
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "slicerLoop",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 104
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "pitchPlay",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 112
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.pad",
+      "condition": "pitchPlay",
+      "modifier": "shift",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 120
+      },
+      "feedback": "colorNumber",
+      "pages": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pads.mode.hotCue",
+      "fig": "P9",
+      "label": "HOT CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 27
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.hotCue",
+      "modifier": "long",
+      "fig": "P9",
+      "label": "HOT CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 73
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.hotCue",
+      "modifier": "shift",
+      "fig": "P9",
+      "label": "HOT CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 105
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.roll",
+      "fig": "P10",
+      "label": "ROLL",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 30
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.roll",
+      "modifier": "long",
+      "fig": "P10",
+      "label": "ROLL",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 74
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.roll",
+      "modifier": "shift",
+      "fig": "P10",
+      "label": "ROLL",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 107
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.slicer",
+      "fig": "P11",
+      "label": "SLICER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 32
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.slicer",
+      "modifier": "long",
+      "fig": "P11",
+      "label": "SLICER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 90
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.slicer",
+      "modifier": "shift",
+      "fig": "P11",
+      "label": "SLICER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 109
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.sampler",
+      "fig": "P12",
+      "label": "SAMPLER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 34
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.sampler",
+      "modifier": "long",
+      "fig": "P12",
+      "label": "SAMPLER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 91
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.mode.sampler",
+      "modifier": "shift",
+      "fig": "P12",
+      "label": "SAMPLER",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 111
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "hotCue",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 36
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "hotCue",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "roll",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 37
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "roll",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "slicer",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "slicer",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "sampler",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 39
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "sampler",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "cueLoop",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 40
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "cueLoop",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "savedLoop",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 41
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "savedLoop",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "slicerLoop",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 42
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "slicerLoop",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 7
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "pitchPlay",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 43
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterLeft",
+      "condition": "pitchPlay",
+      "modifier": "shift",
+      "fig": "P13",
+      "label": "PARAMETER left",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "hotCue",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 44
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "hotCue",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "roll",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 45
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "roll",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 122
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "slicer",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 46
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "slicer",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 123
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "sampler",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 47
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "sampler",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 124
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "cueLoop",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 48
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "cueLoop",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 125
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "savedLoop",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 49
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "savedLoop",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 126
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "slicerLoop",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 50
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "slicerLoop",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 127
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "pitchPlay",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 51
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    },
+    {
+      "id": "pads.parameterRight",
+      "condition": "pitchPlay",
+      "modifier": "shift",
+      "fig": "P14",
+      "label": "PARAMETER right",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "feedback": "sameAsInput",
+      "page": 6
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 12960,
+      "source": "midi-spec",
+      "note": "360 x 36 (36 ticks a degree, or 3,240 x 4 as an encoder's slots times its four edges). Top and side are the same wheel. Counted raw, hand flat on the top, stopping by eye on a mark: 129,466 ticks for 10 turns (12,946.6) and about 258,900 for 20 (12,945), both 0.1 % under 12,960 as stopping just short of the mark gives; no other multiple of 360 is within 2.5 %. Single turns had given 12,785-13,451 and a first setting of 12,900. Five turns move the record 9.0 s in Serato DJ Pro and in Jenila (33 1/3 rpm, 1.8 s a turn). One message per millisecond, the difference since the last one; linear at any speed. Pioneer publishes no figure; the jog is described as the CDJ-2000NXS2's. Other values seen, not used: 2,048 in a community Mixxx mapping for the DDJ-1000 (rekordbox model, method not given), 7,000 found by trial on the VirtualDJ forum for the DDJ-1000, about 6,144 raw ticks for the older CDJ-2000 in HID mode (Mixxx)."
+    },
+    "jog.messageIntervalMs": {
+      "value": 1,
+      "source": "midi-spec"
+    },
+    "pads.colorNumbers": {
+      "value": {
+        "red": 45,
+        "orange": 40,
+        "yellow": 32,
+        "green": 24,
+        "cyan": 16,
+        "blue": 1,
+        "purple": 57,
+        "magenta": 46
+      },
+      "source": "midi-spec",
+      "note": "Colour numbers (1-127) sent as the note's velocity, matched by eye against swatches in Settings."
+    }
+  },
+  "mapping": {
+    "id": "pioneer-xdj-xz",
+    "name": "XDJ-XZ",
+    "profileId": "factory.pioneer-xdj-xz",
+    "revision": 1,
+    "updatedAt": "2026-12-10",
+    "decks": 4,
+    "perDeck": [
+      {
+        "control": "deck.playPause",
+        "action": "transport.playPause"
+      },
+      {
+        "control": "deck.playPause",
+        "action": "transport.stutter",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.cue",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.cueShift",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.sync"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.syncOff",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.keyLock",
+        "action": "transport.keyLock"
+      },
+      {
+        "control": "deck.keyLock",
+        "action": "transport.tempoReset",
+        "modifier": "long"
+      },
+      {
+        "control": "deck.keyLock",
+        "action": "transport.tempoRange",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.keySync",
+        "action": "transport.keySync"
+      },
+      {
+        "control": "deck.keySync",
+        "action": "transport.keyUp",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.keyReset",
+        "action": "transport.keyReset"
+      },
+      {
+        "control": "deck.keyReset",
+        "action": "transport.keyDown",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.loopIn",
+        "action": "loop.in",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.loopIn",
+        "action": "loop.inAdjust",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.loopOut",
+        "action": "loop.out"
+      },
+      {
+        "control": "deck.loopOut",
+        "action": "loop.outAdjust",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.beatLoop4",
+        "action": "loop.auto"
+      },
+      {
+        "control": "deck.beatLoop4",
+        "action": "loop.active",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.beatJumpBack",
+        "action": "beatJump.back"
+      },
+      {
+        "control": "deck.beatJumpBack",
+        "action": "beatJump.sizeDown",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.beatJumpForward",
+        "action": "beatJump.forward"
+      },
+      {
+        "control": "deck.beatJumpForward",
+        "action": "beatJump.sizeUp",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.censor",
+        "action": "transport.censor",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.censor",
+        "action": "transport.censorLatch",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.quantize",
+        "action": "transport.quantize"
+      },
+      {
+        "control": "deck.quantize",
+        "action": "transport.quantize",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.slip",
+        "action": "transport.slip",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.slip",
+        "action": "transport.vinyl",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.shift",
+        "action": "transport.shift",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "action": "monitoring.headphoneCue"
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "action": "mixer.stemMode.toggle",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.tempo",
+        "action": "transport.tempo"
+      },
+      {
+        "control": "deck.tempo",
+        "action": "transport.tempo",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogScratch",
+        "condition": "vinylOn"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogBend",
+        "condition": "vinylOff"
+      },
+      {
+        "control": "deck.jog.side",
+        "action": "transport.jogBend"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogSearch",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.jog.side",
+        "action": "transport.jogSearch",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "grid.jogWheel",
+        "modifier": "grid"
+      },
+      {
+        "control": "deck.jog.side",
+        "action": "grid.jogSlide",
+        "modifier": "grid"
+      },
+      {
+        "control": "deck.jog.touch",
+        "action": "transport.jogTouch",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "action": "transport.jogTouch",
+        "modifier": "shift",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.gridAdjust",
+        "action": "grid.adjust",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.gridAdjust",
+        "action": "grid.slide",
+        "modifier": "shift",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.channelFader",
+        "action": "mixer.channelVolume"
+      },
+      {
+        "control": "mixer.trim",
+        "action": "mixer.trimGain"
+      },
+      {
+        "control": "mixer.eqHigh",
+        "action": "mixer.eqHigh"
+      },
+      {
+        "control": "mixer.eqMid",
+        "action": "mixer.eqMid"
+      },
+      {
+        "control": "mixer.eqLow",
+        "action": "mixer.eqLow"
+      },
+      {
+        "control": "effect.colorFxParameter",
+        "action": "mixer.filter",
+        "controlDeck": true
+      },
+      {
+        "control": "mixer.faderStart.play",
+        "action": "transport.faderPlay",
+        "modifier": "shift",
+        "condition": "zeroToNotZero"
+      },
+      {
+        "control": "mixer.faderStart.sync",
+        "action": "transport.sync",
+        "modifier": "shift",
+        "condition": "zeroToNotZero"
+      },
+      {
+        "control": "mixer.faderStart.cue",
+        "action": "transport.faderCue",
+        "modifier": "shift",
+        "condition": "notZeroToZero",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.crossfaderAssign",
+        "action": "mixer.crossfaderAssign.sideA",
+        "condition": "a"
+      },
+      {
+        "control": "mixer.crossfaderAssign",
+        "action": "mixer.crossfaderAssign.thru",
+        "condition": "thru"
+      },
+      {
+        "control": "mixer.crossfaderAssign",
+        "action": "mixer.crossfaderAssign.sideB",
+        "condition": "b"
+      },
+      {
+        "control": "pads.mode.hotCue",
+        "action": "pads.mode.hotCue"
+      },
+      {
+        "control": "pads.mode.roll",
+        "action": "pads.mode.roll"
+      },
+      {
+        "control": "pads.mode.slicer",
+        "action": "pads.mode.slicer"
+      },
+      {
+        "control": "pads.mode.sampler",
+        "action": "pads.mode.sampler"
+      },
+      {
+        "control": "pads.mode.hotCue",
+        "action": "pads.mode.cueLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.mode.roll",
+        "action": "pads.mode.savedLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.mode.slicer",
+        "action": "pads.mode.slicerLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.mode.sampler",
+        "action": "pads.mode.pitchPlay",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.mode.hotCue",
+        "action": "pads.mode.hotCue.longPress",
+        "modifier": "long"
+      },
+      {
+        "control": "pads.mode.roll",
+        "action": "pads.mode.roll.longPress",
+        "modifier": "long"
+      },
+      {
+        "control": "pads.mode.slicer",
+        "action": "pads.mode.slicer.longPress",
+        "modifier": "long"
+      },
+      {
+        "control": "pads.mode.sampler",
+        "action": "pads.mode.sampler.longPress",
+        "modifier": "long"
+      },
+      {
+        "pads": [
+          1,
+          8
+        ],
+        "each": [
+          {
+            "control": "pads.pad",
+            "action": "pads.hotCue{pad}",
+            "condition": "hotCue",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.hotCue{pad}",
+            "condition": "hotCue",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "roll",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "roll",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "slicer",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "slicer",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "sampler",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "sampler",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "cueLoop",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "cueLoop",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "savedLoop",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "savedLoop",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "slicerLoop",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "slicerLoop",
+            "modifier": "shift",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "pitchPlay",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.pad{pad}",
+            "condition": "pitchPlay",
+            "modifier": "shift",
+            "mode": "gate"
+          }
+        ]
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "hotCue"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "roll"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "slicer"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "sampler"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "cueLoop"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "savedLoop"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "slicerLoop"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.param.left",
+        "condition": "pitchPlay"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "hotCue"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "roll"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "slicer"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "sampler"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "cueLoop"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "savedLoop"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "slicerLoop"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.param.right",
+        "condition": "pitchPlay"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "hotCue",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "hotCue",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "roll",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "roll",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "slicer",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "slicer",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "sampler",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "sampler",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "cueLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "cueLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "savedLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "savedLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "slicerLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "slicerLoop",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterLeft",
+        "action": "pads.paramShift.left",
+        "condition": "pitchPlay",
+        "modifier": "shift"
+      },
+      {
+        "control": "pads.parameterRight",
+        "action": "pads.paramShift.right",
+        "condition": "pitchPlay",
+        "modifier": "shift"
+      },
+      {
+        "control": "mixer.inputSelect",
+        "action": "mixer.input.usbA",
+        "condition": "usbA"
+      },
+      {
+        "control": "mixer.inputSelect",
+        "action": "mixer.input.line",
+        "condition": "lineOrPhono"
+      },
+      {
+        "control": "mixer.inputSelect",
+        "action": "mixer.input.usbB",
+        "condition": "usbB"
+      },
+      {
+        "control": "mixer.linePhono",
+        "action": "mixer.linePhono",
+        "whereAvailable": true
+      }
+    ],
+    "global": [
+      {
+        "control": "browser.rotate",
+        "scope": "library",
+        "action": "browse"
+      },
+      {
+        "control": "browser.rotate",
+        "scope": "library",
+        "action": "browseFast",
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckC",
+        "action": "library.loadTrack",
+        "deck": 3
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckD",
+        "action": "library.loadTrack",
+        "deck": 4
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadPreparedTrack",
+        "deck": 1,
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckC",
+        "action": "library.loadPreparedTrack",
+        "deck": 3,
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadPreparedTrack",
+        "deck": 2,
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckD",
+        "action": "library.loadPreparedTrack",
+        "deck": 4,
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.back",
+        "scope": "library",
+        "action": "back"
+      },
+      {
+        "control": "browser.back",
+        "scope": "library",
+        "action": "backShift",
+        "modifier": "shift"
+      },
+      {
+        "control": "browser.loadPrepare",
+        "scope": "library",
+        "action": "prepare"
+      },
+      {
+        "control": "browser.loadPrepare",
+        "scope": "library",
+        "action": "prepareShift",
+        "modifier": "shift"
+      },
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      },
+      {
+        "control": "mixer.masterLevel",
+        "scope": "mixer",
+        "action": "mixer.masterGain"
+      },
+      {
+        "control": "mixer.headphonesMix",
+        "scope": "mixer",
+        "action": "monitoring.cueMix"
+      },
+      {
+        "control": "mixer.headphonesLevel",
+        "scope": "mixer",
+        "action": "monitoring.headphoneVolume"
+      },
+      {
+        "control": "mixer.samplerVolume",
+        "scope": "sampler",
+        "action": "sampler.masterVolume"
+      },
+      {
+        "control": "mixer.samplerCue",
+        "scope": "sampler",
+        "action": "sampler.cue"
+      },
+      {
+        "control": "mixer.samplerCue",
+        "scope": "sampler",
+        "action": "sampler.cue",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.dubEcho",
+        "condition": "dubEcho"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.dubEcho",
+        "condition": "dubEcho",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.pitch",
+        "condition": "pitch"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.pitch",
+        "condition": "pitch",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.noise",
+        "condition": "noise"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.noise",
+        "condition": "noise",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.filter",
+        "condition": "filter"
+      },
+      {
+        "control": "effect.colorFx",
+        "scope": "mixer",
+        "action": "soundColor.filter",
+        "condition": "filter",
+        "modifier": "shift"
+      },
+      {
+        "control": "mixer.masterCue",
+        "scope": "mixer",
+        "action": "monitoring.masterCue"
+      },
+      {
+        "control": "mixer.masterCue",
+        "scope": "mixer",
+        "action": "monitoring.masterCue",
+        "modifier": "shift"
+      },
+      {
+        "control": "mixer.boothLevel",
+        "scope": "mixer",
+        "action": "monitoring.boothLevel"
+      },
+      {
+        "control": "deck.deckSelect",
+        "scope": "mixer",
+        "action": "deckSelect.left",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.deckSelect",
+        "scope": "mixer",
+        "action": "deckSelect.right",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.micEqHigh",
+        "scope": "mixer",
+        "action": "microphone.eqHigh"
+      },
+      {
+        "control": "mixer.micEqLow",
+        "scope": "mixer",
+        "action": "microphone.eqLow"
+      },
+      {
+        "control": "mixer.micMode",
+        "scope": "mixer",
+        "action": "microphone.mode.off",
+        "condition": "off"
+      },
+      {
+        "control": "mixer.micMode",
+        "scope": "mixer",
+        "action": "microphone.mode.on",
+        "condition": "on"
+      },
+      {
+        "control": "mixer.micMode",
+        "scope": "mixer",
+        "action": "microphone.mode.talkover",
+        "condition": "talkover"
+      },
+      {
+        "control": "effect.beatFxOnOff",
+        "scope": "fx",
+        "action": "beatFx.toggle"
+      },
+      {
+        "control": "effect.beatFxOnOff",
+        "scope": "fx",
+        "action": "beatFx.toggle",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.beatLeft",
+        "scope": "fx",
+        "action": "beatFx.intervalPrev"
+      },
+      {
+        "control": "effect.beatLeft",
+        "scope": "fx",
+        "action": "beatFx.intervalPrev",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.beatRight",
+        "scope": "fx",
+        "action": "beatFx.intervalNext"
+      },
+      {
+        "control": "effect.beatRight",
+        "scope": "fx",
+        "action": "beatFx.intervalNext",
+        "modifier": "shift"
+      },
+      {
+        "control": "effect.levelDepth",
+        "scope": "fx",
+        "action": "beatFx.depth"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.lowCutEcho",
+        "condition": "lowCutEcho"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.echo",
+        "condition": "echo"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.pingPong",
+        "condition": "mtDelay"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.spiral",
+        "condition": "spiral"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.reverb",
+        "condition": "reverb"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.transformer",
+        "condition": "trans"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.enigmaJet",
+        "condition": "enigmaJet"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.flanger",
+        "condition": "flanger"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.phaser",
+        "condition": "phaser"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.pitchShift",
+        "condition": "pitch"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.slipRoll",
+        "condition": "slipRoll"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.roll",
+        "condition": "roll"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.mobius",
+        "condition": "mobiusSaw"
+      },
+      {
+        "control": "effect.fxSelect",
+        "scope": "fx",
+        "action": "beatFx.type.mobius",
+        "condition": "mobiusTri"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.deckA",
+        "condition": "ch1"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.deckB",
+        "condition": "ch2"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.deckC",
+        "condition": "ch3"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.deckD",
+        "condition": "ch4"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.master",
+        "condition": "master"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.microphone",
+        "condition": "mic"
+      },
+      {
+        "control": "effect.channelSelect",
+        "scope": "fx",
+        "action": "beatFx.target.sampler",
+        "condition": "sampler"
+      }
+    ]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "roll",
+      "slicer",
+      "sampler",
+      "cueLoop",
+      "savedLoop",
+      "slicerLoop",
+      "pitchPlay"
+    ],
+    "rule": {
+      "kind": "bands",
+      "channels": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "width": 16
+    }
+  },
+  "feedback": {
+    "decks": 4,
+    "global": [
+      {
+        "scope": "mixer",
+        "action": "monitoring.masterCue",
+        "state": "masterCued"
+      }
+    ],
+    "deck": [
+      {
+        "kind": "actionNote",
+        "action": "transport.playPause",
+        "state": "playing"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.cue",
+        "state": "cueActive"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.sync",
+        "state": "syncOn"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.quantize",
+        "state": "quantized"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.slip",
+        "state": "slip"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.vinyl",
+        "state": "vinyl"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.keyLock",
+        "state": "keyLocked"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.keySync",
+        "state": "keySynced"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.censor",
+        "state": "censoring"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.syncOff",
+        "state": "master"
+      },
+      {
+        "kind": "actionNote",
+        "action": "loop.in",
+        "state": "looping"
+      },
+      {
+        "kind": "actionNote",
+        "action": "loop.out",
+        "state": "looping"
+      },
+      {
+        "kind": "actionNote",
+        "action": "loop.auto",
+        "state": "looping"
+      },
+      {
+        "kind": "padModeButtons",
+        "count": 4,
+        "shiftLayer": true
+      },
+      {
+        "kind": "deckCc",
+        "number": 33,
+        "state": "jogPosition"
+      },
+      {
+        "kind": "colourPads",
+        "group": "pad",
+        "velocities": {
+          "hotCue1": 1,
+          "hotCue2": 40,
+          "hotCue3": 48,
+          "hotCue4": 21,
+          "hotCue5": 13,
+          "hotCue6": 45,
+          "hotCue7": 53,
+          "hotCue8": 57,
+          "stemVocal": 120,
+          "stemInstrumental": 72,
+          "stemBass": 5,
+          "stemDrums": 63
+        }
+      }
+    ]
+  },
+  "capabilities": [
+    "jogPlatters",
+    "rgbPads",
+    "jogScreens"
+  ],
+  "jogScreen": {
+    "usbVendor": 11123,
+    "usbProduct": 54,
+    "wake": [
+      [
+        240,
+        0,
+        32,
+        127,
+        1,
+        247
+      ],
+      [
+        240,
+        0,
+        32,
+        127,
+        3,
+        1,
+        247
+      ]
+    ]
+  },
+  "channelLevelLeds": {
+    "db": [
+      -24,
+      -18,
+      -12,
+      -6,
+      0,
+      6,
+      9,
+      12,
+      15
+    ]
+  }
+}

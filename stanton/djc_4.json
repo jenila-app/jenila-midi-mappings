@@ -1,0 +1,2211 @@
+{
+  "schemaVersion": 1,
+  "id": "stanton.djc-4",
+  "manufacturer": "Stanton",
+  "model": "DJC.4",
+  "portNames": [
+    "Stanton DJC.4",
+    "DJC.4"
+  ],
+  "deckCount": 4,
+  "defaultSource": "mixxx-community",
+  "sources": {
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Stanton DJC.4 Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.loopHalve",
+      "fig": "C1",
+      "label": "LOOP HALVE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C2",
+      "label": "LOOP HALVE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C3",
+      "label": "LOOP HALVE (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "deck.loopHalve",
+      "fig": "C4",
+      "label": "LOOP HALVE (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C5",
+      "label": "LOOP DOUBLE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C6",
+      "label": "TRIM (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C7",
+      "label": "LOOP DOUBLE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C8",
+      "label": "TRIM (Deck 2)",
+      "gesture": "rotate",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C9",
+      "label": "LOOP DOUBLE (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C10",
+      "label": "TRIM (Deck 3)",
+      "gesture": "rotate",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "deck.loopDouble",
+      "fig": "C11",
+      "label": "LOOP DOUBLE (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "C12",
+      "label": "TRIM (Deck 4)",
+      "gesture": "rotate",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 3
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C13",
+      "label": "LOOP IN (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C14",
+      "label": "LOOP IN (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C15",
+      "label": "LOOP IN (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopIn",
+      "fig": "C16",
+      "label": "LOOP IN (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C17",
+      "label": "EQ HIGH (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C18",
+      "label": "EQ HIGH (Deck 2)",
+      "gesture": "rotate",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C19",
+      "label": "EQ HIGH (Deck 3)",
+      "gesture": "rotate",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "C20",
+      "label": "EQ HIGH (Deck 4)",
+      "gesture": "rotate",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 4
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C21",
+      "label": "LOOP OUT (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C22",
+      "label": "LOOP OUT (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C23",
+      "label": "LOOP OUT (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.loopOut",
+      "fig": "C24",
+      "label": "LOOP OUT (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C25",
+      "label": "EQ MID (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C26",
+      "label": "EQ MID (Deck 2)",
+      "gesture": "rotate",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C27",
+      "label": "EQ MID (Deck 3)",
+      "gesture": "rotate",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "C28",
+      "label": "EQ MID (Deck 4)",
+      "gesture": "rotate",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 5
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C29",
+      "label": "AUTO LOOP (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C30",
+      "label": "AUTO LOOP (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C31",
+      "label": "AUTO LOOP (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.beatLoop4",
+      "fig": "C32",
+      "label": "AUTO LOOP (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C33",
+      "label": "EQ LOW (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C34",
+      "label": "EQ LOW (Deck 2)",
+      "gesture": "rotate",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C35",
+      "label": "EQ LOW (Deck 3)",
+      "gesture": "rotate",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "C36",
+      "label": "EQ LOW (Deck 4)",
+      "gesture": "rotate",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 6
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C37",
+      "label": "CH FADER (Deck 1)",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C38",
+      "label": "CH FADER (Deck 2)",
+      "gesture": "slide",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C39",
+      "label": "CH FADER (Deck 3)",
+      "gesture": "slide",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "C40",
+      "label": "CH FADER (Deck 4)",
+      "gesture": "slide",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 7
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C41",
+      "label": "HOT CUE 1 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C42",
+      "label": "HOT CUE 1 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C43",
+      "label": "HOT CUE 1 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue1",
+      "fig": "C44",
+      "label": "HOT CUE 1 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 8
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C45",
+      "label": "HOT CUE 2 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C46",
+      "label": "HOT CUE 2 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C47",
+      "label": "HOT CUE 2 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue2",
+      "fig": "C48",
+      "label": "HOT CUE 2 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 9
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C49",
+      "label": "HOT CUE 3 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 10
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C50",
+      "label": "HOT CUE 3 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 10
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C51",
+      "label": "HOT CUE 3 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 10
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue3",
+      "fig": "C52",
+      "label": "HOT CUE 3 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 10
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C53",
+      "label": "HOT CUE 4 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C54",
+      "label": "HOT CUE 4 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C55",
+      "label": "HOT CUE 4 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "pads.hotCue4",
+      "fig": "C56",
+      "label": "HOT CUE 4 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 11
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C57",
+      "label": "KEY LOCK (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C58",
+      "label": "KEY LOCK (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C59",
+      "label": "KEY LOCK (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.keyLock",
+      "fig": "C60",
+      "label": "KEY LOCK (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "C61",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 16
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C62",
+      "label": "SYNC (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C63",
+      "label": "SYNC (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C64",
+      "label": "SYNC (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.sync",
+      "fig": "C65",
+      "label": "SYNC (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 18
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.headphonesMix",
+      "fig": "C66",
+      "label": "HEADPHONES MIX",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 19
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.headphonesLevel",
+      "fig": "C67",
+      "label": "HEADPHONES LEVEL",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 20
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C68",
+      "label": "CUE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 23
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C69",
+      "label": "CUE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 23
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C70",
+      "label": "CUE (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 23
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.cue",
+      "fig": "C71",
+      "label": "CUE (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 23
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C72",
+      "label": "PLAY/PAUSE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C73",
+      "label": "PLAY/PAUSE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C74",
+      "label": "PLAY/PAUSE (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "C75",
+      "label": "PLAY/PAUSE (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 24
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C76",
+      "label": "PFL (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C77",
+      "label": "PFL (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C78",
+      "label": "PFL (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "C79",
+      "label": "PFL (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "browser.load",
+      "fig": "C80",
+      "label": "LOAD (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 34
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "browser.load",
+      "fig": "C81",
+      "label": "LOAD (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 34
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "browser.load",
+      "fig": "C82",
+      "label": "LOAD (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 35
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "browser.load",
+      "fig": "C83",
+      "label": "LOAD (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 35
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "mixer.filter",
+      "fig": "C84",
+      "label": "FILTER (Deck 1)",
+      "gesture": "rotate",
+      "channel": 1,
+      "message": {
+        "type": "cc",
+        "number": 36
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "mixer.filter",
+      "fig": "C85",
+      "label": "FILTER (Deck 2)",
+      "gesture": "rotate",
+      "channel": 2,
+      "message": {
+        "type": "cc",
+        "number": 36
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "mixer.filter",
+      "fig": "C86",
+      "label": "FILTER (Deck 3)",
+      "gesture": "rotate",
+      "channel": 3,
+      "message": {
+        "type": "cc",
+        "number": 36
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "mixer.filter",
+      "fig": "C87",
+      "label": "FILTER (Deck 4)",
+      "gesture": "rotate",
+      "channel": 4,
+      "message": {
+        "type": "cc",
+        "number": 36
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C88",
+      "label": "JOG TOUCH (Deck 1)",
+      "gesture": "touch",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C89",
+      "label": "JOG TOUCH (Deck 2)",
+      "gesture": "touch",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C90",
+      "label": "JOG TOUCH (Deck 3)",
+      "gesture": "touch",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "C91",
+      "label": "JOG TOUCH (Deck 4)",
+      "gesture": "touch",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 38
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "pads.clearHotCue1",
+      "fig": "C92",
+      "label": "CLEAR CUE 1 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 58
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "pads.clearHotCue1",
+      "fig": "C93",
+      "label": "CLEAR CUE 1 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 58
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "pads.clearHotCue1",
+      "fig": "C94",
+      "label": "CLEAR CUE 1 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 58
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "pads.clearHotCue1",
+      "fig": "C95",
+      "label": "CLEAR CUE 1 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 58
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "pads.clearHotCue2",
+      "fig": "C96",
+      "label": "CLEAR CUE 2 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 59
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "pads.clearHotCue2",
+      "fig": "C97",
+      "label": "CLEAR CUE 2 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 59
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "pads.clearHotCue2",
+      "fig": "C98",
+      "label": "CLEAR CUE 2 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 59
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "pads.clearHotCue2",
+      "fig": "C99",
+      "label": "CLEAR CUE 2 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 59
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "pads.clearHotCue3",
+      "fig": "C100",
+      "label": "CLEAR CUE 3 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 60
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "pads.clearHotCue3",
+      "fig": "C101",
+      "label": "CLEAR CUE 3 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 60
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "pads.clearHotCue3",
+      "fig": "C102",
+      "label": "CLEAR CUE 3 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 60
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "pads.clearHotCue3",
+      "fig": "C103",
+      "label": "CLEAR CUE 3 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 60
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "pads.clearHotCue4",
+      "fig": "C104",
+      "label": "CLEAR CUE 4 (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 61
+      },
+      "page": 1,
+      "deck": 1
+    },
+    {
+      "id": "pads.clearHotCue4",
+      "fig": "C105",
+      "label": "CLEAR CUE 4 (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 61
+      },
+      "page": 1,
+      "deck": 2
+    },
+    {
+      "id": "pads.clearHotCue4",
+      "fig": "C106",
+      "label": "CLEAR CUE 4 (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 61
+      },
+      "page": 1,
+      "deck": 3
+    },
+    {
+      "id": "pads.clearHotCue4",
+      "fig": "C107",
+      "label": "CLEAR CUE 4 (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 61
+      },
+      "page": 1,
+      "deck": 4
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C108",
+      "label": "QUANTIZE (Deck 1)",
+      "gesture": "press",
+      "channel": 1,
+      "message": {
+        "type": "note",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 1,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C109",
+      "label": "QUANTIZE (Deck 2)",
+      "gesture": "press",
+      "channel": 2,
+      "message": {
+        "type": "note",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 2,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C110",
+      "label": "QUANTIZE (Deck 3)",
+      "gesture": "press",
+      "channel": 3,
+      "message": {
+        "type": "note",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 3,
+      "feedback": "sameAsInput"
+    },
+    {
+      "id": "deck.quantize",
+      "fig": "C111",
+      "label": "QUANTIZE (Deck 4)",
+      "gesture": "press",
+      "channel": 4,
+      "message": {
+        "type": "note",
+        "number": 66
+      },
+      "page": 1,
+      "deck": 4,
+      "feedback": "sameAsInput"
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 720,
+      "source": "mixxx-community",
+      "note": "Standard jog resolution for Stanton DJC.4."
+    }
+  },
+  "mapping": {
+    "id": "stanton-djc-4",
+    "name": "DJC.4",
+    "profileId": "factory.stanton-djc-4",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 4,
+    "perDeck": [],
+    "global": [
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckA",
+        "action": "loop.halve",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckB",
+        "action": "loop.halve",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckC",
+        "action": "loop.halve",
+        "deck": 3
+      },
+      {
+        "control": "deck.loopHalve",
+        "scope": "deckD",
+        "action": "loop.halve",
+        "deck": 4
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckA",
+        "action": "loop.double",
+        "deck": 1
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckA",
+        "action": "mixer.trim",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckB",
+        "action": "loop.double",
+        "deck": 2
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckB",
+        "action": "mixer.trim",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckC",
+        "action": "loop.double",
+        "deck": 3
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckC",
+        "action": "mixer.trim",
+        "deck": 3
+      },
+      {
+        "control": "deck.loopDouble",
+        "scope": "deckD",
+        "action": "loop.double",
+        "deck": 4
+      },
+      {
+        "control": "mixer.trim",
+        "scope": "deckD",
+        "action": "mixer.trim",
+        "deck": 4
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckA",
+        "action": "loop.in",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckB",
+        "action": "loop.in",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckC",
+        "action": "loop.in",
+        "deck": 3
+      },
+      {
+        "control": "deck.loopIn",
+        "scope": "deckD",
+        "action": "loop.in",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckA",
+        "action": "mixer.eqHigh",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckB",
+        "action": "mixer.eqHigh",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckC",
+        "action": "mixer.eqHigh",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqHigh",
+        "scope": "deckD",
+        "action": "mixer.eqHigh",
+        "deck": 4
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckA",
+        "action": "loop.out",
+        "deck": 1
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckB",
+        "action": "loop.out",
+        "deck": 2
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckC",
+        "action": "loop.out",
+        "deck": 3
+      },
+      {
+        "control": "deck.loopOut",
+        "scope": "deckD",
+        "action": "loop.out",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckA",
+        "action": "mixer.eqMid",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckB",
+        "action": "mixer.eqMid",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckC",
+        "action": "mixer.eqMid",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqMid",
+        "scope": "deckD",
+        "action": "mixer.eqMid",
+        "deck": 4
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckA",
+        "action": "loop.auto",
+        "deck": 1
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckB",
+        "action": "loop.auto",
+        "deck": 2
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckC",
+        "action": "loop.auto",
+        "deck": 3
+      },
+      {
+        "control": "deck.beatLoop4",
+        "scope": "deckD",
+        "action": "loop.auto",
+        "deck": 4
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckA",
+        "action": "mixer.eqLow",
+        "deck": 1
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckB",
+        "action": "mixer.eqLow",
+        "deck": 2
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckC",
+        "action": "mixer.eqLow",
+        "deck": 3
+      },
+      {
+        "control": "mixer.eqLow",
+        "scope": "deckD",
+        "action": "mixer.eqLow",
+        "deck": 4
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckA",
+        "action": "mixer.channelVolume",
+        "deck": 1
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckB",
+        "action": "mixer.channelVolume",
+        "deck": 2
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckC",
+        "action": "mixer.channelVolume",
+        "deck": 3
+      },
+      {
+        "control": "mixer.channelFader",
+        "scope": "deckD",
+        "action": "mixer.channelVolume",
+        "deck": 4
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckA",
+        "action": "pads.hotCue1",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckB",
+        "action": "pads.hotCue1",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckC",
+        "action": "pads.hotCue1",
+        "deck": 3
+      },
+      {
+        "control": "pads.hotCue1",
+        "scope": "deckD",
+        "action": "pads.hotCue1",
+        "deck": 4
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckA",
+        "action": "pads.hotCue2",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckB",
+        "action": "pads.hotCue2",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckC",
+        "action": "pads.hotCue2",
+        "deck": 3
+      },
+      {
+        "control": "pads.hotCue2",
+        "scope": "deckD",
+        "action": "pads.hotCue2",
+        "deck": 4
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckA",
+        "action": "pads.hotCue3",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckB",
+        "action": "pads.hotCue3",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckC",
+        "action": "pads.hotCue3",
+        "deck": 3
+      },
+      {
+        "control": "pads.hotCue3",
+        "scope": "deckD",
+        "action": "pads.hotCue3",
+        "deck": 4
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckA",
+        "action": "pads.hotCue4",
+        "deck": 1
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckB",
+        "action": "pads.hotCue4",
+        "deck": 2
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckC",
+        "action": "pads.hotCue4",
+        "deck": 3
+      },
+      {
+        "control": "pads.hotCue4",
+        "scope": "deckD",
+        "action": "pads.hotCue4",
+        "deck": 4
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckA",
+        "action": "transport.keyLock",
+        "deck": 1
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckB",
+        "action": "transport.keyLock",
+        "deck": 2
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckC",
+        "action": "transport.keyLock",
+        "deck": 3
+      },
+      {
+        "control": "deck.keyLock",
+        "scope": "deckD",
+        "action": "transport.keyLock",
+        "deck": 4
+      },
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckA",
+        "action": "transport.sync",
+        "deck": 1
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckB",
+        "action": "transport.sync",
+        "deck": 2
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckC",
+        "action": "transport.sync",
+        "deck": 3
+      },
+      {
+        "control": "deck.sync",
+        "scope": "deckD",
+        "action": "transport.sync",
+        "deck": 4
+      },
+      {
+        "control": "mixer.headphonesMix",
+        "scope": "mixer",
+        "action": "cueMix"
+      },
+      {
+        "control": "mixer.headphonesLevel",
+        "scope": "mixer",
+        "action": "headphoneVolume"
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckA",
+        "action": "transport.cue",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckB",
+        "action": "transport.cue",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckC",
+        "action": "transport.cue",
+        "deck": 3,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.cue",
+        "scope": "deckD",
+        "action": "transport.cue",
+        "deck": 4,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckA",
+        "action": "transport.playPause",
+        "deck": 1
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckB",
+        "action": "transport.playPause",
+        "deck": 2
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckC",
+        "action": "transport.playPause",
+        "deck": 3
+      },
+      {
+        "control": "deck.playPause",
+        "scope": "deckD",
+        "action": "transport.playPause",
+        "deck": 4
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckA",
+        "action": "monitoring.headphoneCue",
+        "deck": 1
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckB",
+        "action": "monitoring.headphoneCue",
+        "deck": 2
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckC",
+        "action": "monitoring.headphoneCue",
+        "deck": 3
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "scope": "deckD",
+        "action": "monitoring.headphoneCue",
+        "deck": 4
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckC",
+        "action": "library.loadTrack",
+        "deck": 3
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckD",
+        "action": "library.loadTrack",
+        "deck": 4
+      },
+      {
+        "control": "mixer.filter",
+        "scope": "deckA",
+        "action": "mixer.filter",
+        "deck": 1
+      },
+      {
+        "control": "mixer.filter",
+        "scope": "deckB",
+        "action": "mixer.filter",
+        "deck": 2
+      },
+      {
+        "control": "mixer.filter",
+        "scope": "deckC",
+        "action": "mixer.filter",
+        "deck": 3
+      },
+      {
+        "control": "mixer.filter",
+        "scope": "deckD",
+        "action": "mixer.filter",
+        "deck": 4
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckA",
+        "action": "transport.jogTouch",
+        "deck": 1,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckB",
+        "action": "transport.jogTouch",
+        "deck": 2,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckC",
+        "action": "transport.jogTouch",
+        "deck": 3,
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.touch",
+        "scope": "deckD",
+        "action": "transport.jogTouch",
+        "deck": 4,
+        "mode": "gate"
+      },
+      {
+        "control": "pads.clearHotCue1",
+        "scope": "deckA",
+        "action": "pads.clearHotCue1",
+        "deck": 1
+      },
+      {
+        "control": "pads.clearHotCue1",
+        "scope": "deckB",
+        "action": "pads.clearHotCue1",
+        "deck": 2
+      },
+      {
+        "control": "pads.clearHotCue1",
+        "scope": "deckC",
+        "action": "pads.clearHotCue1",
+        "deck": 3
+      },
+      {
+        "control": "pads.clearHotCue1",
+        "scope": "deckD",
+        "action": "pads.clearHotCue1",
+        "deck": 4
+      },
+      {
+        "control": "pads.clearHotCue2",
+        "scope": "deckA",
+        "action": "pads.clearHotCue2",
+        "deck": 1
+      },
+      {
+        "control": "pads.clearHotCue2",
+        "scope": "deckB",
+        "action": "pads.clearHotCue2",
+        "deck": 2
+      },
+      {
+        "control": "pads.clearHotCue2",
+        "scope": "deckC",
+        "action": "pads.clearHotCue2",
+        "deck": 3
+      },
+      {
+        "control": "pads.clearHotCue2",
+        "scope": "deckD",
+        "action": "pads.clearHotCue2",
+        "deck": 4
+      },
+      {
+        "control": "pads.clearHotCue3",
+        "scope": "deckA",
+        "action": "pads.clearHotCue3",
+        "deck": 1
+      },
+      {
+        "control": "pads.clearHotCue3",
+        "scope": "deckB",
+        "action": "pads.clearHotCue3",
+        "deck": 2
+      },
+      {
+        "control": "pads.clearHotCue3",
+        "scope": "deckC",
+        "action": "pads.clearHotCue3",
+        "deck": 3
+      },
+      {
+        "control": "pads.clearHotCue3",
+        "scope": "deckD",
+        "action": "pads.clearHotCue3",
+        "deck": 4
+      },
+      {
+        "control": "pads.clearHotCue4",
+        "scope": "deckA",
+        "action": "pads.clearHotCue4",
+        "deck": 1
+      },
+      {
+        "control": "pads.clearHotCue4",
+        "scope": "deckB",
+        "action": "pads.clearHotCue4",
+        "deck": 2
+      },
+      {
+        "control": "pads.clearHotCue4",
+        "scope": "deckC",
+        "action": "pads.clearHotCue4",
+        "deck": 3
+      },
+      {
+        "control": "pads.clearHotCue4",
+        "scope": "deckD",
+        "action": "pads.clearHotCue4",
+        "deck": 4
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckA",
+        "action": "transport.quantize",
+        "deck": 1
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckB",
+        "action": "transport.quantize",
+        "deck": 2
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckC",
+        "action": "transport.quantize",
+        "deck": 3
+      },
+      {
+        "control": "deck.quantize",
+        "scope": "deckD",
+        "action": "transport.quantize",
+        "deck": 4
+      }
+    ]
+  }
+}

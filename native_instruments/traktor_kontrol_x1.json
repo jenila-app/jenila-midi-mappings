@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "native-instruments.traktor-kontrol-x1",
+  "manufacturer": "Native Instruments",
+  "model": "Traktor Kontrol X1",
+  "portNames": [
+    "Traktor Kontrol X1",
+    "Kontrol X1"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-spec",
+  "sources": {
+    "midi-spec": {
+      "kind": "manufacturer",
+      "title": "Native Instruments Traktor Kontrol X1 MIDI Message List",
+      "edition": "1.0"
+    },
+    "mixxx-community": {
+      "kind": "community",
+      "title": "Mixxx Native Instruments Traktor Kontrol X1 Controller Mapping",
+      "edition": "2.5"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pad": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "master": [
+      15
+    ]
+  },
+  "controls": [
+    {
+      "id": "deck.playPause",
+      "fig": "D1",
+      "label": "PLAY",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 14
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.cue",
+      "fig": "D2",
+      "label": "CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 15
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.sync",
+      "fig": "D3",
+      "label": "SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 16
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.shift",
+      "fig": "D4",
+      "label": "SHIFT",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 17
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.tempo",
+      "fig": "D5",
+      "label": "TEMPO",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 0,
+        "lsb": 32
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.jog.top",
+      "fig": "J1",
+      "label": "JOG Platter",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 1,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "J1",
+      "label": "JOG Touch",
+      "gesture": "touch",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "M1",
+      "label": "CH FADER",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 10
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.trim",
+      "fig": "M2",
+      "label": "GAIN",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 16
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.eqHigh",
+      "fig": "M3",
+      "label": "HI",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 17
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.eqMid",
+      "fig": "M4",
+      "label": "MID",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 18
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.eqLow",
+      "fig": "M5",
+      "label": "LOW",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 19
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "M6",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": "master",
+      "message": {
+        "type": "cc",
+        "number": 8
+      },
+      "page": 1
+    },
+    {
+      "id": "pads.pad",
+      "condition": "hotCue",
+      "index": {
+        "count": 8,
+        "step": 1
+      },
+      "fig": "P1-P8",
+      "label": "PAD 1-8",
+      "gesture": "press",
+      "channel": "pad",
+      "message": {
+        "type": "note",
+        "number": 36
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 2880,
+      "source": "midi-spec",
+      "note": "Standard 2880 ticks per turn measured on Haptic Drive motorized jogs."
+    }
+  },
+  "mapping": {
+    "id": "native-instruments-traktor-kontrol-x1",
+    "name": "Traktor Kontrol X1",
+    "profileId": "factory.native-instruments-traktor-kontrol-x1",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-10",
+    "decks": 2,
+    "perDeck": [
+      {
+        "control": "deck.playPause",
+        "action": "transport.playPause"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.cue",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.sync"
+      },
+      {
+        "control": "deck.tempo",
+        "action": "transport.tempo"
+      },
+      {
+        "control": "deck.shift",
+        "action": "transport.shift",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogScratch"
+      },
+      {
+        "control": "deck.jog.touch",
+        "action": "transport.jogTouch",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.channelFader",
+        "action": "mixer.channelVolume"
+      },
+      {
+        "control": "mixer.trim",
+        "action": "mixer.trim"
+      },
+      {
+        "control": "mixer.eqHigh",
+        "action": "mixer.eqHigh"
+      },
+      {
+        "control": "mixer.eqMid",
+        "action": "mixer.eqMid"
+      },
+      {
+        "control": "mixer.eqLow",
+        "action": "mixer.eqLow"
+      },
+      {
+        "pads": [
+          1,
+          8
+        ],
+        "each": [
+          {
+            "control": "pads.pad",
+            "action": "pads.hotCue{pad}",
+            "condition": "hotCue",
+            "mode": "gate"
+          }
+        ]
+      }
+    ],
+    "global": [
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      }
+    ]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue"
+    ],
+    "rule": {
+      "kind": "fixed",
+      "mode": "hotCue"
+    }
+  },
+  "feedback": {
+    "decks": 4,
+    "deck": [
+      {
+        "kind": "actionNote",
+        "action": "transport.playPause",
+        "state": "playing"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.cue",
+        "state": "cueActive"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.sync",
+        "state": "syncOn"
+      }
+    ]
+  },
+  "capabilities": [
+    "jogPlatters",
+    "rgbPads",
+    "jogScreens"
+  ]
+}

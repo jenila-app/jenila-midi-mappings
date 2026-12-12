@@ -1,0 +1,456 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.jenila.com/schema/controller-mapping-1.json",
+  "title": "Jenila controller mapping",
+  "description": "One controller: what its hardware sends (controls, channels, measurements) and what Jenila does with it (mapping, pad modes, lights).",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "manufacturer",
+    "model",
+    "portNames",
+    "deckCount",
+    "defaultSource",
+    "sources",
+    "channelGroups",
+    "controls",
+    "mapping"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string"
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "portNames": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "deckCount": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "defaultSource": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "kind",
+          "title"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "manufacturer",
+              "community",
+              "measurement"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "channelGroups": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        }
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "gesture",
+          "channel",
+          "message"
+        ]
+      }
+    },
+    "measurements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "value",
+          "source"
+        ]
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "profileId",
+        "revision",
+        "updatedAt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "profileId": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "decks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "defaultEncoding": {
+          "enum": [
+            "offsetBinary",
+            "twosComplement",
+            "signMagnitude"
+          ]
+        },
+        "matchPortNames": {
+          "type": "boolean"
+        },
+        "perDeck": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          }
+        },
+        "global": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "padModes": {
+      "type": "object",
+      "required": [
+        "modes"
+      ],
+      "properties": {
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "bands",
+                "fixed"
+              ]
+            },
+            "channels": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "width": {
+              "type": "integer"
+            },
+            "mode": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "feedback": {
+      "type": "object",
+      "properties": {
+        "decks": {
+          "type": "integer"
+        },
+        "global": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/unitLight"
+          }
+        },
+        "deck": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/step"
+          }
+        }
+      }
+    },
+    "catalog": {
+      "type": "object",
+      "required": [
+        "order",
+        "id",
+        "displayName",
+        "manufacturer",
+        "deckCount",
+        "portKeywords"
+      ],
+      "properties": {
+        "order": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        },
+        "deckCount": {
+          "type": "integer"
+        },
+        "portKeywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reference": {
+          "type": "boolean"
+        }
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "jogPlatters",
+          "rgbPads",
+          "jogScreens"
+        ]
+      }
+    },
+    "jogScreen": {
+      "type": "object",
+      "required": [
+        "usbVendor",
+        "usbProduct"
+      ],
+      "properties": {
+        "usbVendor": {
+          "type": "integer"
+        },
+        "usbProduct": {
+          "type": "integer"
+        },
+        "wake": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 255
+            }
+          }
+        }
+      }
+    },
+    "channelLevelLeds": {
+      "type": "object",
+      "required": [
+        "db"
+      ],
+      "properties": {
+        "db": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "properties": {
+        "control": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "modifier": {
+          "type": "string"
+        },
+        "condition": {
+          "type": "string"
+        },
+        "index": {
+          "type": "integer"
+        },
+        "deck": {
+          "type": "integer"
+        },
+        "bindingDeck": {
+          "type": "integer"
+        },
+        "mode": {
+          "enum": [
+            "trigger",
+            "gate",
+            "absolute",
+            "relative"
+          ]
+        },
+        "controlDeck": {
+          "type": "boolean"
+        },
+        "whereAvailable": {
+          "type": "boolean"
+        },
+        "pads": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "each": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "actionNote",
+            "deckCc",
+            "padModeButtons",
+            "padNotes",
+            "colourPads",
+            "padSelect",
+            "stemLeds",
+            "slipRelease"
+          ]
+        },
+        "action": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "shiftLayer": {
+          "type": "boolean"
+        },
+        "group": {
+          "type": "string"
+        },
+        "control": {
+          "type": "string"
+        },
+        "velocities": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 127
+          }
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "scope": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "unitLight": {
+      "type": "object",
+      "required": [
+        "scope",
+        "action",
+        "state"
+      ],
+      "properties": {
+        "scope": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "masterCued"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

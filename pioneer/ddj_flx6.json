@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.ddj-flx6",
+  "manufacturer": "Pioneer DJ",
+  "model": "DDJ-FLX6",
+  "portNames": [
+    "DDJ-FLX6",
+    "Pioneer DDJ-FLX6",
+    "DDJ-FLX6-GT"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-spec",
+  "sources": {
+    "midi-spec": {
+      "kind": "manufacturer",
+      "title": "Pioneer DJ DDJ-FLX6 MIDI Message List",
+      "edition": "1.00"
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4],
+    "pad": [8, 9, 10, 11],
+    "browser": [7]
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "D1", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 11}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.cue", "fig": "D2", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.sync", "fig": "D3", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 88}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.shift", "fig": "D4", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 63}, "page": 1},
+    {"id": "deck.tempo", "fig": "D5", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 0, "lsb": 32}, "page": 1},
+
+    {"id": "deck.jog.top", "condition": "vinylOn", "fig": "J1", "label": "JOG Platter (Vinyl On)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 34, "encoding": "offsetBinary"}, "page": 1},
+    {"id": "deck.jog.top", "condition": "vinylOff", "fig": "J1", "label": "JOG Platter (Vinyl Off)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 35, "encoding": "offsetBinary"}, "page": 1},
+    {"id": "deck.jog.side", "fig": "J1", "label": "JOG Platter (Side)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 33, "encoding": "offsetBinary"}, "page": 1},
+    {"id": "deck.jog.touch", "fig": "J1", "label": "JOG Touch", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 54}, "page": 1},
+
+    {"id": "mixer.channelFader", "fig": "M1", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 19, "lsb": 51}, "page": 1},
+    {"id": "mixer.trim", "fig": "M2", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 4, "lsb": 36}, "page": 1},
+    {"id": "mixer.eqHigh", "fig": "M3", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 7, "lsb": 39}, "page": 1},
+    {"id": "mixer.eqMid", "fig": "M4", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 11, "lsb": 43}, "page": 1},
+    {"id": "mixer.eqLow", "fig": "M5", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 15, "lsb": 47}, "page": 1},
+    {"id": "mixer.crossfader", "fig": "M6", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc14", "msb": 31, "lsb": 63}, "page": 1},
+
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "HOT CUE pad", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 1}
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 2048,
+      "source": "midi-spec",
+      "note": "Standard 2048 ticks per turn measured on full-size DDJ-FLX6 CDJ platters."
+    }
+  },
+  "mapping": {
+    "id": "pioneer-ddj-flx6",
+    "name": "DDJ-FLX6",
+    "profileId": "factory.pioneer-ddj-flx6",
+    "revision": 1,
+    "updatedAt": "2020-11-01",
+    "decks": 4,
+    "perDeck": [
+      {
+        "control": "deck.playPause",
+        "action": "transport.playPause"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.cue",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.sync"
+      },
+      {
+        "control": "deck.tempo",
+        "action": "transport.tempo"
+      },
+      {
+        "control": "deck.shift",
+        "action": "transport.shift",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogScratch",
+        "condition": "vinylOn"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogBend",
+        "condition": "vinylOff"
+      },
+      {
+        "control": "deck.jog.side",
+        "action": "transport.jogBend"
+      },
+      {
+        "control": "deck.jog.touch",
+        "action": "transport.jogTouch",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.channelFader",
+        "action": "mixer.channelVolume"
+      },
+      {
+        "control": "mixer.trim",
+        "action": "mixer.trim"
+      },
+      {
+        "control": "mixer.eqHigh",
+        "action": "mixer.eqHigh"
+      },
+      {
+        "control": "mixer.eqMid",
+        "action": "mixer.eqMid"
+      },
+      {
+        "control": "mixer.eqLow",
+        "action": "mixer.eqLow"
+      },
+      {
+        "pads": [
+          1,
+          8
+        ],
+        "each": [
+          {
+            "control": "pads.pad",
+            "action": "pads.hotCue{pad}",
+            "condition": "hotCue",
+            "mode": "gate"
+          }
+        ]
+      }
+    ],
+    "global": [
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      }
+    ]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue"
+    ],
+    "rule": {
+      "kind": "fixed",
+      "mode": "hotCue"
+    }
+  },
+  "feedback": {
+    "decks": 4,
+    "deck": [
+      {
+        "kind": "actionNote",
+        "action": "transport.playPause",
+        "state": "playing"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.cue",
+        "state": "cueActive"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.sync",
+        "state": "syncOn"
+      },
+      {
+        "kind": "padNotes",
+        "group": "pad"
+      }
+    ]
+  },
+  "catalog": {
+    "order": 8,
+    "id": "pioneer_ddj_flx6",
+    "displayName": "Pioneer DDJ-FLX6 (4-Deck)",
+    "manufacturer": "Pioneer DJ",
+    "deckCount": 4,
+    "portKeywords": [
+      "ddj-flx6",
+      "ddj flx6",
+      "flx6",
+      "ddj-flx6-gt",
+      "flx6-gt"
+    ]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ]
+}
