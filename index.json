@@ -748,6 +748,17 @@
       ]
     },
     {
+      "file": "numark/mixtrack_go.json",
+      "id": "numark-mixtrack-go",
+      "maker": "Numark",
+      "model": "Mixtrack Go",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-13",
+      "sha256": "f9bdb22efaae7a30dc6735958c9ce5a950f232a4ffb5e810360079d182a5075f"
+    },
+    {
       "file": "numark/mixtrack_platinum.json",
       "id": "numark-mixtrack-platinum",
       "maker": "Numark",

@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "id": "numark.mixtrack-go",
+  "manufacturer": "Numark",
+  "model": "Mixtrack Go",
+  "portNames": [
+    "Numark MixTrack Go",
+    "MixTrack Go",
+    "Mixtrack Go"
+  ],
+  "deckCount": 2,
+  "defaultSource": "capture",
+  "sources": {
+    "capture": {
+      "kind": "measurement",
+      "title": "MIDI capture of a Mixtrack Go, every control touched in turn, with and without SHIFT",
+      "edition": "2026-12-13"
+    }
+  },
+  "channelGroups": {
+    "deck": [
+      1,
+      2
+    ],
+    "pads": [
+      5,
+      6
+    ],
+    "master": [
+      16
+    ],
+    "browser": [
+      16
+    ]
+  },
+  "controls": [
+    {
+      "id": "browser.rotate",
+      "fig": "B1",
+      "label": "BROWSE (turn)",
+      "gesture": "rotate",
+      "channel": "browser",
+      "message": {
+        "type": "relative",
+        "number": 0,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.select",
+      "fig": "B2",
+      "label": "BROWSE (push)",
+      "gesture": "press",
+      "channel": "browser",
+      "message": {
+        "type": "note",
+        "number": 7
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 1,
+      "fig": "B3",
+      "label": "LOAD (deck 1)",
+      "gesture": "press",
+      "channel": 16,
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "page": 1
+    },
+    {
+      "id": "browser.load",
+      "deck": 2,
+      "fig": "B4",
+      "label": "LOAD (deck 2)",
+      "gesture": "press",
+      "channel": 16,
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.shift",
+      "fig": "D1",
+      "label": "SHIFT",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 32
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.playPause",
+      "fig": "D2",
+      "label": "PLAY",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.playPause",
+      "modifier": "shift",
+      "fig": "D2",
+      "label": "PLAY (SHIFT)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 4
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.cue",
+      "fig": "D3",
+      "label": "CUE",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 1
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.cue",
+      "modifier": "shift",
+      "fig": "D3",
+      "label": "CUE (SHIFT)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 5
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.sync",
+      "fig": "D4",
+      "label": "SYNC",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 2
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "deck.sync",
+      "modifier": "shift",
+      "fig": "D4",
+      "label": "SYNC (SHIFT)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 3
+      },
+      "page": 1
+    },
+    {
+      "id": "stems.vocal",
+      "fig": "S1",
+      "label": "ACAPELLA",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 70
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "stems.vocal",
+      "modifier": "shift",
+      "fig": "S1",
+      "label": "ACAPELLA (SHIFT)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 71
+      },
+      "page": 1
+    },
+    {
+      "id": "stems.instrumental",
+      "fig": "S2",
+      "label": "INSTRUM",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 72
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "stems.instrumental",
+      "modifier": "shift",
+      "fig": "S2",
+      "label": "INSTRUM (SHIFT)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 73
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.tempo",
+      "fig": "T1",
+      "label": "PITCH",
+      "gesture": "slide",
+      "channel": "deck",
+      "message": {
+        "type": "cc14",
+        "msb": 9,
+        "lsb": 41
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.jog.top",
+      "fig": "J1",
+      "label": "JOG",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 6,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.jog.top",
+      "modifier": "shift",
+      "fig": "J1",
+      "label": "JOG (SHIFT)",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "relative",
+        "number": 43,
+        "encoding": "twosComplement"
+      },
+      "page": 1
+    },
+    {
+      "id": "deck.jog.touch",
+      "fig": "J1",
+      "label": "JOG (touch)",
+      "gesture": "touch",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 80
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.channelFader",
+      "fig": "M5",
+      "label": "LEVEL",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 22
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.filter",
+      "fig": "M6",
+      "label": "FILTER",
+      "gesture": "rotate",
+      "channel": "deck",
+      "message": {
+        "type": "cc",
+        "number": 26
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.headphoneCue",
+      "fig": "M7",
+      "label": "CUE (headphones)",
+      "gesture": "press",
+      "channel": "deck",
+      "message": {
+        "type": "note",
+        "number": 27
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "pads.pad",
+      "condition": "hotCue",
+      "index": {
+        "count": 4,
+        "step": 1
+      },
+      "fig": "P1-P4",
+      "label": "PAD 1-4",
+      "gesture": "press",
+      "channel": "pads",
+      "message": {
+        "type": "note",
+        "number": 20
+      },
+      "feedback": "sameAsInput",
+      "page": 1
+    },
+    {
+      "id": "pads.pad",
+      "modifier": "shift",
+      "condition": "hotCue",
+      "index": {
+        "count": 4,
+        "step": 1
+      },
+      "fig": "P1-P4",
+      "label": "PAD 1-4 (SHIFT)",
+      "gesture": "press",
+      "channel": "pads",
+      "message": {
+        "type": "note",
+        "number": 28
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.masterLevel",
+      "fig": "M8",
+      "label": "MAIN LEVEL",
+      "gesture": "rotate",
+      "channel": "master",
+      "message": {
+        "type": "cc",
+        "number": 10
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.headphonesLevel",
+      "fig": "M9",
+      "label": "CUE LEVEL",
+      "gesture": "rotate",
+      "channel": "master",
+      "message": {
+        "type": "cc",
+        "number": 12
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.crossfader",
+      "fig": "M10",
+      "label": "CROSSFADER",
+      "gesture": "slide",
+      "channel": "master",
+      "message": {
+        "type": "cc",
+        "number": 8
+      },
+      "page": 1
+    },
+    {
+      "id": "mixer.fadeFx",
+      "fig": "M11",
+      "label": "FADE FX",
+      "gesture": "press",
+      "channel": "master",
+      "message": {
+        "type": "note",
+        "number": 70
+      },
+      "page": 1
+    }
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 280,
+      "source": "capture",
+      "note": "Turned by hand: 259 and 296 ticks for one turn; to refine with a marked turn."
+    }
+  },
+  "mapping": {
+    "id": "numark-mixtrack-go",
+    "name": "Mixtrack Go",
+    "profileId": "factory.numark-mixtrack-go",
+    "revision": 1,
+    "defaultEncoding": "twosComplement",
+    "updatedAt": "2026-12-13",
+    "decks": 2,
+    "perDeck": [
+      {
+        "control": "deck.shift",
+        "action": "transport.shift",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.playPause",
+        "action": "transport.playPause"
+      },
+      {
+        "control": "deck.playPause",
+        "action": "transport.stutter",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.cue",
+        "mode": "gate"
+      },
+      {
+        "control": "deck.cue",
+        "action": "transport.jumpToStart",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.sync"
+      },
+      {
+        "control": "deck.sync",
+        "action": "transport.syncOff",
+        "modifier": "shift"
+      },
+      {
+        "control": "stems.vocal",
+        "action": "stems.vocal.toggle"
+      },
+      {
+        "control": "stems.instrumental",
+        "action": "stems.instrumental.toggle"
+      },
+      {
+        "control": "deck.tempo",
+        "action": "transport.tempo"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogScratch"
+      },
+      {
+        "control": "deck.jog.top",
+        "action": "transport.jogSearch",
+        "modifier": "shift"
+      },
+      {
+        "control": "deck.jog.touch",
+        "action": "transport.jogTouch",
+        "mode": "gate"
+      },
+      {
+        "control": "mixer.channelFader",
+        "action": "mixer.channelVolume"
+      },
+      {
+        "control": "mixer.filter",
+        "action": "mixer.filter"
+      },
+      {
+        "control": "mixer.headphoneCue",
+        "action": "monitoring.headphoneCue"
+      },
+      {
+        "pads": [
+          1,
+          4
+        ],
+        "each": [
+          {
+            "control": "pads.pad",
+            "action": "pads.hotCue{pad}",
+            "condition": "hotCue",
+            "mode": "gate"
+          },
+          {
+            "control": "pads.pad",
+            "action": "pads.clearHotCue{pad}",
+            "condition": "hotCue",
+            "modifier": "shift",
+            "mode": "gate"
+          }
+        ]
+      }
+    ],
+    "global": [
+      {
+        "control": "browser.rotate",
+        "scope": "library",
+        "action": "browse"
+      },
+      {
+        "control": "browser.select",
+        "scope": "library",
+        "action": "openOrEnter"
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckA",
+        "action": "library.loadTrack",
+        "deck": 1
+      },
+      {
+        "control": "browser.load",
+        "scope": "deckB",
+        "action": "library.loadTrack",
+        "deck": 2
+      },
+      {
+        "control": "mixer.masterLevel",
+        "scope": "mixer",
+        "action": "masterLevel"
+      },
+      {
+        "control": "mixer.headphonesLevel",
+        "scope": "monitoring",
+        "action": "headphoneVolume"
+      },
+      {
+        "control": "mixer.crossfader",
+        "scope": "mixer",
+        "action": "crossfader"
+      }
+    ]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue"
+    ],
+    "rule": {
+      "kind": "fixed",
+      "mode": "hotCue"
+    }
+  },
+  "feedback": {
+    "decks": 2,
+    "deck": [
+      {
+        "kind": "actionNote",
+        "action": "transport.playPause",
+        "state": "playing"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.cue",
+        "state": "cueActive"
+      },
+      {
+        "kind": "actionNote",
+        "action": "transport.sync",
+        "state": "syncOn"
+      },
+      {
+        "kind": "actionNote",
+        "action": "stems.vocal",
+        "state": "vocalsOnly"
+      },
+      {
+        "kind": "actionNote",
+        "action": "stems.instrumental",
+        "state": "allButVocals"
+      },
+      {
+        "kind": "padNotes",
+        "group": "pads"
+      }
+    ]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ]
+}
