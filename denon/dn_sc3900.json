@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "denon.dn-sc3900",
+  "manufacturer": "Denon DJ",
+  "model": "DN-SC3900",
+  "portNames": [
+    "DN-SC3900",
+    "Denon DJ DN-SC3900"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DN-SC3900 owner's manual, MIDI command list",
+      "edition": "2013-05-13",
+      "url": "https://cdn.inmusicbrands.com/denondj/legacy/sc3900/sc3900em-om-20130513-en.pdf",
+      "note": "The unit sends on the MIDI channel chosen on it. Set the first unit to channel 1 and the second to 2. The motorized platter is left out: it sends no touch message, so Jenila could not tell a scratch from its own rotation."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2]
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 29},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 7},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 13},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 13},
+    {"id": "deck.searchForward", "fig": "-", "label": "FAST SEARCH +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 39},
+    {"id": "deck.searchBack", "fig": "-", "label": "FAST SEARCH -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 39},
+    {"id": "deck.loopIn", "fig": "-", "label": "A", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 39},
+    {"id": "deck.loopOut", "fig": "-", "label": "B", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 7},
+    {"id": "deck.reloopExit", "fig": "-", "label": "EXIT/RELOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 39},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 13},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 5}, "page": 13},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 4}, "page": 11},
+    {"id": "deck.autoLoop", "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 29}, "page": 7},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 107}, "page": 39},
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 96}, "page": 39},
+    {"id": "deck.censor", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 70}, "page": 39},
+    {"id": "deck.tempo", "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 122}, "page": 39, "note": "The slider sends its fine value on controller 123, which Jenila cannot pair with 122: only the coarse value is read."},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 7},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 7},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 7},
+    {"id": "pads.hotCue4", "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "page": 7}
+  ],
+  "mapping": {
+    "id": "denon-dn-sc3900",
+    "name": "DN-SC3900",
+    "profileId": "factory.denon-dn-sc3900",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.autoLoop", "action": "loop.auto"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.shift", "action": "transport.shift", "mode": "gate"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.tempo", "action": "transport.tempo"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"},
+      {"control": "pads.hotCue4", "action": "pads.hotCue4", "mode": "gate"}
+    ],
+    "global": []
+  }
+}

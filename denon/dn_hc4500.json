@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "denon.dn-hc4500",
+  "manufacturer": "Denon DJ",
+  "model": "DN-HC4500",
+  "portNames": [
+    "DN-HC4500",
+    "Denon DJ DN-HC4500"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DN-HC4500 MIDI command list",
+      "url": "https://cdn.inmusicbrands.com/denondj/legacy/dnhc4500/DN-HC4500_midicommandlist.pdf",
+      "note": "The list does not say which channel each side uses. Channels 1 and 2 are a reading, not checked on the unit. The pitch slider sends MIDI pitch bend, which Jenila cannot read: it is left out."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 1},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 1},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 1},
+    {"id": "deck.searchForward", "fig": "-", "label": "FAST SEARCH +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 1},
+    {"id": "deck.searchBack", "fig": "-", "label": "FAST SEARCH -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 1},
+    {"id": "deck.loopIn", "fig": "-", "label": "A1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 1},
+    {"id": "deck.loopOut", "fig": "-", "label": "B", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 1},
+    {"id": "deck.reloopExit", "fig": "-", "label": "EXIT/RELOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 1},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 81}, "page": 1},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 81, "encoding": "offsetBinary"}, "page": 1},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 1},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 2},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 2},
+    {"id": "pads.hotCue4", "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "page": 1},
+    {"id": "pads.hotCue5", "fig": "-", "label": "HOT CUE 5", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 33}, "page": 1}
+  ],
+  "mapping": {
+    "id": "denon-dn-hc4500",
+    "name": "DN-HC4500",
+    "profileId": "factory.denon-dn-hc4500",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"},
+      {"control": "pads.hotCue4", "action": "pads.hotCue4", "mode": "gate"},
+      {"control": "pads.hotCue5", "action": "pads.hotCue5", "mode": "gate"}
+    ],
+    "global": []
+  }
+}

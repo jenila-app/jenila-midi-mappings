@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "denon.dn-s3700",
+  "manufacturer": "Denon DJ",
+  "model": "DN-S3700",
+  "portNames": [
+    "DN-S3700",
+    "Denon DJ DN-S3700"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DN-S3700 MIDI command list",
+      "url": "https://cdn.inmusicbrands.com/denondj/legacy/dns3700/dns3700-midi-command-list.pdf",
+      "note": "The unit sends on the MIDI channel chosen on it. Set the first unit to channel 1 and the second to 2. The pitch slider sends MIDI pitch bend, which Jenila cannot read: it is left out. The motorized platter is left out: it sends no touch message, so Jenila could not tell a scratch from its own rotation."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2]
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 2},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 1},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 1},
+    {"id": "deck.searchForward", "fig": "-", "label": "FAST SEARCH +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 1},
+    {"id": "deck.searchBack", "fig": "-", "label": "FAST SEARCH -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 1},
+    {"id": "deck.loopIn", "fig": "-", "label": "A", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 1},
+    {"id": "deck.loopOut", "fig": "-", "label": "B", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 1},
+    {"id": "deck.reloopExit", "fig": "-", "label": "EXIT/RELOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 1},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "deck.autoLoop", "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 29}, "page": 1},
+    {"id": "deck.censor", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 70}, "page": 2},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 1},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 3},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 1}
+  ],
+  "mapping": {
+    "id": "denon-dn-s3700",
+    "name": "DN-S3700",
+    "profileId": "factory.denon-dn-s3700",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.autoLoop", "action": "loop.auto"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"}
+    ],
+    "global": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "denon.dn-s1200",
+  "manufacturer": "Denon DJ",
+  "model": "DN-S1200",
+  "portNames": [
+    "DN-S1200",
+    "Denon DJ DN-S1200"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DN-S1200 MIDI command list",
+      "url": "https://cdn.inmusicbrands.com/denondj/legacy/dns1200/DN-S1200_midicommandlist.pdf",
+      "note": "The unit sends on the MIDI channel chosen on it. Set the first unit to channel 1 and the second to 2. The pitch slider sends MIDI pitch bend, which Jenila cannot read: it is left out."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 1},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 1},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 1},
+    {"id": "deck.searchForward", "fig": "-", "label": "FAST SEARCH +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 1},
+    {"id": "deck.searchBack", "fig": "-", "label": "FAST SEARCH -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 1},
+    {"id": "deck.loopIn", "fig": "-", "label": "A1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 1},
+    {"id": "deck.loopOut", "fig": "-", "label": "B", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 1},
+    {"id": "deck.reloopExit", "fig": "-", "label": "EXIT/RELOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 1},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 81}, "page": 1},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 81, "encoding": "offsetBinary"}, "page": 1},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "deck.censor", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 70}, "page": 1}
+  ],
+  "measurements": {
+    "jog.ticksPerRevolution": {
+      "value": 1480,
+      "source": "midi-list",
+      "note": "The list gives 1480 pulses a turn."
+    }
+  },
+  "mapping": {
+    "id": "denon-dn-s1200",
+    "name": "DN-S1200",
+    "profileId": "factory.denon-dn-s1200",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"}
+    ],
+    "global": []
+  }
+}

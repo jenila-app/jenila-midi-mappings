@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.djm-s5",
+  "manufacturer": "Pioneer DJ",
+  "model": "DJM-S5",
+  "portNames": [
+    "DJM-S5",
+    "Pioneer DJ DJM-S5"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DJM-S5 List of MIDI messages",
+      "edition": "1.00, 2022",
+      "url": "https://downloads.support.alphatheta.com/software_info/dj-mixers/DJM-S5/DJM-S5_MIDI_Message_v100_E.pdf",
+      "note": "The mixer processes the audio it plays itself: the knobs and faders also move the software's own mixer."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2],
+    "pad": [8, 9],
+    "browser": [7]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "roll",
+      "savedLoop",
+      "sampler"
+    ],
+    "rule": {"kind": "bands", "channels": [7, 8], "width": 16}
+  },
+  "feedback": {
+    "decks": 2,
+    "deck": [
+      {"kind": "padModeButtons", "count": 4},
+      {"kind": "padNotes", "group": "pad"}
+    ]
+  },
+  "capabilities": [
+    "rgbPads"
+  ],
+  "controls": [
+    {"id": "mixer.trim", "fig": "M1", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 4, "lsb": 36}, "page": 2},
+    {"id": "mixer.eqHigh", "fig": "M2", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 7, "lsb": 39}, "page": 2},
+    {"id": "mixer.eqMid", "fig": "M3", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 11, "lsb": 43}, "page": 2},
+    {"id": "mixer.eqLow", "fig": "M4", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 15, "lsb": 47}, "page": 2},
+    {"id": "mixer.channelFader", "fig": "M8", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 19, "lsb": 51}, "page": 2},
+    {"id": "mixer.filter", "fig": "M5", "label": "FILTER", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 1, "lsb": 33}, "page": 2},
+    {"id": "mixer.crossfader", "fig": "M9", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc14", "msb": 31, "lsb": 63}, "page": 2},
+    {"id": "mixer.masterLevel", "fig": "M7", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 8, "lsb": 40}, "page": 2},
+    {"id": "mixer.boothLevel", "fig": "M6", "label": "BOOTH LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 9, "lsb": 41}, "page": 2},
+    {"id": "mixer.headphonesMix", "fig": "M11", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 12, "lsb": 44}, "page": 2},
+    {"id": "mixer.headphonesLevel", "fig": "M10", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 13, "lsb": 45}, "page": 2},
+    {"id": "mixer.faderStart.play", "modifier": "shift", "condition": "zeroToNotZero", "fig": "M8", "label": "CH FADER (fader start)", "gesture": "slide", "channel": "deck", "message": {"type": "note", "number": 102}, "page": 2},
+    {"id": "deck.shift", "fig": "P6", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 63}, "page": 6},
+    {"id": "browser.rotate", "fig": "B1", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 64, "encoding": "twosComplement"}, "page": 2},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "B1", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 100, "encoding": "twosComplement"}, "page": 2},
+    {"id": "browser.select", "fig": "B2", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 65}, "page": 2},
+    {"id": "browser.select", "modifier": "shift", "fig": "B2", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 66}, "page": 2},
+    {"id": "browser.load", "fig": "B2", "label": "LOAD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 70}, "page": 2},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 4, "step": 1}, "fig": "P1", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 4, "step": 1}, "fig": "P1", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "roll", "index": {"count": 4, "step": 1}, "fig": "P1", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "roll", "modifier": "shift", "index": {"count": 4, "step": 1}, "fig": "-", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 24}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "savedLoop", "index": {"count": 4, "step": 1}, "fig": "-", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "savedLoop", "modifier": "shift", "index": {"count": 4, "step": 1}, "fig": "-", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 4, "step": 1}, "fig": "-", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 4, "step": 1}, "fig": "-", "label": "PAD 1-4", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 56}, "feedback": "sameAsInput", "page": 3, "note": "The list numbers the pad modes without naming them. The names follow the DJM-S7, whose mode buttons send the same notes."},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 27}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.mode.roll", "fig": "P3", "label": "ROLL mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 30}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.mode.savedLoop", "fig": "-", "label": "SAVED LOOP mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.sampler", "fig": "-", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 34}, "feedback": "sameAsInput", "page": 6}
+  ],
+  "mapping": {
+    "id": "pioneer-djm-s5",
+    "name": "DJM-S5",
+    "profileId": "factory.pioneer-djm-s5",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "mixer.trim", "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "action": "mixer.channelVolume"},
+      {"control": "mixer.filter", "action": "mixer.filter"},
+      {"control": "mixer.faderStart.play", "action": "transport.faderPlay", "modifier": "shift", "condition": "zeroToNotZero"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.roll", "action": "pads.mode.roll"},
+      {"control": "pads.mode.savedLoop", "action": "pads.mode.savedLoop"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"pads": [1, 4], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "roll", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "roll", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.boothLevel", "scope": "mixer", "action": "monitoring.boothLevel"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"},
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "mode": "gate"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"}
+    ]
+  }
+}

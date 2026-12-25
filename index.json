@@ -9,6 +9,22 @@
   ],
   "mappings": [
     {
+      "file": "allen_and_heath/xone_k1.json",
+      "id": "allen-heath-xone-k1",
+      "maker": "Allen & Heath",
+      "model": "Xone:K1",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "530496c10e8e25412c3ec63c6beb7503174150f6a229646654d5cc92092b5c0d",
+      "deckCount": 4,
+      "portKeywords": [
+        "xone:k1",
+        "allen & heath xone:k1"
+      ]
+    },
+    {
       "file": "allen_and_heath/xone_k2.json",
       "id": "allen-heath-xone-k2",
       "maker": "Allen & Heath",
@@ -58,6 +74,22 @@
       ]
     },
     {
+      "file": "alphatheta/euphonia.json",
+      "id": "alphatheta-euphonia",
+      "maker": "AlphaTheta",
+      "model": "euphonia",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "7901d21e36f23796e3f85c0ba704caadc7ebb54be98bba5cb5a2133939ea78ff",
+      "deckCount": 4,
+      "portKeywords": [
+        "euphonia",
+        "alphatheta euphonia"
+      ]
+    },
+    {
       "file": "alphatheta/omnis_duo.json",
       "id": "alphatheta-omnis-duo",
       "maker": "AlphaTheta",
@@ -90,6 +122,54 @@
       ]
     },
     {
+      "file": "denon/dn_hc4500.json",
+      "id": "denon-dn-hc4500",
+      "maker": "Denon DJ",
+      "model": "DN-HC4500",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "44dbfcfc48eb28d39ae062f5dd3cc8a837ba319973b5916a574e791730b2170b",
+      "deckCount": 2,
+      "portKeywords": [
+        "dn-hc4500",
+        "denon dj dn-hc4500"
+      ]
+    },
+    {
+      "file": "denon/dn_s1200.json",
+      "id": "denon-dn-s1200",
+      "maker": "Denon DJ",
+      "model": "DN-S1200",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "8fbb1db351b1f4a3f70cd6691c7296689672a188a94d4e07f53a884339a21194",
+      "deckCount": 2,
+      "portKeywords": [
+        "dn-s1200",
+        "denon dj dn-s1200"
+      ]
+    },
+    {
+      "file": "denon/dn_s3700.json",
+      "id": "denon-dn-s3700",
+      "maker": "Denon DJ",
+      "model": "DN-S3700",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "e698702955bedf8f1a71c6ceb0abec2c784c27bcdcac162a4c6f77e79dece7a5",
+      "deckCount": 2,
+      "portKeywords": [
+        "dn-s3700",
+        "denon dj dn-s3700"
+      ]
+    },
+    {
       "file": "denon/dn_sc2000.json",
       "id": "denon-dn-sc2000",
       "maker": "Denon DJ",
@@ -103,6 +183,22 @@
       "portKeywords": [
         "dn-sc2000",
         "denon dn-sc2000"
+      ]
+    },
+    {
+      "file": "denon/dn_sc3900.json",
+      "id": "denon-dn-sc3900",
+      "maker": "Denon DJ",
+      "model": "DN-SC3900",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "90642d82dbe9ad2b23520975d6a819f5e0317b4c56484f90ecd06181a49f9300",
+      "deckCount": 2,
+      "portKeywords": [
+        "dn-sc3900",
+        "denon dj dn-sc3900"
       ]
     },
     {
@@ -156,6 +252,23 @@
       ]
     },
     {
+      "file": "denon/mc6000.json",
+      "id": "denon-dn-mc6000",
+      "maker": "Denon DJ",
+      "model": "DN-MC6000",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "a867707bfc93222276b2746b2ee3b49a64762231010ccac13128dd88e0fdb7f4",
+      "deckCount": 4,
+      "portKeywords": [
+        "mc6000",
+        "dn-mc6000",
+        "denon dj mc6000"
+      ]
+    },
+    {
       "file": "denon/mc6000mk2.json",
       "id": "denon-mc6000mk2",
       "maker": "Denon DJ",
@@ -186,6 +299,22 @@
       "portKeywords": [
         "mcx8000",
         "denon dj mcx8000"
+      ]
+    },
+    {
+      "file": "hercules/dj_4set.json",
+      "id": "hercules-dj-4set",
+      "maker": "Hercules",
+      "model": "DJ 4Set",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "5701a3f1c41cf000c862e3b799cf3c9b52d0cd2ef2ff88453051f24683873db5",
+      "deckCount": 4,
+      "portKeywords": [
+        "dj 4set",
+        "hercules dj 4set"
       ]
     },
     {
@@ -235,6 +364,22 @@
         "dj console rmx 2",
         "hercules dj console rmx 2",
         "rmx2"
+      ]
+    },
+    {
+      "file": "hercules/dj_control_mp3.json",
+      "id": "hercules-dj-control-mp3",
+      "maker": "Hercules",
+      "model": "DJ Control MP3",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "f1dea32acb076f70c7878298ea03574572f3db33662271075af648b96edb2450",
+      "deckCount": 2,
+      "portKeywords": [
+        "dj control mp3",
+        "hercules dj control mp3"
       ]
     },
     {
@@ -858,6 +1003,22 @@
       ]
     },
     {
+      "file": "pioneer/ddj_xp1.json",
+      "id": "pioneer-ddj-xp1",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-XP1",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "9eb6a695131ab568266348029c48e46e774ce949691d9ceb9298b633f379d710",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-xp1",
+        "pioneer dj ddj-xp1"
+      ]
+    },
+    {
       "file": "pioneer/ddj_xp2.json",
       "id": "pioneer-ddj-xp2",
       "maker": "Pioneer DJ",
@@ -874,6 +1035,54 @@
       ]
     },
     {
+      "file": "pioneer/djm_s5.json",
+      "id": "pioneer-djm-s5",
+      "maker": "Pioneer DJ",
+      "model": "DJM-S5",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "8ee7456d91a36742eb05af33f776f880923dad15fd954d947e49747c6a9192b4",
+      "deckCount": 2,
+      "portKeywords": [
+        "djm-s5",
+        "pioneer dj djm-s5"
+      ]
+    },
+    {
+      "file": "pioneer/djm_s7.json",
+      "id": "pioneer-djm-s7",
+      "maker": "Pioneer DJ",
+      "model": "DJM-S7",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "6ccbcdd6e9ad0e5b66a9b5b1cbee36ba9fa298badc928246bd3540a43934c039",
+      "deckCount": 2,
+      "portKeywords": [
+        "djm-s7",
+        "pioneer dj djm-s7"
+      ]
+    },
+    {
+      "file": "pioneer/djm_s9.json",
+      "id": "pioneer-djm-s9",
+      "maker": "Pioneer DJ",
+      "model": "DJM-S9",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "b1a69399bc17ad2ddc285acb447b4739c284292461c2ae199bc1ef8a9c674287",
+      "deckCount": 2,
+      "portKeywords": [
+        "djm-s9",
+        "pioneer dj djm-s9"
+      ]
+    },
+    {
       "file": "pioneer/opus_quad.json",
       "id": "pioneer-opus-quad",
       "maker": "Pioneer DJ",
@@ -887,6 +1096,38 @@
       "portKeywords": [
         "opus-quad",
         "pioneer dj opus-quad"
+      ]
+    },
+    {
+      "file": "pioneer/xdj_rx.json",
+      "id": "pioneer-xdj-rx",
+      "maker": "Pioneer DJ",
+      "model": "XDJ-RX",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "3e6b39b485583f4c739c06d5023e96ed1780aacfcc852e563b025b466789e322",
+      "deckCount": 2,
+      "portKeywords": [
+        "xdj-rx",
+        "pioneer dj xdj-rx"
+      ]
+    },
+    {
+      "file": "pioneer/xdj_rx2.json",
+      "id": "pioneer-xdj-rx2",
+      "maker": "Pioneer DJ",
+      "model": "XDJ-RX2",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "72670cc2479ee6646357934c0f373ee1c9257acf463f1ed473a292f4778ada0a",
+      "deckCount": 4,
+      "portKeywords": [
+        "xdj-rx2",
+        "pioneer dj xdj-rx2"
       ]
     },
     {
@@ -988,6 +1229,22 @@
       ]
     },
     {
+      "file": "reloop/neon.json",
+      "id": "reloop-neon",
+      "maker": "Reloop",
+      "model": "Neon",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "f02d10431d35dcaf9419e4e6b70bcf051fbfa7e27d7616f8ee2483bf6645c8fa",
+      "deckCount": 4,
+      "portKeywords": [
+        "neon",
+        "reloop neon"
+      ]
+    },
+    {
       "file": "reloop/rmx_90_dvs.json",
       "id": "reloop-rmx-90-dvs",
       "maker": "Reloop",
@@ -1017,6 +1274,22 @@
       "portKeywords": [
         "terminal mix 8",
         "reloop terminal mix 8"
+      ]
+    },
+    {
+      "file": "roland/dj_707m.json",
+      "id": "roland-dj-707m",
+      "maker": "Roland",
+      "model": "DJ-707M",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "558e26305468cc5e5525ea9cd4a283dc14b5db1c23721558c75a101364942472",
+      "deckCount": 4,
+      "portKeywords": [
+        "dj-707m",
+        "roland dj-707m"
       ]
     }
   ]

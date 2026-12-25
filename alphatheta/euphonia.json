@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "alphatheta.euphonia",
+  "manufacturer": "AlphaTheta",
+  "model": "euphonia",
+  "portNames": [
+    "euphonia",
+    "AlphaTheta euphonia"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "euphonia MIDI Message List",
+      "edition": "1.0, 2024",
+      "url": "https://downloads.support.alphatheta.com/software_info/dj-mixers/euphonia/euphonia_MIDI_Message_List_E10.pdf",
+      "note": "CUE is left out: the mixer sends on and off in turn, which the software's own switch would lose track of. The mixer processes the audio it plays itself: the knobs and faders also move the software's own mixer."
+    }
+  },
+  "channelGroups": {
+    "mixer": [1]
+  },
+  "controls": [
+    {"id": "mixer.trim", "deck": 1, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 1}, "page": 2},
+    {"id": "mixer.trim", "deck": 2, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 6}, "page": 2},
+    {"id": "mixer.trim", "deck": 3, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 12}, "page": 2},
+    {"id": "mixer.trim", "deck": 4, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 80}, "page": 3},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 2}, "page": 2},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 7}, "page": 2},
+    {"id": "mixer.eqHigh", "deck": 3, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 14}, "page": 2},
+    {"id": "mixer.eqHigh", "deck": 4, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 81}, "page": 3},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 3}, "page": 2},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 8}, "page": 2},
+    {"id": "mixer.eqMid", "deck": 3, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 15}, "page": 2},
+    {"id": "mixer.eqMid", "deck": 4, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 92}, "page": 3},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 4}, "page": 2},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 9}, "page": 2},
+    {"id": "mixer.eqLow", "deck": 3, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 21}, "page": 2},
+    {"id": "mixer.eqLow", "deck": 4, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 82}, "page": 3},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH ROTARY VOLUME", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 17}, "page": 2},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH ROTARY VOLUME", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 18}, "page": 2},
+    {"id": "mixer.channelFader", "deck": 3, "fig": "-", "label": "CH ROTARY VOLUME", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 19}, "page": 2},
+    {"id": "mixer.channelFader", "deck": 4, "fig": "-", "label": "CH ROTARY VOLUME", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 20}, "page": 3},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 24}, "page": 3},
+    {"id": "mixer.boothLevel", "fig": "-", "label": "BOOTH LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 25}, "page": 3},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 27}, "page": 3},
+    {"id": "mixer.headphonesLevel", "fig": "-", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 26}, "page": 3},
+    {"id": "mixer.micEqHigh", "fig": "-", "label": "MIC EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 30}, "page": 2},
+    {"id": "mixer.micEqLow", "fig": "-", "label": "MIC EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 31}, "page": 2}
+  ],
+  "mapping": {
+    "id": "alphatheta-euphonia",
+    "name": "euphonia",
+    "profileId": "factory.alphatheta-euphonia",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "mixer.trim", "controlDeck": true, "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"}
+    ],
+    "global": [
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.boothLevel", "scope": "mixer", "action": "monitoring.boothLevel"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"},
+      {"control": "mixer.micEqHigh", "scope": "mixer", "action": "microphone.eqHigh"},
+      {"control": "mixer.micEqLow", "scope": "mixer", "action": "microphone.eqLow"}
+    ]
+  }
+}

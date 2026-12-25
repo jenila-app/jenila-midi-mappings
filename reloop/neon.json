@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.neon",
+  "manufacturer": "Reloop",
+  "model": "Neon",
+  "portNames": [
+    "Neon",
+    "Reloop Neon"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "Neon MIDI map",
+      "url": "https://www.reloop.com/media/custom/upload/Reloop-NEON_MIDI-Map.pdf",
+      "note": "First layer of each mode only. In sampler mode the four banks all send on the first deck's pad channel."
+    }
+  },
+  "channelGroups": {
+    "deck": [4, 5, 6, 7],
+    "pad": [8, 9, 10, 11],
+    "browser": [7]
+  },
+  "padModes": {
+    "modes": [
+      "sampler",
+      "slicer",
+      "hotCue",
+      "hotLoop"
+    ],
+    "rule": {"kind": "bands", "channels": [7, 8, 9, 10], "width": 8}
+  },
+  "capabilities": [
+    "rgbPads"
+  ],
+  "controls": [
+    {"id": "deck.censor", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 2},
+    {"id": "deck.censor", "modifier": "shift", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 85}, "page": 2},
+    {"id": "deck.slip", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 2},
+    {"id": "deck.slip", "modifier": "shift", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 86}, "page": 2},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 18}, "page": 2, "status": "ambiguous", "note": "The map prints the SLIP note again for SYNC on decks C and D. Read as on decks A and B."},
+    {"id": "deck.sync", "modifier": "shift", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 87}, "page": 2, "status": "ambiguous", "note": "The map prints the SLIP note again for SYNC on decks C and D. Read as on decks A and B."},
+    {"id": "deck.loopSize", "deck": 1, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 4, "encoding": "twosComplement"}, "page": 2, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "deck.loopSize", "deck": 2, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 5, "encoding": "twosComplement"}, "page": 1, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "deck.loopSize", "deck": 3, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 6, "encoding": "twosComplement"}, "page": 1, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "deck.loopSize", "deck": 4, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 7, "encoding": "twosComplement"}, "page": 1, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "deck.autoLoop", "deck": 1, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 36}, "page": 2},
+    {"id": "deck.autoLoop", "deck": 2, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 37}, "page": 1},
+    {"id": "deck.autoLoop", "deck": 3, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 38}, "page": 1},
+    {"id": "deck.autoLoop", "deck": 4, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 39}, "page": 1},
+    {"id": "deck.autoLoop", "modifier": "shift", "deck": 1, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 99}, "page": 2},
+    {"id": "deck.autoLoop", "modifier": "shift", "deck": 2, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 100}, "page": 1},
+    {"id": "deck.autoLoop", "modifier": "shift", "deck": 3, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 101}, "page": 1},
+    {"id": "deck.autoLoop", "modifier": "shift", "deck": 4, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 102}, "page": 1},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 0, "encoding": "twosComplement"}, "page": 2, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 69, "encoding": "twosComplement"}, "page": 2, "status": "ambiguous", "note": "The map gives no values for the encoder. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 32}, "page": 1},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 33}, "page": 1},
+    {"id": "browser.load", "deck": 3, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 34}, "page": 1},
+    {"id": "browser.load", "deck": 4, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 35}, "page": 1},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "page": 1},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "page": 1},
+    {"id": "pads.pad", "condition": "slicer", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "page": 3},
+    {"id": "pads.pad", "condition": "slicer", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "page": 3},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "page": 5},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "page": 5},
+    {"id": "pads.pad", "condition": "hotLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 24}, "page": 7},
+    {"id": "pads.pad", "condition": "hotLoop", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 56}, "page": 7}
+  ],
+  "mapping": {
+    "id": "reloop-neon",
+    "name": "Neon",
+    "profileId": "factory.reloop-neon",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.censor", "action": "transport.censorLatch", "modifier": "shift"},
+      {"control": "deck.slip", "action": "transport.slip", "mode": "gate"},
+      {"control": "deck.slip", "action": "transport.vinyl", "modifier": "shift"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.sync", "action": "transport.syncOff", "modifier": "shift"},
+      {"control": "deck.loopSize", "controlDeck": true, "action": "loop.size"},
+      {"control": "deck.autoLoop", "controlDeck": true, "action": "loop.auto"},
+      {"control": "deck.autoLoop", "controlDeck": true, "action": "loop.active", "modifier": "shift"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "hotLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "hotLoop", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.load", "scope": "deckC", "action": "library.loadTrack", "deck": 3},
+      {"control": "browser.load", "scope": "deckD", "action": "library.loadTrack", "deck": 4}
+    ]
+  }
+}

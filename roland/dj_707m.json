@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "roland.dj-707m",
+  "manufacturer": "Roland",
+  "model": "DJ-707M",
+  "portNames": [
+    "DJ-707M",
+    "Roland DJ-707M"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DJ-707M MIDI Implementation Chart",
+      "edition": "1.02, 2019-08-13",
+      "url": "https://static.roland.com/assets/media/pdf/DJ-707M_MIDI_Imple_Chart_eng01_W.pdf"
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4],
+    "pad": [5, 6, 7, 8],
+    "browser": [16],
+    "other": [15]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "cueLoop",
+      "roll",
+      "savedLoop",
+      "slicer",
+      "slicerLoop",
+      "sampler",
+      "pitchPlay"
+    ]
+  },
+  "capabilities": [
+    "jogPlatters",
+    "rgbPads"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 0}, "page": 2},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 1}, "page": 2},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "page": 2},
+    {"id": "deck.syncMaster", "fig": "-", "label": "SYNC OFF", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "page": 2},
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 0}, "page": 2},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 7}, "page": 2},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 13}, "page": 2},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 14}, "page": 2},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 6, "encoding": "offsetBinary"}, "page": 2},
+    {"id": "mixer.headphoneCue", "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 27}, "page": 2},
+    {"id": "mixer.filter", "fig": "-", "label": "FILTER", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 26}, "page": 3},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 0, "encoding": "offsetBinary"}, "page": 3},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 1, "encoding": "offsetBinary"}, "page": 2},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 2}, "page": 2},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 3}, "page": 2},
+    {"id": "browser.load", "deck": 3, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 4}, "page": 2},
+    {"id": "browser.load", "deck": 4, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 5}, "page": 2},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 7}, "page": 2},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 10}, "page": 3},
+    {"id": "mixer.samplerVolume", "fig": "-", "label": "SAMPLER VOLUME", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 26}, "page": 3},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 13}, "page": 3},
+    {"id": "mixer.boothLevel", "fig": "-", "label": "BOOTH LEVEL", "gesture": "rotate", "channel": "other", "message": {"type": "cc", "number": 16}, "page": 3},
+    {"id": "pads.parameterLeft", "fig": "-", "label": "PARAMETER left", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "page": 2},
+    {"id": "pads.parameterRight", "fig": "-", "label": "PARAMETER right", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 41}, "page": 2},
+    {"id": "deck.tempo", "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 9}, "page": 2, "status": "ambiguous", "note": "The chart gives two controllers for this one, 9 and 59. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.trim", "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 22}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 22 and 52. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.eqHigh", "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 23}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 23 and 53. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.eqMid", "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 24}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 24 and 54. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.eqLow", "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 25}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 25 and 55. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.channelFader", "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 28}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 28 and 58. The first is read as the coarse value and the second is not used."},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 8}, "page": 3, "status": "ambiguous", "note": "The chart gives two controllers for this one, 8 and 88. The first is read as the coarse value and the second is not used."},
+    {"id": "pads.pad", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 20}, "page": 2},
+    {"id": "pads.pad", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 28}, "page": 2},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "page": 2},
+    {"id": "pads.mode.cueLoop", "fig": "-", "label": "CUE LOOP mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 1}, "page": 1},
+    {"id": "pads.mode.roll", "fig": "-", "label": "ROLL mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 4}, "page": 1},
+    {"id": "pads.mode.savedLoop", "fig": "-", "label": "SAVED LOOP mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "pads.mode.slicer", "fig": "-", "label": "SLICER mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "pads.mode.slicerLoop", "fig": "-", "label": "SLICER LOOP mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "pads.mode.sampler", "fig": "-", "label": "SAMPLER mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 9}, "page": 1},
+    {"id": "pads.mode.pitchPlay", "fig": "-", "label": "PITCH PLAY mode", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 10}, "page": 1}
+  ],
+  "mapping": {
+    "id": "roland-dj-707m",
+    "name": "DJ-707M",
+    "profileId": "factory.roland-dj-707m",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.syncMaster", "action": "transport.syncOff"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "mixer.headphoneCue", "action": "monitoring.headphoneCue"},
+      {"control": "mixer.filter", "action": "mixer.filter"},
+      {"control": "pads.parameterLeft", "action": "pads.param.left"},
+      {"control": "pads.parameterRight", "action": "pads.param.right"},
+      {"control": "deck.tempo", "action": "transport.tempo"},
+      {"control": "mixer.trim", "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "action": "mixer.channelVolume"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.cueLoop", "action": "pads.mode.cueLoop"},
+      {"control": "pads.mode.roll", "action": "pads.mode.roll"},
+      {"control": "pads.mode.savedLoop", "action": "pads.mode.savedLoop"},
+      {"control": "pads.mode.slicer", "action": "pads.mode.slicer"},
+      {"control": "pads.mode.slicerLoop", "action": "pads.mode.slicerLoop"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"control": "pads.mode.pitchPlay", "action": "pads.mode.pitchPlay"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.pad{pad}", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "mode": "gate"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.load", "scope": "deckC", "action": "library.loadTrack", "deck": 3},
+      {"control": "browser.load", "scope": "deckD", "action": "library.loadTrack", "deck": 4},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.samplerVolume", "scope": "sampler", "action": "sampler.masterVolume"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.boothLevel", "scope": "mixer", "action": "monitoring.boothLevel"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"}
+    ]
+  }
+}
