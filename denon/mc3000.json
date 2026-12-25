@@ -8,502 +8,126 @@
     "MC3000",
     "Denon MC3000"
   ],
-  "deckCount": 2,
-  "defaultSource": "mixxx-community",
+  "deckCount": 4,
+  "defaultSource": "midi-list",
   "sources": {
-    "mixxx-community": {
-      "kind": "community",
-      "title": "Mixxx Denon DJ MC3000 Controller Mapping",
-      "edition": "2.5"
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "MC3000 owner's manual, MIDI command list",
+      "url": "https://cdn.inmusicbrands.com/denondj/legacy/mc3000/MC3000EM_ENG_IM_v00.pdf",
+      "note": "Decks A, C, B and D send on channels 1 to 4. A and B are decks 1 and 2 here, C and D decks 3 and 4."
     }
   },
   "channelGroups": {
-    "deck": [
-      1,
-      2
-    ]
+    "deck": [1, 3, 2, 4],
+    "browser": [1]
   },
+  "capabilities": [
+    "jogPlatters"
+  ],
   "controls": [
-    {
-      "id": "mixer.crossfader",
-      "fig": "C1",
-      "label": "CROSSFADER",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 22
-      },
-      "page": 1
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C2",
-      "label": "CH FADER (Deck 1)",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 5
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C3",
-      "label": "CH FADER (Deck 2)",
-      "gesture": "slide",
-      "channel": 3,
-      "message": {
-        "type": "cc",
-        "number": 16
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C4",
-      "label": "TRIM (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 1
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C5",
-      "label": "TRIM (Deck 2)",
-      "gesture": "rotate",
-      "channel": 3,
-      "message": {
-        "type": "cc",
-        "number": 12
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C6",
-      "label": "EQ HIGH (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 2
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C7",
-      "label": "EQ HIGH (Deck 2)",
-      "gesture": "rotate",
-      "channel": 3,
-      "message": {
-        "type": "cc",
-        "number": 13
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C8",
-      "label": "EQ MID (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 3
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C9",
-      "label": "EQ MID (Deck 2)",
-      "gesture": "rotate",
-      "channel": 3,
-      "message": {
-        "type": "cc",
-        "number": 14
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C10",
-      "label": "EQ LOW (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 4
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C11",
-      "label": "EQ LOW (Deck 2)",
-      "gesture": "rotate",
-      "channel": 3,
-      "message": {
-        "type": "cc",
-        "number": 15
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "deck.jog.touch",
-      "fig": "C12",
-      "label": "JOG TOUCH (Deck 1)",
-      "gesture": "touch",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 81
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "deck.jog.touch",
-      "fig": "C13",
-      "label": "JOG TOUCH (Deck 2)",
-      "gesture": "touch",
-      "channel": 3,
-      "message": {
-        "type": "note",
-        "number": 81
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.headphoneCue",
-      "fig": "C14",
-      "label": "PFL (Deck 1)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 1
-      },
-      "page": 1,
-      "deck": 1,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "mixer.headphoneCue",
-      "fig": "C15",
-      "label": "PFL (Deck 2)",
-      "gesture": "press",
-      "channel": 3,
-      "message": {
-        "type": "note",
-        "number": 5
-      },
-      "page": 1,
-      "deck": 2,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "deck.playPause",
-      "fig": "C16",
-      "label": "PLAY/PAUSE (Deck 1)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 67
-      },
-      "page": 1,
-      "deck": 1,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "deck.playPause",
-      "fig": "C17",
-      "label": "PLAY/PAUSE (Deck 2)",
-      "gesture": "press",
-      "channel": 3,
-      "message": {
-        "type": "note",
-        "number": 67
-      },
-      "page": 1,
-      "deck": 2,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "browser.load",
-      "fig": "C18",
-      "label": "LOAD (Deck 1)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 98
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "browser.load",
-      "fig": "C19",
-      "label": "LOAD (Deck 2)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 99
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "browser.select",
-      "fig": "C20",
-      "label": "BROWSE PUSH",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 40
-      },
-      "page": 1
-    },
-    {
-      "id": "deck.keyLock",
-      "fig": "C21",
-      "label": "KEY LOCK (Deck 1)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 6
-      },
-      "page": 1,
-      "deck": 1,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "deck.keyLock",
-      "fig": "C22",
-      "label": "KEY LOCK (Deck 2)",
-      "gesture": "press",
-      "channel": 3,
-      "message": {
-        "type": "note",
-        "number": 6
-      },
-      "page": 1,
-      "deck": 2,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "deck.sync",
-      "fig": "C23",
-      "label": "SYNC (Deck 1)",
-      "gesture": "press",
-      "channel": 1,
-      "message": {
-        "type": "note",
-        "number": 107
-      },
-      "page": 1,
-      "deck": 1,
-      "feedback": "sameAsInput"
-    },
-    {
-      "id": "deck.sync",
-      "fig": "C24",
-      "label": "SYNC (Deck 2)",
-      "gesture": "press",
-      "channel": 3,
-      "message": {
-        "type": "note",
-        "number": 107
-      },
-      "page": 1,
-      "deck": 2,
-      "feedback": "sameAsInput"
-    }
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 21},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 21},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 107}, "page": 21},
+    {"id": "deck.shift", "deck": 1, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 96}, "page": 21, "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "deck.shift", "deck": 2, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 97}, "page": 21, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 21},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 4}, "page": 18},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "page": 21},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 13}, "page": 21},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 21},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 21},
+    {"id": "deck.autoLoop", "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 29}, "page": 21},
+    {"id": "deck.loopHalve", "fig": "-", "label": "LOOP 1/2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 105}, "page": 21},
+    {"id": "deck.loopDouble", "fig": "-", "label": "LOOP 2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 106}, "page": 21},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 81}, "page": 21},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 81, "encoding": "offsetBinary"}, "page": 21},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 98}, "page": 21, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 99}, "page": 21, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 48}, "page": 21, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.trim", "deck": 1, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 1}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.trim", "deck": 3, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 7}, "page": 22, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.trim", "deck": 2, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 12}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.trim", "deck": 4, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 17}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 2}, "page": 2, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqHigh", "deck": 3, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 8}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 13}, "page": 3, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqHigh", "deck": 4, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 18}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 3}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqMid", "deck": 3, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 9}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 14}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqMid", "deck": 4, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 19}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 4}, "page": 3, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqLow", "deck": 3, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 10}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 15}, "page": 2, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.eqLow", "deck": 4, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 20}, "page": 22, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 5}, "page": 3, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.channelFader", "deck": 3, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 11}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 16}, "page": 7, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.channelFader", "deck": 4, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 21}, "page": 19, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.headphoneCue", "deck": 1, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 1}, "page": 5, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.headphoneCue", "deck": 3, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 2}, "page": 5, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.headphoneCue", "deck": 2, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 5}, "page": 20, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.headphoneCue", "deck": 4, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 7}, "page": 21, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 22}, "page": 22, "status": "ambiguous", "note": "The manual numbers this control but does not name its channel. Channel 1 is a reading, not checked on the unit."},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 16},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 7},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 7},
+    {"id": "pads.hotCue4", "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "page": 21},
+    {"id": "pads.hotCue5", "fig": "-", "label": "HOT CUE 5", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 72}, "page": 8},
+    {"id": "pads.hotCue6", "fig": "-", "label": "HOT CUE 6", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 73}, "page": 21},
+    {"id": "pads.hotCue7", "fig": "-", "label": "HOT CUE 7", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 74}, "page": 21},
+    {"id": "pads.hotCue8", "fig": "-", "label": "HOT CUE 8", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 75}, "page": 21}
   ],
   "measurements": {
     "jog.ticksPerRevolution": {
-      "value": 720,
-      "source": "mixxx-community",
-      "note": "Standard jog resolution for Denon DJ MC3000."
+      "value": 2048,
+      "source": "midi-list",
+      "note": "The manual gives 2,048 pulses a turn."
     }
   },
   "mapping": {
     "id": "denon-mc3000",
     "name": "MC3000",
     "profileId": "factory.denon-mc3000",
-    "revision": 1,
-    "defaultEncoding": "twosComplement",
-    "updatedAt": "2026-12-10",
-    "decks": 2,
-    "perDeck": [],
+    "revision": 2,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.autoLoop", "action": "loop.auto"},
+      {"control": "deck.loopHalve", "action": "loop.halve"},
+      {"control": "deck.loopDouble", "action": "loop.double"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "mixer.trim", "controlDeck": true, "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"},
+      {"control": "mixer.headphoneCue", "controlDeck": true, "action": "monitoring.headphoneCue"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"},
+      {"control": "pads.hotCue4", "action": "pads.hotCue4", "mode": "gate"},
+      {"control": "pads.hotCue5", "action": "pads.hotCue5", "mode": "gate"},
+      {"control": "pads.hotCue6", "action": "pads.hotCue6", "mode": "gate"},
+      {"control": "pads.hotCue7", "action": "pads.hotCue7", "mode": "gate"},
+      {"control": "pads.hotCue8", "action": "pads.hotCue8", "mode": "gate"}
+    ],
     "global": [
-      {
-        "control": "mixer.crossfader",
-        "scope": "mixer",
-        "action": "crossfader"
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckA",
-        "action": "mixer.channelVolume",
-        "deck": 1
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckB",
-        "action": "mixer.channelVolume",
-        "deck": 2
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckA",
-        "action": "mixer.trim",
-        "deck": 1
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckB",
-        "action": "mixer.trim",
-        "deck": 2
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckA",
-        "action": "mixer.eqHigh",
-        "deck": 1
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckB",
-        "action": "mixer.eqHigh",
-        "deck": 2
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckA",
-        "action": "mixer.eqMid",
-        "deck": 1
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckB",
-        "action": "mixer.eqMid",
-        "deck": 2
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckA",
-        "action": "mixer.eqLow",
-        "deck": 1
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckB",
-        "action": "mixer.eqLow",
-        "deck": 2
-      },
-      {
-        "control": "deck.jog.touch",
-        "scope": "deckA",
-        "action": "transport.jogTouch",
-        "deck": 1,
-        "mode": "gate"
-      },
-      {
-        "control": "deck.jog.touch",
-        "scope": "deckB",
-        "action": "transport.jogTouch",
-        "deck": 2,
-        "mode": "gate"
-      },
-      {
-        "control": "mixer.headphoneCue",
-        "scope": "deckA",
-        "action": "monitoring.headphoneCue",
-        "deck": 1
-      },
-      {
-        "control": "mixer.headphoneCue",
-        "scope": "deckB",
-        "action": "monitoring.headphoneCue",
-        "deck": 2
-      },
-      {
-        "control": "deck.playPause",
-        "scope": "deckA",
-        "action": "transport.playPause",
-        "deck": 1
-      },
-      {
-        "control": "deck.playPause",
-        "scope": "deckB",
-        "action": "transport.playPause",
-        "deck": 2
-      },
-      {
-        "control": "browser.load",
-        "scope": "deckA",
-        "action": "library.loadTrack",
-        "deck": 1
-      },
-      {
-        "control": "browser.load",
-        "scope": "deckB",
-        "action": "library.loadTrack",
-        "deck": 2
-      },
-      {
-        "control": "browser.select",
-        "scope": "library",
-        "action": "openOrEnter"
-      },
-      {
-        "control": "deck.keyLock",
-        "scope": "deckA",
-        "action": "transport.keyLock",
-        "deck": 1
-      },
-      {
-        "control": "deck.keyLock",
-        "scope": "deckB",
-        "action": "transport.keyLock",
-        "deck": 2
-      },
-      {
-        "control": "deck.sync",
-        "scope": "deckA",
-        "action": "transport.sync",
-        "deck": 1
-      },
-      {
-        "control": "deck.sync",
-        "scope": "deckB",
-        "action": "transport.sync",
-        "deck": 2
-      }
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "deck": 1, "mode": "gate"},
+      {"control": "deck.shift", "scope": "deckB", "action": "transport.shift", "deck": 2, "mode": "gate"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"}
     ]
   }
 }

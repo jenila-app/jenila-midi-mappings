@@ -9,472 +9,119 @@
     "Denon DJ MC6000MK2"
   ],
   "deckCount": 4,
-  "defaultSource": "mixxx-community",
+  "defaultSource": "midi-list",
   "sources": {
-    "mixxx-community": {
-      "kind": "community",
-      "title": "Mixxx Denon DJ MC6000MK2 Controller Mapping",
-      "edition": "2.5"
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "MC6000MK2 MIDI command list",
+      "url": "https://cdn.inmusicbrands.com/denondj/MC6000Mk2/MC6000MK2_MIDI_Command_List.zip"
     }
   },
   "channelGroups": {
-    "deck": [
-      1,
-      2,
-      3,
-      4
-    ]
+    "deck": [1, 3, 2, 4],
+    "browser": [1]
   },
-  "controls": [
-    {
-      "id": "mixer.crossfader",
-      "fig": "C1",
-      "label": "CROSSFADER",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 22
-      },
-      "page": 1
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C2",
-      "label": "EQ LOW (Deck 4)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 20
-      },
-      "page": 1,
-      "deck": 4
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C3",
-      "label": "EQ HIGH (Deck 4)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 18
-      },
-      "page": 1,
-      "deck": 4
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C4",
-      "label": "CH FADER (Deck 3)",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 16
-      },
-      "page": 1,
-      "deck": 3
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C5",
-      "label": "EQ MID (Deck 3)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 14
-      },
-      "page": 1,
-      "deck": 3
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C6",
-      "label": "TRIM (Deck 3)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 12
-      },
-      "page": 1,
-      "deck": 3
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C7",
-      "label": "EQ LOW (Deck 2)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 10
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.headphonesMix",
-      "fig": "C8",
-      "label": "HEADPHONES MIX",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 67
-      },
-      "page": 1
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C9",
-      "label": "EQ HIGH (Deck 2)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 8
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C10",
-      "label": "EQ LOW (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 4
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C11",
-      "label": "EQ HIGH (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 2
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C12",
-      "label": "CH FADER (Deck 4)",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 21
-      },
-      "page": 1,
-      "deck": 4
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C13",
-      "label": "EQ MID (Deck 4)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 19
-      },
-      "page": 1,
-      "deck": 4
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C14",
-      "label": "TRIM (Deck 4)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 17
-      },
-      "page": 1,
-      "deck": 4
-    },
-    {
-      "id": "mixer.eqLow",
-      "fig": "C15",
-      "label": "EQ LOW (Deck 3)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 15
-      },
-      "page": 1,
-      "deck": 3
-    },
-    {
-      "id": "mixer.eqHigh",
-      "fig": "C16",
-      "label": "EQ HIGH (Deck 3)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 13
-      },
-      "page": 1,
-      "deck": 3
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C17",
-      "label": "CH FADER (Deck 2)",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 11
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.headphonesLevel",
-      "fig": "C18",
-      "label": "HEADPHONES LEVEL",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 68
-      },
-      "page": 1
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C19",
-      "label": "EQ MID (Deck 2)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 9
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C20",
-      "label": "TRIM (Deck 2)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 7
-      },
-      "page": 1,
-      "deck": 2
-    },
-    {
-      "id": "mixer.channelFader",
-      "fig": "C21",
-      "label": "CH FADER (Deck 1)",
-      "gesture": "slide",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 5
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.eqMid",
-      "fig": "C22",
-      "label": "EQ MID (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 3
-      },
-      "page": 1,
-      "deck": 1
-    },
-    {
-      "id": "mixer.trim",
-      "fig": "C23",
-      "label": "TRIM (Deck 1)",
-      "gesture": "rotate",
-      "channel": 1,
-      "message": {
-        "type": "cc",
-        "number": 1
-      },
-      "page": 1,
-      "deck": 1
-    }
+  "capabilities": [
+    "jogPlatters"
   ],
-  "measurements": {
-    "jog.ticksPerRevolution": {
-      "value": 720,
-      "source": "mixxx-community",
-      "note": "Standard jog resolution for Denon DJ MC6000MK2."
-    }
-  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 107}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.shift", "deck": 1, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 96}, "page": 1, "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.shift", "deck": 2, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 97}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 4}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.censor", "fig": "-", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 80}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 55}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.autoLoop", "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 29}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.loopHalve", "fig": "-", "label": "LOOP 1/2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 105}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.loopDouble", "fig": "-", "label": "LOOP 2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 106}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 81}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 81, "encoding": "offsetBinary"}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "deck.jog.side", "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 82, "encoding": "offsetBinary"}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 98}, "page": 1},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 99}, "page": 1},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 48}, "page": 1},
+    {"id": "mixer.trim", "deck": 1, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 1}, "page": 1},
+    {"id": "mixer.trim", "deck": 2, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 7}, "page": 1},
+    {"id": "mixer.trim", "deck": 3, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 12}, "page": 1},
+    {"id": "mixer.trim", "deck": 4, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 17}, "page": 1},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 2}, "page": 1},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 8}, "page": 1},
+    {"id": "mixer.eqHigh", "deck": 3, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 13}, "page": 1},
+    {"id": "mixer.eqHigh", "deck": 4, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 18}, "page": 1},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 3}, "page": 1},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 9}, "page": 1},
+    {"id": "mixer.eqMid", "deck": 3, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 14}, "page": 1},
+    {"id": "mixer.eqMid", "deck": 4, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 19}, "page": 1},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 4}, "page": 1},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 10}, "page": 1},
+    {"id": "mixer.eqLow", "deck": 3, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 15}, "page": 1},
+    {"id": "mixer.eqLow", "deck": 4, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 20}, "page": 1},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 5}, "page": 1},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 11}, "page": 1},
+    {"id": "mixer.channelFader", "deck": 3, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 16}, "page": 1},
+    {"id": "mixer.channelFader", "deck": 4, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 21}, "page": 1},
+    {"id": "mixer.headphoneCue", "deck": 1, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 1}, "page": 1},
+    {"id": "mixer.headphoneCue", "deck": 2, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 2}, "page": 1},
+    {"id": "mixer.headphoneCue", "deck": 3, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "mixer.headphoneCue", "deck": 4, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 22}, "page": 1},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 25}, "page": 1},
+    {"id": "mixer.boothLevel", "fig": "-", "label": "BOOTH LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 27}, "page": 1},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 67}, "page": 1},
+    {"id": "mixer.headphonesLevel", "fig": "-", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 68}, "page": 1},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."},
+    {"id": "pads.hotCue4", "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "page": 1, "status": "ambiguous", "note": "The list gives the numbers but not which channel each deck uses. The order follows the MC6000 and MC3000 manuals, where decks A, C, B and D take channels 1 to 4. Not checked on the unit."}
+  ],
   "mapping": {
     "id": "denon-mc6000mk2",
     "name": "MC6000MK2",
     "profileId": "factory.denon-mc6000mk2",
-    "revision": 1,
-    "defaultEncoding": "twosComplement",
-    "updatedAt": "2026-12-10",
+    "revision": 2,
+    "updatedAt": "2026-12-25",
     "decks": 4,
-    "perDeck": [],
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.autoLoop", "action": "loop.auto"},
+      {"control": "deck.loopHalve", "action": "loop.halve"},
+      {"control": "deck.loopDouble", "action": "loop.double"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "deck.jog.side", "action": "transport.jogBend"},
+      {"control": "mixer.trim", "controlDeck": true, "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"},
+      {"control": "mixer.headphoneCue", "controlDeck": true, "action": "monitoring.headphoneCue"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"},
+      {"control": "pads.hotCue4", "action": "pads.hotCue4", "mode": "gate"}
+    ],
     "global": [
-      {
-        "control": "mixer.crossfader",
-        "scope": "mixer",
-        "action": "crossfader"
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckD",
-        "action": "mixer.eqLow",
-        "deck": 4
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckD",
-        "action": "mixer.eqHigh",
-        "deck": 4
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckC",
-        "action": "mixer.channelVolume",
-        "deck": 3
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckC",
-        "action": "mixer.eqMid",
-        "deck": 3
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckC",
-        "action": "mixer.trim",
-        "deck": 3
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckB",
-        "action": "mixer.eqLow",
-        "deck": 2
-      },
-      {
-        "control": "mixer.headphonesMix",
-        "scope": "mixer",
-        "action": "cueMix"
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckB",
-        "action": "mixer.eqHigh",
-        "deck": 2
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckA",
-        "action": "mixer.eqLow",
-        "deck": 1
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckA",
-        "action": "mixer.eqHigh",
-        "deck": 1
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckD",
-        "action": "mixer.channelVolume",
-        "deck": 4
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckD",
-        "action": "mixer.eqMid",
-        "deck": 4
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckD",
-        "action": "mixer.trim",
-        "deck": 4
-      },
-      {
-        "control": "mixer.eqLow",
-        "scope": "deckC",
-        "action": "mixer.eqLow",
-        "deck": 3
-      },
-      {
-        "control": "mixer.eqHigh",
-        "scope": "deckC",
-        "action": "mixer.eqHigh",
-        "deck": 3
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckB",
-        "action": "mixer.channelVolume",
-        "deck": 2
-      },
-      {
-        "control": "mixer.headphonesLevel",
-        "scope": "mixer",
-        "action": "headphoneVolume"
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckB",
-        "action": "mixer.eqMid",
-        "deck": 2
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckB",
-        "action": "mixer.trim",
-        "deck": 2
-      },
-      {
-        "control": "mixer.channelFader",
-        "scope": "deckA",
-        "action": "mixer.channelVolume",
-        "deck": 1
-      },
-      {
-        "control": "mixer.eqMid",
-        "scope": "deckA",
-        "action": "mixer.eqMid",
-        "deck": 1
-      },
-      {
-        "control": "mixer.trim",
-        "scope": "deckA",
-        "action": "mixer.trim",
-        "deck": 1
-      }
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "deck": 1, "mode": "gate"},
+      {"control": "deck.shift", "scope": "deckB", "action": "transport.shift", "deck": 2, "mode": "gate"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.boothLevel", "scope": "mixer", "action": "monitoring.boothLevel"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"}
     ]
   }
 }

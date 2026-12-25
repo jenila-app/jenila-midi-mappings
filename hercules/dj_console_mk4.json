@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "hercules.dj-console-mk4",
+  "manufacturer": "Hercules",
+  "model": "DJ Console Mk4",
+  "portNames": [
+    "DJ Console Mk4",
+    "Hercules DJ Console Mk4"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DJ Console Mk4 MIDI commands",
+      "edition": "User manual",
+      "url": "https://ts.hercules.com/download/sound/manuals/Mk4/DJ_Console_Mk4_ENG.pdf",
+      "note": "The unit's MIDI channel can be changed in its control panel; 1 is the default."
+    }
+  },
+  "channelGroups": {
+    "all": [1]
+  },
+  "feedback": {
+    "decks": 2,
+    "deck": [
+      {"kind": "actionNote", "action": "transport.playPause", "state": "playing"},
+      {"kind": "actionNote", "action": "transport.cue", "state": "cueActive"},
+      {"kind": "actionNote", "action": "transport.sync", "state": "syncOn"}
+    ]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "deck": 1, "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 15}, "page": 11},
+    {"id": "deck.playPause", "deck": 2, "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 35}, "page": 27},
+    {"id": "deck.cue", "deck": 1, "fig": "-", "label": "CUE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 14}, "page": 11},
+    {"id": "deck.cue", "deck": 2, "fig": "-", "label": "CUE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 34}, "page": 26},
+    {"id": "deck.sync", "deck": 1, "fig": "-", "label": "SYNC", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 18}, "page": 26},
+    {"id": "deck.sync", "deck": 2, "fig": "-", "label": "SYNC", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 38}, "page": 27},
+    {"id": "deck.searchBack", "deck": 1, "fig": "-", "label": "PREVIOUS", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 12}, "page": 26},
+    {"id": "deck.searchBack", "deck": 2, "fig": "-", "label": "PREVIOUS", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 32}, "page": 26},
+    {"id": "deck.searchForward", "deck": 1, "fig": "-", "label": "NEXT", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 13}, "page": 26},
+    {"id": "deck.searchForward", "deck": 2, "fig": "-", "label": "NEXT", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 33}, "page": 26},
+    {"id": "deck.shift", "deck": 1, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 9}, "page": 26},
+    {"id": "deck.shift", "deck": 2, "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 29}, "page": 26},
+    {"id": "deck.jog.side", "deck": 1, "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "all", "message": {"type": "relative", "number": 48, "encoding": "twosComplement"}, "page": 27},
+    {"id": "deck.jog.side", "deck": 2, "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "all", "message": {"type": "relative", "number": 49, "encoding": "twosComplement"}, "page": 27},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 17}, "page": 26},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "LOAD", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 37}, "page": 27},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 44}, "page": 27},
+    {"id": "mixer.headphoneCue", "deck": 1, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 16}, "page": 11},
+    {"id": "mixer.headphoneCue", "deck": 2, "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 36}, "page": 27},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "all", "message": {"type": "cc", "number": 56}, "page": 27},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "all", "message": {"type": "cc", "number": 52}, "page": 27},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "all", "message": {"type": "cc", "number": 57}, "page": 27},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 53}, "page": 27},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 58}, "page": 27},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 54}, "page": 27},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 59}, "page": 27},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 55}, "page": 27},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 60}, "page": 27},
+    {"id": "pads.hotCue1", "deck": 1, "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 1}, "page": 1},
+    {"id": "pads.hotCue1", "deck": 2, "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 21}, "page": 21},
+    {"id": "pads.hotCue1", "modifier": "shift", "deck": 1, "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "pads.hotCue1", "modifier": "shift", "deck": 2, "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 25}, "page": 26},
+    {"id": "pads.hotCue2", "deck": 1, "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 2}, "page": 2},
+    {"id": "pads.hotCue2", "deck": 2, "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 22}, "page": 26},
+    {"id": "pads.hotCue2", "modifier": "shift", "deck": 1, "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "pads.hotCue2", "modifier": "shift", "deck": 2, "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 26}, "page": 26},
+    {"id": "pads.hotCue3", "deck": 1, "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 3}, "page": 1},
+    {"id": "pads.hotCue3", "deck": 2, "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 23}, "page": 26},
+    {"id": "pads.hotCue3", "modifier": "shift", "deck": 1, "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "pads.hotCue3", "modifier": "shift", "deck": 2, "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 27}, "page": 26},
+    {"id": "pads.hotCue4", "deck": 1, "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 4}, "page": 1},
+    {"id": "pads.hotCue4", "deck": 2, "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 24}, "page": 26},
+    {"id": "pads.hotCue4", "modifier": "shift", "deck": 1, "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "pads.hotCue4", "modifier": "shift", "deck": 2, "fig": "-", "label": "HOT CUE 4", "gesture": "press", "channel": "all", "message": {"type": "note", "number": 28}, "page": 26},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "all", "message": {"type": "cc", "number": 61}, "page": 27}
+  ],
+  "mapping": {
+    "id": "hercules-dj-console-mk4",
+    "name": "DJ Console Mk4",
+    "profileId": "factory.hercules-dj-console-mk4",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "controlDeck": true, "action": "transport.playPause"},
+      {"control": "deck.cue", "controlDeck": true, "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "controlDeck": true, "action": "transport.sync"},
+      {"control": "deck.searchBack", "controlDeck": true, "action": "beatJump.back"},
+      {"control": "deck.searchForward", "controlDeck": true, "action": "beatJump.forward"},
+      {"control": "deck.shift", "controlDeck": true, "action": "transport.shift", "mode": "gate"},
+      {"control": "deck.jog.side", "controlDeck": true, "action": "transport.jogBend"},
+      {"control": "mixer.headphoneCue", "controlDeck": true, "action": "monitoring.headphoneCue"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "pads.hotCue1", "controlDeck": true, "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue1", "controlDeck": true, "action": "pads.hotCue1", "modifier": "shift", "mode": "gate"},
+      {"control": "pads.hotCue2", "controlDeck": true, "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue2", "controlDeck": true, "action": "pads.hotCue2", "modifier": "shift", "mode": "gate"},
+      {"control": "pads.hotCue3", "controlDeck": true, "action": "pads.hotCue3", "mode": "gate"},
+      {"control": "pads.hotCue3", "controlDeck": true, "action": "pads.hotCue3", "modifier": "shift", "mode": "gate"},
+      {"control": "pads.hotCue4", "controlDeck": true, "action": "pads.hotCue4", "mode": "gate"},
+      {"control": "pads.hotCue4", "controlDeck": true, "action": "pads.hotCue4", "modifier": "shift", "mode": "gate"}
+    ],
+    "global": [
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"}
+    ]
+  }
+}

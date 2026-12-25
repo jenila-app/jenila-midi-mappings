@@ -317,6 +317,18 @@
       "page": 1
     },
     {
+      "id": "pads.mode",
+      "fig": "P0",
+      "label": "MODE",
+      "gesture": "press",
+      "channel": "pads",
+      "message": {
+        "type": "note",
+        "number": 0
+      },
+      "page": 1
+    },
+    {
       "id": "pads.pad",
       "condition": "hotCue",
       "index": {
@@ -403,23 +415,28 @@
   ],
   "measurements": {
     "jog.ticksPerRevolution": {
-      "value": 280,
+      "value": 1030,
       "source": "capture",
-      "note": "Turned by hand: 259 and 296 ticks for one turn; to refine with a marked turn."
+      "note": "Jenila's jog measurement, one full turn by hand: net 1026, 1030 forward, over 544 messages (2026-12-15). The earlier 280 counted too few."
     }
   },
   "mapping": {
     "id": "numark-mixtrack-go",
     "name": "Mixtrack Go",
     "profileId": "factory.numark-mixtrack-go",
-    "revision": 1,
+    "revision": 5,
     "defaultEncoding": "twosComplement",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-25",
     "decks": 2,
     "perDeck": [
       {
+        "control": "pads.mode",
+        "action": "pads.nextMode",
+        "mode": "gate"
+      },
+      {
         "control": "deck.shift",
-        "action": "transport.shift",
+        "action": "transport.shiftMode",
         "mode": "gate"
       },
       {
@@ -438,7 +455,7 @@
       },
       {
         "control": "deck.cue",
-        "action": "transport.jumpToStart",
+        "action": "transport.cueShift",
         "modifier": "shift"
       },
       {
@@ -452,11 +469,11 @@
       },
       {
         "control": "stems.vocal",
-        "action": "stems.vocal.toggle"
+        "action": "stems.vocal"
       },
       {
         "control": "stems.instrumental",
-        "action": "stems.instrumental.toggle"
+        "action": "stems.instrumental"
       },
       {
         "control": "deck.tempo",
@@ -502,7 +519,7 @@
           },
           {
             "control": "pads.pad",
-            "action": "pads.clearHotCue{pad}",
+            "action": "pads.hotCue{pad}",
             "condition": "hotCue",
             "modifier": "shift",
             "mode": "gate"
@@ -515,11 +532,6 @@
         "control": "browser.rotate",
         "scope": "library",
         "action": "browse"
-      },
-      {
-        "control": "browser.select",
-        "scope": "library",
-        "action": "openOrEnter"
       },
       {
         "control": "browser.load",
@@ -536,12 +548,12 @@
       {
         "control": "mixer.masterLevel",
         "scope": "mixer",
-        "action": "masterLevel"
+        "action": "mixer.masterGain"
       },
       {
         "control": "mixer.headphonesLevel",
-        "scope": "monitoring",
-        "action": "headphoneVolume"
+        "scope": "mixer",
+        "action": "monitoring.headphoneVolume"
       },
       {
         "control": "mixer.crossfader",
@@ -552,12 +564,12 @@
   },
   "padModes": {
     "modes": [
-      "hotCue"
-    ],
-    "rule": {
-      "kind": "fixed",
-      "mode": "hotCue"
-    }
+      "hotCue",
+      "roll",
+      "padFx",
+      "sampler",
+      "stems"
+    ]
   },
   "feedback": {
     "decks": 2,
@@ -589,8 +601,26 @@
       },
       {
         "kind": "padNotes",
-        "group": "pads"
+        "group": "pads",
+        "first": 20,
+        "count": 4
+      },
+      {
+        "kind": "actionNote",
+        "action": "monitoring.headphoneCue",
+        "state": "headphoneCued"
       }
+    ]
+  },
+  "catalog": {
+    "order": 11,
+    "id": "numark_mixtrack_go",
+    "displayName": "Numark Mixtrack Go",
+    "manufacturer": "Numark",
+    "deckCount": 2,
+    "portKeywords": [
+      "mixtrack go",
+      "mixtrackgo"
     ]
   },
   "capabilities": [

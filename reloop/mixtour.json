@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.mixtour",
+  "manufacturer": "Reloop",
+  "model": "Mixtour",
+  "portNames": [
+    "Mixtour",
+    "Reloop Mixtour"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "Mixtour MIDI map",
+      "url": "https://www.reloop.com/media/custom/upload/Reloop-Mixtour_MIDI-Map.pdf"
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2],
+    "browser": [1],
+    "master": [5]
+  },
+  "controls": [
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 7, "encoding": "twosComplement"}, "page": 1, "status": "ambiguous", "note": "The map says the encoder is relative without giving its values. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 71, "encoding": "twosComplement"}, "page": 1, "status": "ambiguous", "note": "The map says the encoder is relative without giving its values. Read as 1 forward and 127 back; not checked on the unit."},
+    {"id": "browser.select", "fig": "-", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 8}, "page": 1},
+    {"id": "browser.back", "modifier": "shift", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 71}, "page": 1},
+    {"id": "browser.load", "fig": "-", "label": "LOAD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "page": 1},
+    {"id": "browser.load", "modifier": "shift", "fig": "-", "label": "LOAD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 1},
+    {"id": "mixer.headphoneCue", "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "page": 1},
+    {"id": "mixer.headphoneCue", "modifier": "shift", "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 1},
+    {"id": "mixer.trim", "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 0}, "page": 1},
+    {"id": "mixer.eqHigh", "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 1}, "page": 1},
+    {"id": "mixer.eqMid", "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 2}, "page": 1},
+    {"id": "mixer.eqLow", "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 3}, "page": 1},
+    {"id": "mixer.filter", "fig": "-", "label": "FILTER", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 4}, "page": 1},
+    {"id": "mixer.channelFader", "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 5}, "page": 1},
+    {"id": "mixer.faderStart.play", "modifier": "shift", "condition": "zeroToNotZero", "fig": "-", "label": "CH FADER (fader start)", "gesture": "slide", "channel": "deck", "message": {"type": "note", "number": 20}, "page": 1},
+    {"id": "mixer.faderStart.cue", "modifier": "shift", "condition": "notZeroToZero", "fig": "-", "label": "CH FADER (fader start back to cue)", "gesture": "slide", "channel": "deck", "message": {"type": "note", "number": 19}, "page": 1},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 8}, "page": 1},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 6}, "page": 1},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "master", "message": {"type": "cc", "number": 0}, "page": 1},
+    {"id": "mixer.headphonesLevel", "fig": "-", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "master", "message": {"type": "cc", "number": 1}, "page": 1}
+  ],
+  "mapping": {
+    "id": "reloop-mixtour",
+    "name": "Mixtour",
+    "profileId": "factory.reloop-mixtour",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "browser.load", "action": "library.loadPreparedTrack", "modifier": "shift"},
+      {"control": "mixer.headphoneCue", "action": "monitoring.headphoneCue"},
+      {"control": "mixer.headphoneCue", "action": "mixer.stemMode.toggle", "modifier": "shift"},
+      {"control": "mixer.trim", "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "action": "mixer.eqLow"},
+      {"control": "mixer.filter", "action": "mixer.filter"},
+      {"control": "mixer.channelFader", "action": "mixer.channelVolume"},
+      {"control": "mixer.faderStart.play", "action": "transport.faderPlay", "modifier": "shift", "condition": "zeroToNotZero"},
+      {"control": "mixer.faderStart.cue", "action": "transport.faderCue", "modifier": "shift", "condition": "notZeroToZero", "mode": "gate"}
+    ],
+    "global": [
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "mode": "gate"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "browser.back", "scope": "library", "action": "backShift", "modifier": "shift"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"}
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.ddj-xp2",
+  "manufacturer": "Pioneer DJ",
+  "model": "DDJ-XP2",
+  "portNames": [
+    "DDJ-XP2",
+    "Pioneer DJ DDJ-XP2"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DDJ-XP2 List of MIDI messages",
+      "edition": "E1, 2019",
+      "url": "https://downloads.support.alphatheta.com/software_info/dj-controllers/DDJ-XP2/DDJ-XP2_MIDI_Message_List_E1.pdf"
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4],
+    "pad": [8, 10, 12, 14],
+    "padShift": [9, 11, 13, 15],
+    "browser": [7]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "padFx",
+      "slicer",
+      "sampler",
+      "beatJump",
+      "keyboard",
+      "slicerLoop",
+      "keyShift"
+    ],
+    "rule": {"kind": "bands", "channels": [7, 8, 9, 10, 11, 12, 13, 14], "width": 16}
+  },
+  "feedback": {
+    "decks": 4,
+    "deck": [
+      {"kind": "actionNote", "action": "transport.sync", "state": "syncOn"},
+      {"kind": "actionNote", "action": "transport.keyLock", "state": "keyLocked"},
+      {"kind": "actionNote", "action": "loop.auto", "state": "looping"},
+      {"kind": "actionNote", "action": "transport.quantize", "state": "quantized"},
+      {"kind": "padModeButtons", "count": 4},
+      {"kind": "padNotes", "group": "pad"}
+    ]
+  },
+  "capabilities": [
+    "rgbPads"
+  ],
+  "controls": [
+    {"id": "deck.shift", "fig": "5-1", "label": "SHIFT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 64}, "page": 4},
+    {"id": "deck.sync", "fig": "1-7", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 88}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.sync", "modifier": "shift", "fig": "1-8", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 92}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.keyLock", "fig": "1-6", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 26}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.keyLock", "modifier": "shift", "fig": "1-7", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 96}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.keyDown", "fig": "1-9", "label": "KEY -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 10}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.keyUp", "fig": "1-10", "label": "KEY +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 121}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.beatLoop4", "fig": "1-1", "label": "4 BEAT LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 20}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.beatLoop4", "modifier": "shift", "fig": "1-2", "label": "4 BEAT LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 80}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.loopHalve", "fig": "1-2", "label": "LOOP 1/2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.loopHalve", "modifier": "shift", "fig": "1-3", "label": "LOOP 1/2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 76}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.loopDouble", "fig": "1-3", "label": "LOOP 2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.loopDouble", "modifier": "shift", "fig": "1-4", "label": "LOOP 2X", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 77}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.quantize", "fig": "1-4", "label": "QUANTIZE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 53}, "feedback": "sameAsInput", "page": 1},
+    {"id": "deck.censor", "fig": "1-5", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 21}, "page": 1},
+    {"id": "deck.censor", "modifier": "shift", "fig": "1-6", "label": "CENSOR", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 56}, "page": 1},
+    {"id": "browser.rotate", "fig": "3-1", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 64, "encoding": "twosComplement"}, "page": 2},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "3-1", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 100, "encoding": "twosComplement"}, "page": 2},
+    {"id": "browser.load", "deck": 1, "fig": "3-2", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 70}, "page": 2},
+    {"id": "browser.load", "deck": 2, "fig": "3-3", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 71}, "feedback": "sameAsInput", "page": 2},
+    {"id": "browser.load", "deck": 3, "fig": "3-2", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 72}, "page": 2},
+    {"id": "browser.load", "deck": 4, "fig": "3-3", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 73}, "page": 2},
+    {"id": "browser.load", "modifier": "shift", "deck": 1, "fig": "3-2", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 88}, "feedback": "sameAsInput", "page": 2},
+    {"id": "browser.load", "modifier": "shift", "deck": 2, "fig": "3-3", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 89}, "feedback": "sameAsInput", "page": 2},
+    {"id": "browser.load", "modifier": "shift", "deck": 3, "fig": "3-3", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 96}, "feedback": "sameAsInput", "page": 2},
+    {"id": "browser.load", "modifier": "shift", "deck": 4, "fig": "3-3", "label": "LOAD", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 97}, "feedback": "sameAsInput", "page": 2},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "padFx", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "padFx", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicer", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicer", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "4-13", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "4-13", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "4-13", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 48}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "beatJump", "index": {"count": 8, "step": 1}, "fig": "4-13", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 64}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "beatJump", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "4-13", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 64}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "keyboard", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 80}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "keyboard", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 80}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicerLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 96}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicerLoop", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 96}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "keyShift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 112}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "keyShift", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "padShift", "message": {"type": "note", "number": 112}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.hotCue", "fig": "4-17", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 27}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.padFx", "fig": "4-18", "label": "PAD FX mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 30}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.slicer", "fig": "4-19", "label": "SLICER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.sampler", "fig": "4-20", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 34}, "feedback": "sameAsInput", "page": 4}
+  ],
+  "mapping": {
+    "id": "pioneer-ddj-xp2",
+    "name": "DDJ-XP2",
+    "profileId": "factory.pioneer-ddj-xp2",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.sync", "action": "transport.syncOff", "modifier": "shift"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.keyLock", "action": "transport.tempoRange", "modifier": "shift"},
+      {"control": "deck.keyDown", "action": "transport.keyDown"},
+      {"control": "deck.keyUp", "action": "transport.keyUp"},
+      {"control": "deck.beatLoop4", "action": "loop.auto"},
+      {"control": "deck.beatLoop4", "action": "loop.active", "modifier": "shift"},
+      {"control": "deck.loopHalve", "action": "loop.halve"},
+      {"control": "deck.loopHalve", "action": "beatJump.back", "modifier": "shift"},
+      {"control": "deck.loopDouble", "action": "loop.double"},
+      {"control": "deck.loopDouble", "action": "beatJump.forward", "modifier": "shift"},
+      {"control": "deck.quantize", "action": "transport.quantize"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.censor", "action": "transport.censorLatch", "modifier": "shift"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.padFx", "action": "pads.mode.padFx"},
+      {"control": "pads.mode.slicer", "action": "pads.mode.slicer"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "padFx", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "padFx", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "beatJump", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "beatJump", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "keyboard", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "keyboard", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicerLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "slicerLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "keyShift", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "keyShift", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "deck.shift", "scope": "deckA", "action": "transport.shift", "mode": "gate"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2},
+      {"control": "browser.load", "scope": "deckC", "action": "library.loadTrack", "deck": 3},
+      {"control": "browser.load", "scope": "deckD", "action": "library.loadTrack", "deck": 4},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadPreparedTrack", "deck": 1, "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadPreparedTrack", "deck": 2, "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckC", "action": "library.loadPreparedTrack", "deck": 3, "modifier": "shift"},
+      {"control": "browser.load", "scope": "deckD", "action": "library.loadPreparedTrack", "deck": 4, "modifier": "shift"}
+    ]
+  }
+}

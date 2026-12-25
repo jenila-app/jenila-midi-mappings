@@ -9,12 +9,13 @@
     "Hercules DJControl Inpulse 500"
   ],
   "deckCount": 2,
-  "defaultSource": "mixxx-community",
+  "defaultSource": "midi-list",
   "sources": {
-    "mixxx-community": {
-      "kind": "community",
-      "title": "Mixxx Hercules DJControl Inpulse 500 Controller Mapping",
-      "edition": "2.5.1"
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DJControl Inpulse 500 MIDI commands",
+      "edition": "2022",
+      "url": "https://ts.hercules.com/download/sound/manuals/DJC_Inpulse500/DJControlInpulse500_MIDI_Commands.pdf"
     }
   },
   "channelGroups": {
@@ -22,311 +23,28 @@
     "deckShift": [5, 6],
     "pad": [7, 8],
     "browser": [1],
-    "master": [1]
-  },
-  "controls": [
-    {"id": "browser.rotate", "fig": "B1", "label": "BROWSER (Scroll)", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 1, "encoding": "twosComplement"}, "page": 1},
-    {"id": "browser.rotate", "modifier": "shift", "fig": "B1", "label": "BROWSER (Shift+Scroll)", "gesture": "rotate", "channel": 4, "message": {"type": "relative", "number": 1, "encoding": "twosComplement"}, "page": 1},
-    {"id": "browser.select", "fig": "B1", "label": "BROWSER (Push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 0}, "page": 1},
-    {"id": "browser.assistant", "fig": "B2", "label": "ASSISTANT", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 3}, "feedback": "sameAsInput", "page": 1},
-    {"id": "browser.load", "deck": 1, "fig": "B3-1", "label": "LOAD (Deck 1)", "gesture": "press", "channel": 2, "message": {"type": "note", "number": 13}, "page": 1},
-    {"id": "browser.load", "deck": 2, "fig": "B3-2", "label": "LOAD (Deck 2)", "gesture": "press", "channel": 3, "message": {"type": "note", "number": 13}, "page": 1},
-
-    {"id": "deck.playPause", "fig": "D1", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 7}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.cue", "fig": "D2", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.sync", "fig": "D3", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 5}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.shift", "fig": "D4", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 4}, "page": 1},
-    {"id": "deck.slip", "fig": "D5", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 1}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.quantize", "fig": "D6", "label": "QUANTIZE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.keyLock", "modifier": "shift", "fig": "D6", "label": "KEY LOCK", "gesture": "press", "channel": "deckShift", "message": {"type": "note", "number": 2}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.vinyl", "fig": "D7", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.loopIn", "fig": "D8", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.loopOut", "fig": "D9", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 10}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.loopEncoderPush", "fig": "D10", "label": "LOOP (Encoder Push)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 44}, "feedback": "sameAsInput", "page": 1},
-    {"id": "deck.loopSize", "fig": "D11", "label": "LOOP (Encoder Rotate)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 14, "encoding": "offsetBinary"}, "page": 1},
-    {"id": "deck.tempo", "fig": "D12", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 8, "lsb": 40}, "page": 1},
-
-    {"id": "deck.jog.top", "fig": "J1", "label": "JOG Platter", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 10, "encoding": "twosComplement"}, "page": 1},
-    {"id": "deck.jog.touch", "fig": "J1", "label": "JOG Touch", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 1},
-
-    {"id": "mixer.channelFader", "fig": "M1", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 0, "lsb": 32}, "page": 1},
-    {"id": "mixer.trim", "fig": "M2", "label": "GAIN", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 5, "lsb": 37}, "page": 1},
-    {"id": "mixer.eqHigh", "fig": "M3", "label": "TREBLE", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 2, "lsb": 34}, "page": 1},
-    {"id": "mixer.eqMid", "fig": "M4", "label": "MEDIUM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 3, "lsb": 35}, "page": 1},
-    {"id": "mixer.eqLow", "fig": "M5", "label": "BASS", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 4, "lsb": 36}, "page": 1},
-    {"id": "mixer.filter", "fig": "M6", "label": "FILTER", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 1, "lsb": 33}, "page": 1},
-    {"id": "mixer.headphoneCue", "fig": "M7", "label": "PFL (Headphones)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "feedback": "sameAsInput", "page": 1},
-    {"id": "mixer.crossfader", "fig": "M8", "label": "CROSSFADER", "gesture": "slide", "channel": "master", "message": {"type": "cc14", "msb": 0, "lsb": 32}, "page": 1},
-    {"id": "mixer.masterLevel", "fig": "M9", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "master", "message": {"type": "cc", "number": 3}, "page": 1},
-    {"id": "mixer.headphonesLevel", "fig": "M10", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "master", "message": {"type": "cc", "number": 4}, "page": 1},
-    {"id": "mixer.headphonesMix", "fig": "M11", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "master", "message": {"type": "cc", "number": 5}, "page": 1},
-
-    {"id": "pads.mode.hotCue", "fig": "P-M1", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.mode.loop", "fig": "P-M2", "label": "LOOP mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.mode.slicer", "fig": "P-M3", "label": "SLICER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 18}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.mode.sampler", "fig": "P-M4", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 19}, "feedback": "sameAsInput", "page": 1},
-
-    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "HOT CUE pad", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "HOT CUE pad (Clear)", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.pad", "condition": "loop", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "LOOP pad", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.pad", "condition": "slicer", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "SLICER pad", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 1},
-    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "P1-P8", "label": "SAMPLER pad", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "feedback": "sameAsInput", "page": 1}
-  ],
-  "measurements": {
-    "jog.ticksPerRevolution": {
-      "value": 720,
-      "source": "mixxx-community",
-      "note": "Standard 720 ticks per turn measured on Hercules DJControl Inpulse 500."
-    }
-  },
-  "mapping": {
-    "id": "hercules-djcontrol-inpulse-500",
-    "name": "DJControl Inpulse 500",
-    "profileId": "factory.hercules-djcontrol-inpulse-500",
-    "revision": 1,
-    "defaultEncoding": "twosComplement",
-    "updatedAt": "2025-01-01",
-    "decks": 2,
-    "perDeck": [
-      {
-        "control": "deck.playPause",
-        "action": "transport.playPause"
-      },
-      {
-        "control": "deck.cue",
-        "action": "transport.cue",
-        "mode": "gate"
-      },
-      {
-        "control": "deck.sync",
-        "action": "transport.sync"
-      },
-      {
-        "control": "deck.shift",
-        "action": "transport.shift",
-        "mode": "gate"
-      },
-      {
-        "control": "deck.slip",
-        "action": "transport.slip"
-      },
-      {
-        "control": "deck.quantize",
-        "action": "transport.quantize"
-      },
-      {
-        "control": "deck.keyLock",
-        "action": "transport.keyLock",
-        "modifier": "shift"
-      },
-      {
-        "control": "deck.loopIn",
-        "action": "loop.in",
-        "mode": "gate"
-      },
-      {
-        "control": "deck.loopOut",
-        "action": "loop.out"
-      },
-      {
-        "control": "deck.loopEncoderPush",
-        "action": "loop.auto"
-      },
-      {
-        "control": "deck.loopSize",
-        "action": "loop.size"
-      },
-      {
-        "control": "deck.tempo",
-        "action": "transport.tempo"
-      },
-      {
-        "control": "deck.jog.top",
-        "action": "transport.jogScratch"
-      },
-      {
-        "control": "deck.jog.touch",
-        "action": "transport.jogTouch",
-        "mode": "gate"
-      },
-      {
-        "control": "mixer.channelFader",
-        "action": "mixer.channelVolume"
-      },
-      {
-        "control": "mixer.trim",
-        "action": "mixer.trim"
-      },
-      {
-        "control": "mixer.eqHigh",
-        "action": "mixer.eqHigh"
-      },
-      {
-        "control": "mixer.eqMid",
-        "action": "mixer.eqMid"
-      },
-      {
-        "control": "mixer.eqLow",
-        "action": "mixer.eqLow"
-      },
-      {
-        "control": "mixer.filter",
-        "action": "mixer.filter"
-      },
-      {
-        "control": "mixer.headphoneCue",
-        "action": "monitoring.headphoneCue"
-      },
-      {
-        "control": "pads.mode.hotCue",
-        "action": "pads.mode.hotCue"
-      },
-      {
-        "control": "pads.mode.loop",
-        "action": "pads.mode.loop"
-      },
-      {
-        "control": "pads.mode.slicer",
-        "action": "pads.mode.slicer"
-      },
-      {
-        "control": "pads.mode.sampler",
-        "action": "pads.mode.sampler"
-      },
-      {
-        "pads": [
-          1,
-          8
-        ],
-        "each": [
-          {
-            "control": "pads.pad",
-            "action": "pads.hotCue{pad}",
-            "condition": "hotCue",
-            "mode": "gate"
-          },
-          {
-            "control": "pads.pad",
-            "action": "pads.clearHotCue{pad}",
-            "condition": "hotCue",
-            "modifier": "shift",
-            "mode": "gate"
-          },
-          {
-            "control": "pads.pad",
-            "action": "pads.pad{pad}",
-            "condition": "loop",
-            "mode": "gate"
-          },
-          {
-            "control": "pads.pad",
-            "action": "pads.pad{pad}",
-            "condition": "slicer",
-            "mode": "gate"
-          },
-          {
-            "control": "pads.pad",
-            "action": "pads.sampler{pad}",
-            "condition": "sampler",
-            "mode": "gate"
-          }
-        ]
-      }
-    ],
-    "global": [
-      {
-        "control": "browser.rotate",
-        "scope": "library",
-        "action": "browse"
-      },
-      {
-        "control": "browser.rotate",
-        "scope": "library",
-        "action": "browseFast",
-        "modifier": "shift"
-      },
-      {
-        "control": "browser.select",
-        "scope": "library",
-        "action": "openOrEnter"
-      },
-      {
-        "control": "browser.assistant",
-        "scope": "library",
-        "action": "assistant"
-      },
-      {
-        "control": "browser.load",
-        "scope": "deckA",
-        "action": "library.loadTrack",
-        "deck": 1
-      },
-      {
-        "control": "browser.load",
-        "scope": "deckB",
-        "action": "library.loadTrack",
-        "deck": 2
-      },
-      {
-        "control": "mixer.crossfader",
-        "scope": "mixer",
-        "action": "crossfader"
-      },
-      {
-        "control": "mixer.masterLevel",
-        "scope": "mixer",
-        "action": "masterLevel"
-      },
-      {
-        "control": "mixer.headphonesMix",
-        "scope": "monitoring",
-        "action": "cueMix"
-      },
-      {
-        "control": "mixer.headphonesLevel",
-        "scope": "monitoring",
-        "action": "headphoneVolume"
-      }
-    ]
+    "browserShift": [4]
   },
   "padModes": {
     "modes": [
       "hotCue",
-      "loop",
+      "roll",
       "slicer",
-      "sampler"
+      "sampler",
+      "tonePlay",
+      "padFx",
+      "slicerLoop",
+      "beatJump"
     ],
-    "rule": {
-      "kind": "bands",
-      "channels": [
-        6,
-        7
-      ],
-      "width": 16
-    }
+    "rule": {"kind": "bands", "channels": [6, 7], "width": 16}
   },
   "feedback": {
     "decks": 2,
     "deck": [
-      {
-        "kind": "actionNote",
-        "action": "transport.playPause",
-        "state": "playing"
-      },
-      {
-        "kind": "actionNote",
-        "action": "transport.cue",
-        "state": "cueActive"
-      },
-      {
-        "kind": "actionNote",
-        "action": "transport.sync",
-        "state": "syncOn"
-      },
-      {
-        "kind": "padNotes",
-        "group": "pad"
-      }
+      {"kind": "actionNote", "action": "transport.playPause", "state": "playing"},
+      {"kind": "actionNote", "action": "transport.cue", "state": "cueActive"},
+      {"kind": "actionNote", "action": "transport.sync", "state": "syncOn"},
+      {"kind": "padNotes", "group": "pad"}
     ]
   },
   "catalog": {
@@ -344,5 +62,134 @@
   "capabilities": [
     "jogPlatters",
     "rgbPads"
-  ]
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "deck.playPause", "modifier": "shift", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deckShift", "message": {"type": "note", "number": 7}, "page": 1},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "deck.cue", "modifier": "shift", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deckShift", "message": {"type": "note", "number": 6}, "page": 1},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "deck.sync", "modifier": "shift", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deckShift", "message": {"type": "note", "number": 5}, "page": 1},
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 4}, "page": 1},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "page": 2},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 1, "status": "ambiguous", "note": "The list prints the status byte of a control change on the touch rows. Read as notes, as on the Inpulse 200 and 300."},
+    {"id": "deck.jog.touch", "modifier": "shift", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deckShift", "message": {"type": "note", "number": 8}, "page": 1, "status": "ambiguous", "note": "The list prints the status byte of a control change on the touch rows. Read as notes, as on the Inpulse 200 and 300."},
+    {"id": "deck.jog.side", "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 9, "encoding": "twosComplement"}, "page": 1},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 10, "encoding": "twosComplement"}, "page": 2},
+    {"id": "deck.jog.side", "modifier": "shift", "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "deckShift", "message": {"type": "relative", "number": 9, "encoding": "twosComplement"}, "page": 1},
+    {"id": "deck.jog.top", "modifier": "shift", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deckShift", "message": {"type": "relative", "number": 10, "encoding": "twosComplement"}, "page": 1},
+    {"id": "deck.tempo", "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 8, "lsb": 40}, "page": 1},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 1},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 10}, "page": 10},
+    {"id": "mixer.headphoneCue", "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "page": 5},
+    {"id": "browser.load", "fig": "-", "label": "LOAD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 13}, "page": 8},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 1, "encoding": "twosComplement"}, "page": 8},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browserShift", "message": {"type": "relative", "number": 1, "encoding": "twosComplement"}, "page": 8},
+    {"id": "browser.select", "fig": "-", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 0}, "page": 1},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc14", "msb": 0, "lsb": 32}, "page": 5},
+    {"id": "mixer.channelFader", "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc14", "msb": 0, "lsb": 32}, "page": 3},
+    {"id": "mixer.filter", "fig": "-", "label": "FILTER", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 1, "lsb": 33}, "page": 1},
+    {"id": "mixer.eqLow", "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 2, "lsb": 34}, "page": 5},
+    {"id": "mixer.eqHigh", "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 4, "lsb": 36}, "page": 1},
+    {"id": "mixer.trim", "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 5, "lsb": 37}, "page": 1},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 3, "lsb": 35}, "page": 1},
+    {"id": "mixer.headphonesLevel", "fig": "-", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 4, "lsb": 36}, "page": 8},
+    {"id": "mixer.masterCue", "fig": "-", "label": "MASTER CUE", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 2}, "page": 8},
+    {"id": "mixer.eqMid", "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc14", "msb": 3, "lsb": 35}, "page": 1},
+    {"id": "deck.slip", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 1}, "page": 2},
+    {"id": "deck.quantize", "fig": "-", "label": "QUANTIZE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "page": 2},
+    {"id": "deck.loopSize", "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 14, "encoding": "twosComplement"}, "page": 1},
+    {"id": "deck.autoLoop", "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 44}, "page": 1},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc14", "msb": 5, "lsb": 37}, "page": 1},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "feedback": "sameAsInput", "page": 2},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "feedback": "sameAsInput", "page": 2},
+    {"id": "pads.pad", "condition": "roll", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "roll", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 24}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "slicer", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "slicer", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 56}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "tonePlay", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 64}, "feedback": "sameAsInput", "page": 1},
+    {"id": "pads.pad", "condition": "tonePlay", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 72}, "feedback": "sameAsInput", "page": 3},
+    {"id": "pads.pad", "condition": "padFx", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 80}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "padFx", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 88}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicerLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 96}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "slicerLoop", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 104}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "beatJump", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 112}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.pad", "condition": "beatJump", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 120}, "feedback": "sameAsInput", "page": 4},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 15}, "page": 2},
+    {"id": "pads.mode.roll", "fig": "-", "label": "ROLL mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 2},
+    {"id": "pads.mode.slicer", "fig": "-", "label": "SLICER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 2},
+    {"id": "pads.mode.sampler", "fig": "-", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 18}, "page": 2}
+  ],
+  "mapping": {
+    "id": "hercules-djcontrol-inpulse-500",
+    "name": "DJControl Inpulse 500",
+    "profileId": "factory.hercules-djcontrol-inpulse-500",
+    "revision": 2,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.playPause", "action": "transport.stutter", "modifier": "shift"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.cue", "action": "transport.cueShift", "modifier": "shift"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.sync", "action": "transport.syncOff", "modifier": "shift"},
+      {"control": "deck.shift", "action": "transport.shift", "mode": "gate"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "modifier": "shift", "mode": "gate"},
+      {"control": "deck.jog.side", "action": "transport.jogBend"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "deck.jog.side", "action": "transport.jogSearch", "modifier": "shift"},
+      {"control": "deck.jog.top", "action": "transport.jogSearch", "modifier": "shift"},
+      {"control": "deck.tempo", "action": "transport.tempo"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "mixer.headphoneCue", "action": "monitoring.headphoneCue"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "mixer.channelFader", "action": "mixer.channelVolume"},
+      {"control": "mixer.filter", "action": "mixer.filter"},
+      {"control": "mixer.eqLow", "action": "mixer.eqLow"},
+      {"control": "mixer.eqHigh", "action": "mixer.eqHigh"},
+      {"control": "mixer.trim", "action": "mixer.trimGain"},
+      {"control": "mixer.eqMid", "action": "mixer.eqMid"},
+      {"control": "deck.slip", "action": "transport.slip", "mode": "gate"},
+      {"control": "deck.quantize", "action": "transport.quantize"},
+      {"control": "deck.loopSize", "action": "loop.size"},
+      {"control": "deck.autoLoop", "action": "loop.auto"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.roll", "action": "pads.mode.roll"},
+      {"control": "pads.mode.slicer", "action": "pads.mode.slicer"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "roll", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "roll", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "tonePlay", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "tonePlay", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "padFx", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "padFx", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicerLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "slicerLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "beatJump", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "beatJump", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"},
+      {"control": "mixer.masterCue", "scope": "mixer", "action": "monitoring.masterCue"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"}
+    ]
+  }
 }

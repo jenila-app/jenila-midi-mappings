@@ -9,34 +9,17 @@
   ],
   "mappings": [
     {
-      "file": "akai/lpd8.json",
-      "id": "akai-lpd8",
-      "maker": "Akai",
-      "model": "LPD8",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "266c715c0fe42ed3a2d6beca9817c1367aca42e4b1115ed679c2366fc582fe7d",
-      "deckCount": 2,
-      "portKeywords": [
-        "lpd8",
-        "akai lpd8"
-      ]
-    },
-    {
       "file": "allen_and_heath/xone_k2.json",
-      "id": "allen-and-heath-xone-k2",
+      "id": "allen-heath-xone-k2",
       "maker": "Allen & Heath",
       "model": "Xone:K2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "499ca0d0f666475864685a5bc3666b8f5cb078a34475522ec02802f650987694",
-      "deckCount": 2,
+      "sha256": "4bd745324f35d78a7e4fb06c4f8dba04a438112b65fb0eb58b189c8261cc5a52",
+      "deckCount": 4,
       "portKeywords": [
-        "xone:k2",
         "xone:k2",
         "allen & heath xone:k2"
       ]
@@ -46,11 +29,11 @@
       "id": "alphatheta-ddj-flx2",
       "maker": "AlphaTheta",
       "model": "DDJ-FLX2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "14c63febddaa83bfb9eeab79d8153ce61309ab8d7750742bb2d32a4b42d9f2f8",
+      "sha256": "118f20276555f1790490f03854b8c9b6bc6988bc2057f729799348d86ec566b4",
       "deckCount": 2,
       "portKeywords": [
         "ddj-flx2",
@@ -63,11 +46,11 @@
       "id": "alphatheta-ddj-grv6",
       "maker": "AlphaTheta",
       "model": "DDJ-GRV6",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "9d9e7d5956a1f2bd34ae90fcfe6ad2f006268d035d3601fab50e12c2a7cb1be1",
+      "sha256": "b528c8c56674a0460bcbf334cb266d1a5b6acf50944487c97e765cbfd8bb61fa",
       "deckCount": 4,
       "portKeywords": [
         "ddj-grv6",
@@ -75,15 +58,31 @@
       ]
     },
     {
+      "file": "alphatheta/omnis_duo.json",
+      "id": "alphatheta-omnis-duo",
+      "maker": "AlphaTheta",
+      "model": "OMNIS-DUO",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "b515c0db98aadeded3b122fd51f52a5c993bbd8777ab6c3d97347bc5dd55b4b3",
+      "deckCount": 2,
+      "portKeywords": [
+        "omnis-duo",
+        "alphatheta omnis-duo"
+      ]
+    },
+    {
       "file": "alphatheta/xdj_az.json",
       "id": "alphatheta-xdj-az",
       "maker": "AlphaTheta",
       "model": "XDJ-AZ",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-12",
-      "sha256": "0ff0543647f18f55426bfbe1680fb970bf38bccdf571a0dcd24d8a0b3a42ac1a",
+      "sha256": "913d08d3582039eac15c492dc4610f02319ab05e36e639ab88fb28c2cb29aa61",
       "deckCount": 4,
       "portKeywords": [
         "xdj-az",
@@ -91,112 +90,15 @@
       ]
     },
     {
-      "file": "american_audio/vms4.json",
-      "id": "american-audio-vms4",
-      "maker": "American Audio",
-      "model": "VMS4",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "f9bca7c78f47bda7b843d184d1fa8d1c5f677d938e9b720b98f08e1149769038",
-      "deckCount": 4,
-      "portKeywords": [
-        "american audio vms4",
-        "vms4"
-      ]
-    },
-    {
-      "file": "behringer/bcd3000.json",
-      "id": "behringer-bcd3000",
-      "maker": "Behringer",
-      "model": "BCD3000",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "96ebdfbdb35e364f30e90ad0592b1c80eb97e1bd7116cd657ff2108bc4e5c74e",
-      "deckCount": 2,
-      "portKeywords": [
-        "bcd3000",
-        "behringer bcd3000"
-      ]
-    },
-    {
-      "file": "behringer/cmd_micro.json",
-      "id": "behringer-cmd-micro",
-      "maker": "Behringer",
-      "model": "CMD Micro",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "eb6847a39fd313acb91b01b83a9541538eab77e819d2ad524ae70ced3471288e",
-      "deckCount": 2,
-      "portKeywords": [
-        "cmd micro",
-        "behringer cmd micro"
-      ]
-    },
-    {
-      "file": "behringer/cmd_mm1.json",
-      "id": "behringer-cmd-mm1",
-      "maker": "Behringer",
-      "model": "CMD MM-1",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "07eb5cf28f48fb46ba70d0cf81ef2061b0947788ad776e5034136e4af3e5f361",
-      "deckCount": 4,
-      "portKeywords": [
-        "cmd mm-1",
-        "cmd mm1",
-        "behringer cmd mm-1"
-      ]
-    },
-    {
-      "file": "behringer/cmd_studio_4a.json",
-      "id": "behringer-cmd-studio-4a",
-      "maker": "Behringer",
-      "model": "CMD Studio 4a",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "41bfccfca0835e10c61a07710758cf0b31ec1ceeaed0164fc9163effa0a75318",
-      "deckCount": 4,
-      "portKeywords": [
-        "cmd studio 4a",
-        "behringer cmd studio 4a"
-      ]
-    },
-    {
-      "file": "behringer/ddm4000.json",
-      "id": "behringer-ddm4000",
-      "maker": "Behringer",
-      "model": "DDM4000",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "bc9f34cee8de90c96fab1c3593fd2269a6769f7d24dce931e124d2e45e27fde8",
-      "deckCount": 4,
-      "portKeywords": [
-        "ddm4000",
-        "behringer ddm4000"
-      ]
-    },
-    {
       "file": "denon/dn_sc2000.json",
       "id": "denon-dn-sc2000",
       "maker": "Denon DJ",
       "model": "DN-SC2000",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "461d8815293bff633b87c4c23f8a4679c61a36bb85d9e56c07cf4e97c2e9f1eb",
+      "sha256": "1525cf66e877976652ddd034267a958f5b8b7d9a4646574141c81ca22c4248d7",
       "deckCount": 2,
       "portKeywords": [
         "dn-sc2000",
@@ -204,16 +106,32 @@
       ]
     },
     {
+      "file": "denon/lc6000_prime.json",
+      "id": "denon-lc6000-prime",
+      "maker": "Denon DJ",
+      "model": "LC6000 PRIME",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "a33f3e901a71112fcf0735b253d7faba6c291214bed55a6d2edbdb8749c33add",
+      "deckCount": 1,
+      "portKeywords": [
+        "lc6000 prime",
+        "denon dj lc6000 prime"
+      ]
+    },
+    {
       "file": "denon/mc3000.json",
       "id": "denon-mc3000",
       "maker": "Denon DJ",
       "model": "MC3000",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "3c1d34e0dfbf387acfedbe0d807d3a755e06eed1b1b484f02985772eb58e4df3",
-      "deckCount": 2,
+      "sha256": "6e9bdd6e28bf8a14cfdb8ee6dbcbc2052b3811a8eaa9122633f8d5c6ca958965",
+      "deckCount": 4,
       "portKeywords": [
         "dn-mc3000",
         "mc3000",
@@ -225,11 +143,11 @@
       "id": "denon-mc4000",
       "maker": "Denon DJ",
       "model": "MC4000",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "ed877e312f74ac2c288637b01a212642ea7e2c81fa70af3ebdec907578de04a4",
+      "sha256": "47bf745f073000af2ad3b6501dc9ca964904bcd21cf2dd5c0b2909616796aae6",
       "deckCount": 2,
       "portKeywords": [
         "mc4000",
@@ -242,11 +160,11 @@
       "id": "denon-mc6000mk2",
       "maker": "Denon DJ",
       "model": "MC6000MK2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "f1df309d7323b67a1e154b7ec0da2f79cd675cc3abd2899878e4068dc879c9fb",
+      "sha256": "5544f115adbea0b21ea27dfe3688c87dceb10f3099a2e9098f1cfc5bfa9a9794",
       "deckCount": 4,
       "portKeywords": [
         "mc6000mk2",
@@ -255,64 +173,47 @@
       ]
     },
     {
-      "file": "denon/mc7000.json",
-      "id": "denon-mc7000",
+      "file": "denon/mcx8000.json",
+      "id": "denon-mcx8000",
       "maker": "Denon DJ",
-      "model": "MC7000",
+      "model": "MCX8000",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "17a292882fec27cd84fc57dddc2b14bd77622579dd210705d3c3ddbbc8a4e0b8",
+      "date": "2026-12-25",
+      "sha256": "a99454a9bb2ca1b952fbbcba1cba50b157abdac478db124b720783375663f0a8",
       "deckCount": 4,
       "portKeywords": [
-        "mc7000",
-        "denon mc7000",
-        "denon dj mc7000"
+        "mcx8000",
+        "denon dj mcx8000"
       ]
     },
     {
-      "file": "dj_techtools/midi_fighter_twister.json",
-      "id": "dj-techtools-midi-fighter-twister",
-      "maker": "DJ TechTools",
-      "model": "MIDI Fighter Twister",
+      "file": "hercules/dj_console_mk4.json",
+      "id": "hercules-dj-console-mk4",
+      "maker": "Hercules",
+      "model": "DJ Console Mk4",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "b76b0406e8fae149bbe3d16733ee3e8dfe75486ef63926f342f0e722fa893448",
+      "date": "2026-12-25",
+      "sha256": "3cf0270535086b9499ba1ac3c60c6c17f67699656f1acbbeadbd02d13f0c21a1",
       "deckCount": 2,
       "portKeywords": [
-        "midi fighter twister",
-        "midi fighter twister"
-      ]
-    },
-    {
-      "file": "hercules/dj_console_4_mx.json",
-      "id": "hercules-dj-console-4-mx",
-      "maker": "Hercules",
-      "model": "DJ Console 4-Mx",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "aba2529ccdf40ffa595b7d33613b60e06340798e8de8993ece7a3f7fad4d5deb",
-      "deckCount": 4,
-      "portKeywords": [
-        "dj console 4-mx",
-        "hercules dj console 4-mx"
+        "dj console mk4",
+        "hercules dj console mk4"
       ]
     },
     {
       "file": "hercules/dj_console_rmx.json",
       "id": "hercules-dj-console-rmx",
       "maker": "Hercules",
-      "model": "DJ Console RMX",
-      "revision": 1,
+      "model": "DJ Console Rmx",
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "ec2d2bd13da29834b32538caad8b16e553f95a562f1cc84842a1354e6ac8cd9b",
+      "sha256": "8d234b1b0e2f8f138d23a161dbc564b31f7c76faca2a1ab74d7fad0c8edaddb2",
       "deckCount": 2,
       "portKeywords": [
         "dj console rmx",
@@ -323,12 +224,12 @@
       "file": "hercules/dj_console_rmx_2.json",
       "id": "hercules-dj-console-rmx-2",
       "maker": "Hercules",
-      "model": "DJ Console RMX 2",
-      "revision": 1,
+      "model": "DJ Console RMX2",
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "97e9d0796da83b4e3791cd0c02fdd702bb5665bd1e3e8c0448cd42486e5ae880",
+      "sha256": "a4fa7e8612894f0d0c495c785db8f8aa5b66e94a417ae9a1a468d10c4c6427ca",
       "deckCount": 2,
       "portKeywords": [
         "dj console rmx 2",
@@ -337,32 +238,15 @@
       ]
     },
     {
-      "file": "hercules/dj_control_air.json",
-      "id": "hercules-dj-control-air",
-      "maker": "Hercules",
-      "model": "DJControl Air",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "23d2f90e247df70e810f76b6a9c03e9d638aa7d39ef6d36bc66b1ffc7901644f",
-      "deckCount": 2,
-      "portKeywords": [
-        "djcontrol air",
-        "dj control air",
-        "hercules dj control air"
-      ]
-    },
-    {
       "file": "hercules/dj_control_mp3_e2.json",
       "id": "hercules-dj-control-mp3-e2",
       "maker": "Hercules",
       "model": "DJ Control MP3 e2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "bc2b823f3dba436255acfd6c3ad44dfbab16de1d3b303b1a49709e87fd6f6dbf",
+      "sha256": "8f1ecd5a66f8fa852c50bc8fa687aa32eb52bf76d2a8348910704aff94177aaf",
       "deckCount": 2,
       "portKeywords": [
         "dj control mp3 e2",
@@ -370,31 +254,15 @@
       ]
     },
     {
-      "file": "hercules/dj_control_steel.json",
-      "id": "hercules-dj-control-steel",
-      "maker": "Hercules",
-      "model": "DJ Control Steel",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "8764f28661745aeb959a30d52fa85dd6ae04d5e1e230dc5ccfa694b197969bd2",
-      "deckCount": 2,
-      "portKeywords": [
-        "dj control steel",
-        "hercules dj control steel"
-      ]
-    },
-    {
       "file": "hercules/djcontrol_compact.json",
       "id": "hercules-djcontrol-compact",
       "maker": "Hercules",
       "model": "DJControl Compact",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "eecdae836675afbc19ade41b029f5311c8a134b89d9dd55b5e5455cd1747dee0",
+      "sha256": "dd706083183229b39c7aaa5cab5909846ad072238e1e19021b568b5d98bf811c",
       "deckCount": 2,
       "portKeywords": [
         "djcontrol compact",
@@ -406,11 +274,11 @@
       "id": "hercules-djcontrol-inpulse-200",
       "maker": "Hercules",
       "model": "DJControl Inpulse 200",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "0babfdbc28b08655ebba7a499cce5bb7d5e365a43243ff3a306c72d7abb91e4e",
+      "sha256": "6c12af2b566cd97fea6f63c34d429c042512c56abe06617087d5ed7cf6648afe",
       "deckCount": 2,
       "portKeywords": [
         "djcontrol inpulse 200",
@@ -423,11 +291,11 @@
       "id": "hercules-djcontrol-inpulse-300",
       "maker": "Hercules",
       "model": "DJControl Inpulse 300",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "ddd655d2a68d80d9c84622bd475f3a693b6f05c1876558c6626a022b8e6fe9c9",
+      "sha256": "5ff40b2ae94591b4c37256cca3556995502918282a70f5d8a9f05c6f4d28358a",
       "deckCount": 2,
       "portKeywords": [
         "djcontrol inpulse 300",
@@ -440,11 +308,11 @@
       "id": "hercules-djcontrol-inpulse-500",
       "maker": "Hercules",
       "model": "DJControl Inpulse 500",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "0c3e7d5d6b5630128b83899611ad95bf1fa98030aec06aee5f22315006f54860",
+      "sha256": "ed5ddaa5d920fe07d91de24115ff831440bc20c308169b426518ea8e44fb4e0b",
       "deckCount": 2,
       "portKeywords": [
         "inpulse 500",
@@ -453,37 +321,19 @@
       ]
     },
     {
-      "file": "hercules/djcontrol_inpulse_t7.json",
-      "id": "hercules-djcontrol-inpulse-t7",
+      "file": "hercules/djcontrol_instinct_p8.json",
+      "id": "hercules-djcontrol-instinct-p8",
       "maker": "Hercules",
-      "model": "DJControl Inpulse T7",
+      "model": "DJControl Instinct P8",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "9ad1059caad9266daadc3a14f3a6b5945754d0478eecbe14fd9b65fe8916d1cc",
+      "date": "2026-12-25",
+      "sha256": "4ce6aff2c38eb73710f434dd8953bdef40ec3b1dec381f00e485e6c0d2a1e686",
       "deckCount": 2,
       "portKeywords": [
-        "djcontrol inpulse t7",
-        "inpulse t7",
-        "hercules djcontrol inpulse t7"
-      ]
-    },
-    {
-      "file": "hercules/djcontrol_instinct.json",
-      "id": "hercules-djcontrol-instinct",
-      "maker": "Hercules",
-      "model": "DJControl Instinct",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "f4a9e1ac0192752d1c22d40f2499aef26bd6716dfaee134f423c1a4ef18f2069",
-      "deckCount": 2,
-      "portKeywords": [
-        "djcontrol instinct",
-        "dj control instinct",
-        "hercules djcontrol instinct"
+        "djcontrol instinct p8",
+        "hercules djcontrol instinct p8"
       ]
     },
     {
@@ -491,11 +341,11 @@
       "id": "hercules-djcontrol-jogvision",
       "maker": "Hercules",
       "model": "DJControl Jogvision",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "84c07c289b47beb833581c6b71753cc80fe1118230d6d2dde1b5d56e7a1af612",
+      "sha256": "3e095517758e99e47d7461111bbf441355e4f543726294a8eda9c85b4347ec76",
       "deckCount": 2,
       "portKeywords": [
         "djcontrol jogvision",
@@ -503,64 +353,15 @@
       ]
     },
     {
-      "file": "hercules/djcontrol_mix.json",
-      "id": "hercules-djcontrol-mix",
-      "maker": "Hercules",
-      "model": "DJControl Mix",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "69503e7e5e725e3f8bfa0c62bd2ed8651e4e5dcd94e8bf51afb2e4625f196385",
-      "deckCount": 2,
-      "portKeywords": [
-        "djcontrol mix",
-        "djcontrol mix",
-        "hercules djcontrol mix"
-      ]
-    },
-    {
-      "file": "hercules/djcontrol_starlight.json",
-      "id": "hercules-djcontrol-starlight",
-      "maker": "Hercules",
-      "model": "DJControl Starlight",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "4e6ea4d9ca41c588ed5ce4971c157ff32f4e5c831eb59e160a88d01a4176d44e",
-      "deckCount": 2,
-      "portKeywords": [
-        "djcontrol starlight",
-        "hercules djcontrol starlight"
-      ]
-    },
-    {
-      "file": "hercules/p32_dj.json",
-      "id": "hercules-p32-dj",
-      "maker": "Hercules",
-      "model": "P32 DJ",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "5772d79d9ca546e19209fde919203a6054663fa080b8f07a5c6b06497b6aab63",
-      "deckCount": 2,
-      "portKeywords": [
-        "hercules p32 dj",
-        "p32 dj"
-      ]
-    },
-    {
       "file": "korg/kaoss_dj.json",
       "id": "korg-kaoss-dj",
       "maker": "Korg",
       "model": "KAOSS DJ",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "c83b6fabd8d92ab6f387e8e9b8ffd7415136435002db1e8de853636583afb4ff",
+      "sha256": "797480149258e1f1ff7a4572415c142651f5af0ddb11ab6caf722a60a32e6386",
       "deckCount": 2,
       "portKeywords": [
         "kaoss dj",
@@ -568,420 +369,19 @@
       ]
     },
     {
-      "file": "mixvibes/u_mix_control_pro_2.json",
-      "id": "mixvibes-u-mix-control-pro-2",
-      "maker": "MixVibes",
-      "model": "U-Mix Control Pro 2",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "0a453e08b7e36c79f2b7529e9840bf3b439439b0616667b5ea8be0acfb2c4f57",
-      "deckCount": 2,
-      "portKeywords": [
-        "u-mix control pro 2",
-        "mixvibes u-mix control pro 2"
-      ]
-    },
-    {
-      "file": "native_instruments/traktor_kontrol_s4_mk3.json",
-      "id": "native-instruments-traktor-kontrol-s4-mk3",
-      "maker": "Native Instruments",
-      "model": "Traktor Kontrol S4 MK3",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-11-26",
-      "sha256": "eea5e29cd7bc0da2ddd53ba3586e2090e65c596b537fd76c20c53735c4a7bc4d",
-      "deckCount": 4,
-      "portKeywords": [
-        "traktor kontrol s4 mk3",
-        "kontrol s4 mk3",
-        "traktor kontrol s4",
-        "kontrol s4"
-      ]
-    },
-    {
-      "file": "native_instruments/traktor_kontrol_x1.json",
-      "id": "native-instruments-traktor-kontrol-x1",
-      "maker": "Native Instruments",
-      "model": "Traktor Kontrol X1",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "44e7f17da2178458c0e075d549996872058fa9f04ce63c2dee568176b65fbdd3",
-      "deckCount": 2,
-      "portKeywords": [
-        "traktor kontrol x1",
-        "kontrol x1"
-      ]
-    },
-    {
-      "file": "novation/launchpad_mk2.json",
-      "id": "novation-launchpad-mk2",
-      "maker": "Novation",
-      "model": "Launchpad MK2",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "343b01d1169d606714a301bf5b8268fd977cf7c83b6d1b1740c96ca4d9f83866",
-      "deckCount": 2,
-      "portKeywords": [
-        "launchpad mk2",
-        "novation launchpad mk2"
-      ]
-    },
-    {
-      "file": "numark/dj2go.json",
-      "id": "numark-dj2go",
-      "maker": "Numark",
-      "model": "DJ2GO",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "0843bde2f815d2ebe598c64f86395ebc347176e6ca94465e338531adcd4e1935",
-      "deckCount": 2,
-      "portKeywords": [
-        "dj2go",
-        "numark dj2go"
-      ]
-    },
-    {
-      "file": "numark/dj2go2_touch.json",
-      "id": "numark-dj2go2-touch",
-      "maker": "Numark",
-      "model": "DJ2GO2 Touch",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "9abcef135ed17927974a5e0d523460380a9787ec714ae372f7053eff873323a2",
-      "deckCount": 2,
-      "portKeywords": [
-        "dj2go2 touch",
-        "numark dj2go2 touch"
-      ]
-    },
-    {
-      "file": "numark/idj_live_ii.json",
-      "id": "numark-idj-live-ii",
-      "maker": "Numark",
-      "model": "iDJ Live II",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "355e80e5b6f8eb74aab63cb3ca35da108bf4b1277eb5a3ca021125b09ee2f042",
-      "deckCount": 2,
-      "portKeywords": [
-        "idj live ii",
-        "numark idj live ii"
-      ]
-    },
-    {
-      "file": "numark/mixstream_pro.json",
-      "id": "numark-mixstream-pro",
-      "maker": "Numark",
-      "model": "Mixstream Pro",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "64d8a5bbe2bb76d1f16edaf1e8808d76261b9b08247c0e090598112e5ea9f204",
-      "deckCount": 2,
-      "portKeywords": [
-        "mixstream pro",
-        "numark mixstream pro"
-      ]
-    },
-    {
-      "file": "numark/mixtrack.json",
-      "id": "numark-mixtrack",
-      "maker": "Numark",
-      "model": "Mixtrack",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "03b24c602b3073c07e59f734eeb573c1241742f3ebb28e9f0e1ab2a8b45a5417",
-      "deckCount": 2,
-      "portKeywords": [
-        "numark mixtrack",
-        "numark mixtrack"
-      ]
-    },
-    {
-      "file": "numark/mixtrack_2.json",
-      "id": "numark-mixtrack-2",
-      "maker": "Numark",
-      "model": "Mixtrack 2",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "1196a803f2d472a5122e61aff3deace913ad2b959328add433d5765fb84cb4f7",
-      "deckCount": 2,
-      "portKeywords": [
-        "mixtrack 2",
-        "mixtrack pro 2",
-        "numark mixtrack 2"
-      ]
-    },
-    {
-      "file": "numark/mixtrack_3.json",
-      "id": "numark-mixtrack-3",
-      "maker": "Numark",
-      "model": "Mixtrack 3",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "4396b21e61e53f17e9df0cc19cca5d2b060c54e42c08b435b8441ae9589393a4",
-      "deckCount": 2,
-      "portKeywords": [
-        "mixtrack 3",
-        "mixtrack pro 3",
-        "numark mixtrack 3"
-      ]
-    },
-    {
       "file": "numark/mixtrack_go.json",
       "id": "numark-mixtrack-go",
       "maker": "Numark",
       "model": "Mixtrack Go",
-      "revision": 1,
+      "revision": 5,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-13",
-      "sha256": "f9bdb22efaae7a30dc6735958c9ce5a950f232a4ffb5e810360079d182a5075f"
-    },
-    {
-      "file": "numark/mixtrack_platinum.json",
-      "id": "numark-mixtrack-platinum",
-      "maker": "Numark",
-      "model": "Mixtrack Platinum",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "3864f48395bbbea7f6d9e0a98e1572771d6278ab3868b32dbe1ea2817e208b4e",
-      "deckCount": 4,
-      "portKeywords": [
-        "mixtrack platinum",
-        "numark mixtrack platinum"
-      ]
-    },
-    {
-      "file": "numark/mixtrack_platinum_fx.json",
-      "id": "numark-mixtrack-platinum-fx",
-      "maker": "Numark",
-      "model": "Mixtrack Platinum FX",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-11-26",
-      "sha256": "b7efa3e14c3376502040e818cdca3bef698733f6640f3cdf8bbbba499eabac11",
-      "deckCount": 4,
-      "portKeywords": [
-        "mixtrack platinum fx",
-        "platinum fx",
-        "mixtrack pro fx"
-      ]
-    },
-    {
-      "file": "numark/mixtrack_pro.json",
-      "id": "numark-mixtrack-pro",
-      "maker": "Numark",
-      "model": "Mixtrack Pro",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "eccbbdd3a23e0f9ba1f44415d1ada85d2ead9e0fc69c7884130073a9b6e0b183",
+      "sha256": "6188992fa72a3e080be2f5b914e5547500ee3f20e82fe7f0853ec4e5fa1ba5b0",
       "deckCount": 2,
       "portKeywords": [
-        "mixtrack pro",
-        "numark mixtrack pro"
-      ]
-    },
-    {
-      "file": "numark/mixtrack_pro_fx.json",
-      "id": "numark-mixtrack-pro-fx",
-      "maker": "Numark",
-      "model": "Mixtrack Pro FX",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "b00f42b0d3549aec1655f1d7b851b2a868d32df32d3cd100bf63058917b1d78f",
-      "deckCount": 2,
-      "portKeywords": [
-        "mixtrack pro fx",
-        "numark mixtrack pro fx"
-      ]
-    },
-    {
-      "file": "numark/n4.json",
-      "id": "numark-n4",
-      "maker": "Numark",
-      "model": "N4",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "90bf55dc57f488f0dab38dfede4a9c69151d2716c3c39034a81fc2993416c341",
-      "deckCount": 4,
-      "portKeywords": [
-        "numark n4",
-        "n4"
-      ]
-    },
-    {
-      "file": "numark/ns4fx.json",
-      "id": "numark-ns4fx",
-      "maker": "Numark",
-      "model": "NS4FX",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "a8491c05c8bce9a5a892d42a7b02e8055c3443c28c278febb71d14138fbd8dea",
-      "deckCount": 4,
-      "portKeywords": [
-        "ns4fx",
-        "numark ns4fx"
-      ]
-    },
-    {
-      "file": "numark/ns6ii.json",
-      "id": "numark-ns6ii",
-      "maker": "Numark",
-      "model": "NS6II",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "1518a787a7da00adb17c2880a701c3cfa6c0734f29fc5474a09b71a370f7a12b",
-      "deckCount": 4,
-      "portKeywords": [
-        "ns6ii",
-        "numark ns6ii"
-      ]
-    },
-    {
-      "file": "numark/ns7.json",
-      "id": "numark-ns7",
-      "maker": "Numark",
-      "model": "NS7",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "ffa6821aad6fc38cb56dc5dc7ea334beb4f58e8e98c4201c157746bd66e3ba55",
-      "deckCount": 2,
-      "portKeywords": [
-        "numark ns7",
-        "ns7"
-      ]
-    },
-    {
-      "file": "numark/omni_control.json",
-      "id": "numark-omni-control",
-      "maker": "Numark",
-      "model": "Omni Control",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "afb330662e82b9a84f0e3debab5c5c5682d0ce382cf2efd575b0c871c0c16538",
-      "deckCount": 2,
-      "portKeywords": [
-        "omni control",
-        "numark omni control"
-      ]
-    },
-    {
-      "file": "numark/party_mix.json",
-      "id": "numark-party-mix",
-      "maker": "Numark",
-      "model": "Party Mix",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "8126e68b0991ee9a1ba083df45d326d811b1ac2316f95d39197b50f3782aeeda",
-      "deckCount": 2,
-      "portKeywords": [
-        "party mix",
-        "party mix ii",
-        "numark party mix"
-      ]
-    },
-    {
-      "file": "numark/scratch.json",
-      "id": "numark-scratch",
-      "maker": "Numark",
-      "model": "Scratch",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "2c1f99f01f6e5c82917a0d03a349139a3fa082feeb0cf582feeb66c4c7fee7e5",
-      "deckCount": 2,
-      "portKeywords": [
-        "numark scratch",
-        "scratch"
-      ]
-    },
-    {
-      "file": "numark/total_control.json",
-      "id": "numark-total-control",
-      "maker": "Numark",
-      "model": "Total Control",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "750ac5e0b6944e1cede7f2165732b563dad6f060b5e14a94b0e9098dfa8fc52f",
-      "deckCount": 2,
-      "portKeywords": [
-        "total control",
-        "numark total control"
-      ]
-    },
-    {
-      "file": "numark/v7.json",
-      "id": "numark-v7",
-      "maker": "Numark",
-      "model": "V7",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "24c8ebe0bae79e4b5deee588897b7b8af62ecc6867aaf6e09e2ee829dc7558cf",
-      "deckCount": 2,
-      "portKeywords": [
-        "numark v7",
-        "v7"
-      ]
-    },
-    {
-      "file": "pioneer/cdj_2000.json",
-      "id": "pioneer-cdj-2000",
-      "maker": "Pioneer DJ",
-      "model": "CDJ-2000",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "851b8e8f5232aff1763bc8cd9894a2be8b58ddf7f5aaf48071ac93f22fd98633",
-      "deckCount": 2,
-      "portKeywords": [
-        "cdj-2000",
-        "pioneer cdj-2000"
+        "mixtrack go",
+        "mixtrackgo"
       ]
     },
     {
@@ -989,11 +389,11 @@
       "id": "pioneer-ddj-1000",
       "maker": "Pioneer DJ",
       "model": "DDJ-1000",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "91500ec33a0b9b7201a938fb936926324ecb4014ab523ad0141f14e1fa3e43e8",
+      "sha256": "86dbe19c60a2ae1bc4e01ba5ab1cd108dc5993f9e27a481e43116cd40ccb64fa",
       "deckCount": 4,
       "portKeywords": [
         "ddj-1000",
@@ -1023,11 +423,11 @@
       "id": "pioneer-ddj-200",
       "maker": "Pioneer DJ",
       "model": "DDJ-200",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "94c125f0498195b4b2b4faca297844ee24e96fbbb78dc422088d8c4bea9e61ff",
+      "sha256": "16e0052523d58aedd0f341857b9eee7e2859367561336f8abc430f16e814ed24",
       "deckCount": 2,
       "portKeywords": [
         "ddj-200",
@@ -1039,11 +439,11 @@
       "id": "pioneer-ddj-400",
       "maker": "Pioneer DJ",
       "model": "DDJ-400",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "dd99d59d93c0f4b2a7d2e9088fbfce6b69e146635a1d8b010569c9c9f68d9604",
+      "sha256": "46a33d09b872b8d6d5b73eee74d147b9736479e44cb73475b05ad3816d857503",
       "deckCount": 2,
       "portKeywords": [
         "ddj-400",
@@ -1056,12 +456,12 @@
       "id": "pioneer-ddj-800",
       "maker": "Pioneer DJ",
       "model": "DDJ-800",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "351e2c35b21c24f16aeda725ec26926b1801314b5b1bfb7440b8ef2a1a28e2bd",
-      "deckCount": 2,
+      "sha256": "f76b25ba0ad67bb82dacfd2a9755a8de5add4e3f9c289890d8c97d47464286cf",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-800",
         "pioneer ddj-800"
@@ -1072,11 +472,11 @@
       "id": "pioneer-ddj-flx10",
       "maker": "Pioneer DJ",
       "model": "DDJ-FLX10",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "2c582e96ec4fd7644068a1df69c7cc8c9206bae352eaea330b7ee5db88d1a54b",
+      "sha256": "ee48e7d4c162c599d5b1cbc5140b6860f0ed4845cc1fa2ad5fc19405ceb5d8bb",
       "deckCount": 4,
       "portKeywords": [
         "ddj-flx10",
@@ -1089,11 +489,11 @@
       "id": "pioneer-ddj-flx4",
       "maker": "Pioneer DJ",
       "model": "DDJ-FLX4",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "aeca3c063eb29469402578f46e3f9211ebf405fa67743c53fe83b3890eb1d371",
+      "sha256": "00896e002709339cf8253b6a6d0c036e229426b22e90214e756cbb1beb190b9e",
       "deckCount": 2,
       "portKeywords": [
         "ddj-flx4",
@@ -1106,11 +506,11 @@
       "id": "pioneer-ddj-flx6",
       "maker": "Pioneer DJ",
       "model": "DDJ-FLX6",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "5f046a26c9f6c5e9bddd69ea8415bee76b9950aa06f0beac1022e125bc5b67f0",
+      "sha256": "b6a0c95bf8543ac5adef2ee9b38a9dd0602cdb4be605aa4b8f3aa867327ea495",
       "deckCount": 4,
       "portKeywords": [
         "ddj-flx6",
@@ -1125,11 +525,11 @@
       "id": "pioneer-ddj-rb",
       "maker": "Pioneer DJ",
       "model": "DDJ-RB",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "7d9aae01ffd54c318b2dea545d20acdbb2187b8007266d777873d4c9343f7ca1",
+      "sha256": "92437d8ca2ff094b2feeaec1fc0ef984aecc32a6dcf2fdfff75d9c7a358ecc58",
       "deckCount": 2,
       "portKeywords": [
         "ddj-rb",
@@ -1141,12 +541,12 @@
       "id": "pioneer-ddj-rev1",
       "maker": "Pioneer DJ",
       "model": "DDJ-REV1",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-11-26",
-      "sha256": "26fa99b55eed822e3f7d153ba4ab9184b726e3e0b9e0508202637dc6fb53fa72",
-      "deckCount": 2,
+      "sha256": "b9df116bb33609d3c3c04d7d5c8bf493a72773909162f22e58f5ae90bcae3629",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-rev1",
         "ddj rev1",
@@ -1158,12 +558,12 @@
       "id": "pioneer-ddj-rev5",
       "maker": "Pioneer DJ",
       "model": "DDJ-REV5",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "569f179db03010a4b2edcc9d7dce3d72ca4725877237d4ee2f3b5d7df601a576",
-      "deckCount": 2,
+      "sha256": "9fbe53ea0f2cb4437b67239c1129afc84b533b90cfdac3ea0a479d3010191b52",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-rev5",
         "pioneer ddj-rev5"
@@ -1174,11 +574,11 @@
       "id": "pioneer-ddj-rev7",
       "maker": "Pioneer DJ",
       "model": "DDJ-REV7",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "3381019bf5aa4b2000e9471f8dc284a433e0d83084981bb53c1de10f03f5d99f",
+      "sha256": "13b191c603130c06f99a06bca5204e3fdcc0b38a0d5fb8a3e36d5914bcf7aa1e",
       "deckCount": 2,
       "portKeywords": [
         "ddj-rev7",
@@ -1186,15 +586,79 @@
       ]
     },
     {
+      "file": "pioneer/ddj_rr.json",
+      "id": "pioneer-ddj-rr",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-RR",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "0c2f4999fe02ae9b70167dd9117e3618720d062b26cce2582556e5d651c807eb",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-rr",
+        "pioneer dj ddj-rr"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_rx.json",
+      "id": "pioneer-ddj-rx",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-RX",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "698b155e3b78dfac935f2eb7fcdf83e506ff6aba6bc28dfc0791f64f515905d6",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-rx",
+        "pioneer dj ddj-rx"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_rz.json",
+      "id": "pioneer-ddj-rz",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-RZ",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "a1199c42eaa81f533f13741c663c65795c44acd171ee76ebf9303484b362b6fc",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-rz",
+        "pioneer dj ddj-rz"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_rzx.json",
+      "id": "pioneer-ddj-rzx",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-RZX",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "e8a63226589a9a36582db3a00c56d75ef185882210d5188854f48af305688e25",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-rzx",
+        "pioneer dj ddj-rzx"
+      ]
+    },
+    {
       "file": "pioneer/ddj_sb.json",
       "id": "pioneer-ddj-sb",
       "maker": "Pioneer DJ",
       "model": "DDJ-SB",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "1664bbd427e0815a3fa420fe89ca86dba922acad7fa7bd89f3f970f4a9f42756",
+      "sha256": "206b3fa800240b58fe8aef6e117f5d2c2df4e90c16abf74d128abfc3b666efb8",
       "deckCount": 2,
       "portKeywords": [
         "ddj-sb",
@@ -1206,12 +670,12 @@
       "id": "pioneer-ddj-sb2",
       "maker": "Pioneer DJ",
       "model": "DDJ-SB2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "5ca4910dc47c3eccc2c5d4218fc616f590c333f3937197e0318a752818f4cbd7",
-      "deckCount": 2,
+      "sha256": "508bcda65e66aedab11066c7af5440d7a88305a4255ef5fc72d8ff5673843327",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-sb2",
         "pioneer ddj-sb2"
@@ -1222,15 +686,31 @@
       "id": "pioneer-ddj-sb3",
       "maker": "Pioneer DJ",
       "model": "DDJ-SB3",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "f57ff26470debb6564d50005ed9b4a512f3adfe4a38523816ed2ed02cc5557e1",
-      "deckCount": 2,
+      "sha256": "8015907e16fa8556b1e8c9a68850c776f6c41afad98dcbecc0d0482ac2f0943d",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-sb3",
         "pioneer ddj-sb3"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_sp1.json",
+      "id": "pioneer-ddj-sp1",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-SP1",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "f1fa6cbf153e08fe6e47d52471b7b6cfaa922b7d5dfd1b47efac92d2a78b2532",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-sp1",
+        "pioneer dj ddj-sp1"
       ]
     },
     {
@@ -1238,12 +718,12 @@
       "id": "pioneer-ddj-sr",
       "maker": "Pioneer DJ",
       "model": "DDJ-SR",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "fa632cc5962a9e19ebb7a64305c180d584803bb7e44807d27f9e1937d8c5f063",
-      "deckCount": 2,
+      "sha256": "e9a9a073d5fc1db269c734e298573372fcce5a83ce223d9f29a839710ddac87d",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-sr",
         "pioneer ddj-sr"
@@ -1254,12 +734,12 @@
       "id": "pioneer-ddj-sr2",
       "maker": "Pioneer DJ",
       "model": "DDJ-SR2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "da89e3c5b13c556c1474c803e94be0ef55017dd75b6a31dc6492c81ca714f51e",
-      "deckCount": 2,
+      "sha256": "36897beda55fba02bf6e6300fb74f01ef9314a1e2c4ad3dc26174bdc6fc4bcd0",
+      "deckCount": 4,
       "portKeywords": [
         "ddj-sr2",
         "pioneer ddj-sr2"
@@ -1270,11 +750,11 @@
       "id": "pioneer-ddj-sx",
       "maker": "Pioneer DJ",
       "model": "DDJ-SX",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "fda5c115e9001013d854c79204aac48c89600966bd84091798d885ba72fdc5a6",
+      "sha256": "94612a4da47dc32355781880f2dacd3fab5111df83df88536262d66c5bd7d0ad",
       "deckCount": 4,
       "portKeywords": [
         "ddj-sx",
@@ -1286,11 +766,11 @@
       "id": "pioneer-ddj-sx2",
       "maker": "Pioneer DJ",
       "model": "DDJ-SX2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "270a0aa335891965525fa95ff3e7a45700b046a46a25badc5fec96a06eabe58c",
+      "sha256": "67541fde2acc2de12fa2f0cb2170a2522217b179b6f111f49e45198f9d125b0b",
       "deckCount": 4,
       "portKeywords": [
         "ddj-sx2",
@@ -1302,11 +782,11 @@
       "id": "pioneer-ddj-sx3",
       "maker": "Pioneer DJ",
       "model": "DDJ-SX3",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "bba57a8e56c9491c6729c44fafcc82127ef2f93f85512d2d41e31a01bbf10eb7",
+      "sha256": "197f5cd5d52121bff709f0d4f3c93211b0f40eafd8f8dd10d2479e345691503f",
       "deckCount": 4,
       "portKeywords": [
         "ddj-sx3",
@@ -1318,11 +798,11 @@
       "id": "pioneer-ddj-sz",
       "maker": "Pioneer DJ",
       "model": "DDJ-SZ",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "88887b23d7c49340e484f81e51299ebdfe4bfeb489d9048fd2ed3b12450a13bf",
+      "sha256": "13430f0dabebe2c32c55fdf76c1b5ebb0e693672794075b5826702e7d8e44d43",
       "deckCount": 4,
       "portKeywords": [
         "ddj-sz",
@@ -1334,11 +814,11 @@
       "id": "pioneer-ddj-sz2",
       "maker": "Pioneer DJ",
       "model": "DDJ-SZ2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "bb3d8fe020ccab4b4aabbe1870a77349a7e371f28573ffec92b269e773414d28",
+      "sha256": "3095db03a4a38772c81f9460b2aac842b7d303afe098f30bfbfa9d271aa6672d",
       "deckCount": 4,
       "portKeywords": [
         "ddj-sz2",
@@ -1346,15 +826,79 @@
       ]
     },
     {
+      "file": "pioneer/ddj_wego3.json",
+      "id": "pioneer-ddj-wego3",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-WeGO3",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "5d1bb3eaee8cfa98a404582b4c0f6a79c569c9c40a1b7d1bb5d6e89a6aed01f8",
+      "deckCount": 2,
+      "portKeywords": [
+        "ddj-wego3",
+        "pioneer dj ddj-wego3"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_wego4.json",
+      "id": "pioneer-ddj-wego4",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-WeGO4",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "adcfb7a8a1be66d385c73538c8f06643338cb34d8f7456473e76e4ac352d2f84",
+      "deckCount": 2,
+      "portKeywords": [
+        "ddj-wego4",
+        "pioneer dj ddj-wego4"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_xp2.json",
+      "id": "pioneer-ddj-xp2",
+      "maker": "Pioneer DJ",
+      "model": "DDJ-XP2",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "af90ad6c12c10e620f70375c0fd2113e3b85b9ce831c89483fcdc2dc14202fb7",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-xp2",
+        "pioneer dj ddj-xp2"
+      ]
+    },
+    {
+      "file": "pioneer/opus_quad.json",
+      "id": "pioneer-opus-quad",
+      "maker": "Pioneer DJ",
+      "model": "OPUS-QUAD",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "c8620242d7696b7099e95710c68b8eb97a39399bc27d34b88a7a5c494eed3295",
+      "deckCount": 4,
+      "portKeywords": [
+        "opus-quad",
+        "pioneer dj opus-quad"
+      ]
+    },
+    {
       "file": "pioneer/xdj_rx3.json",
       "id": "pioneer-xdj-rx3",
       "maker": "Pioneer DJ",
       "model": "XDJ-RX3",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "d77c2cf88df56fc36e0725b0253b29de1045c2475ede34d27ea36d7b74df85f0",
+      "sha256": "d729ea1f131146842da56f254d9e04aefaf5240b9ed32b2b7ccfa79994623f1f",
       "deckCount": 2,
       "portKeywords": [
         "xdj-rx3",
@@ -1366,11 +910,11 @@
       "id": "pioneer-xdj-xz",
       "maker": "Pioneer DJ",
       "model": "XDJ-XZ",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-11",
-      "sha256": "c73ec3edee5e00aa290c1250af6c4c480eef015620989a2a69eeb580b5564d53",
+      "sha256": "d384dc8e50264f8d23f9457241ba15909e80480b0f18e1de7f810f0621aaab43",
       "deckCount": 4,
       "portKeywords": [
         "xdj-xz",
@@ -1382,11 +926,11 @@
       "id": "reloop-beatmix-2-4-mk2",
       "maker": "Reloop",
       "model": "Beatmix 2/4 MK2",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "4656ff711fde64813576f5dc02c0a1ee3f591b45671582fe4a19b2f33e0a848a",
+      "sha256": "24bc2abd1f4e461443cd03c53f1b40af03be1dd56fc28ff3162d2ed30cc92838",
       "deckCount": 4,
       "portKeywords": [
         "reloop beatmix 2",
@@ -1399,11 +943,11 @@
       "id": "reloop-beatpad",
       "maker": "Reloop",
       "model": "Beatpad",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-10",
-      "sha256": "1ae7385844a18b092647768634bc57b7bb1b28b38ea888c2c3398f6ff8b9ee90",
+      "sha256": "89e9ac5051872c6f33bd4afb11ecebb0f5fb6618fc7861654574304fe30cef2f",
       "deckCount": 2,
       "portKeywords": [
         "reloop beatpad",
@@ -1412,243 +956,67 @@
       ]
     },
     {
-      "file": "reloop/buddy.json",
-      "id": "reloop-buddy",
+      "file": "reloop/mixon_4.json",
+      "id": "reloop-mixon-4",
       "maker": "Reloop",
-      "model": "Buddy",
+      "model": "Mixon 4",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "e7c27adfc032d1666461b5f0db55b055e6430fc1684dca29b718cb242d9ebb47",
-      "deckCount": 2,
-      "portKeywords": [
-        "reloop buddy"
-      ]
-    },
-    {
-      "file": "reloop/digital_jockey_2_ce.json",
-      "id": "reloop-digital-jockey-2-ce",
-      "maker": "Reloop",
-      "model": "Digital Jockey 2 CE",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "05b80d85c5d6a72d80c1aae5775b16ffb1d80c5f1a033d7d1c40c7dd1126bd4b",
-      "deckCount": 2,
-      "portKeywords": [
-        "reloop digital jockey 2",
-        "digital jockey 2 ce"
-      ]
-    },
-    {
-      "file": "reloop/digital_jockey_2_ie.json",
-      "id": "reloop-digital-jockey-2-ie",
-      "maker": "Reloop",
-      "model": "Digital Jockey 2 IE",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "112ba4ed76dc3d45f2eff078f5c0666de347957f4d9bfa041c7eb6623ac56204",
-      "deckCount": 2,
-      "portKeywords": [
-        "digital jockey 2 ie",
-        "reloop digital jockey 2 ie"
-      ]
-    },
-    {
-      "file": "reloop/jockey_3_me.json",
-      "id": "reloop-jockey-3-me",
-      "maker": "Reloop",
-      "model": "Jockey 3 ME",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "1d1c0ff0e95392975f91fffd6d66a4d0f3826421937ae8c21751c26212ed24c1",
+      "date": "2026-12-25",
+      "sha256": "fd116b5565ae68f9dcf7736d20bbaf6e57b72401c6692d563b1f7f02de17b834",
       "deckCount": 4,
       "portKeywords": [
-        "reloop jockey 3 me",
-        "jockey 3 me"
+        "mixon 4",
+        "reloop mixon 4"
       ]
     },
     {
-      "file": "reloop/mixage.json",
-      "id": "reloop-mixage",
+      "file": "reloop/mixtour.json",
+      "id": "reloop-mixtour",
       "maker": "Reloop",
-      "model": "Mixage",
+      "model": "Mixtour",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "028b8dd96ba38d7025225ac2f2209fe5720fd731ea384db08453325192b0841b",
+      "date": "2026-12-25",
+      "sha256": "85882a465595a24fa11b0218267f73637e0ecc9a3ed24deeffaffcde52b3be3a",
       "deckCount": 2,
       "portKeywords": [
-        "reloop mixage",
-        "mixage ie",
-        "mixage ce"
+        "mixtour",
+        "reloop mixtour"
       ]
     },
     {
-      "file": "reloop/ready.json",
-      "id": "reloop-ready",
+      "file": "reloop/rmx_90_dvs.json",
+      "id": "reloop-rmx-90-dvs",
       "maker": "Reloop",
-      "model": "Ready",
+      "model": "RMX-90 DVS",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "491aca3008481a114724071fe47e64813969126f8025f9ecdf62469adc2ea441",
-      "deckCount": 2,
-      "portKeywords": [
-        "reloop ready"
-      ]
-    },
-    {
-      "file": "reloop/terminal_mix_2_4.json",
-      "id": "reloop-terminal-mix-2-4",
-      "maker": "Reloop",
-      "model": "Terminal Mix 2/4",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "968e4c5e6314e56a1f7f87073856725b0d164da748f07c45906d146d3359105f",
+      "date": "2026-12-25",
+      "sha256": "bcb92947b335034a470a9d849035b8610be8e24e58ac950836f3c80dfca5172b",
       "deckCount": 4,
       "portKeywords": [
-        "reloop terminal mix 2",
-        "reloop terminal mix 4",
-        "terminal mix"
+        "rmx-90 dvs",
+        "reloop rmx-90 dvs"
       ]
     },
     {
-      "file": "roland/dj_202.json",
-      "id": "roland-dj-202",
-      "maker": "Roland",
-      "model": "DJ-202",
+      "file": "reloop/terminal_mix_8.json",
+      "id": "reloop-terminal-mix-8",
+      "maker": "Reloop",
+      "model": "Terminal Mix 8",
       "revision": 1,
       "state": "from-documentation",
       "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "df12230affd764f0a34030702924554cae4434ea05d940d39b2858409ee3856e",
-      "deckCount": 2,
-      "portKeywords": [
-        "dj-202",
-        "roland dj-202"
-      ]
-    },
-    {
-      "file": "roland/dj_505.json",
-      "id": "roland-dj-505",
-      "maker": "Roland",
-      "model": "DJ-505",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "607865eddda691da0c6bd4dae128855634c96ba46748ac7c27c27316c07cc303",
-      "deckCount": 2,
-      "portKeywords": [
-        "dj-505",
-        "roland dj-505"
-      ]
-    },
-    {
-      "file": "stanton/djc_4.json",
-      "id": "stanton-djc-4",
-      "maker": "Stanton",
-      "model": "DJC.4",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "35511433ba11af004518e7db2f6d50ab17bf671904e732eec2e9fb903cacfe80",
+      "date": "2026-12-25",
+      "sha256": "2c83cdffa79f5b7e02de8f73dd82b2a1b3d04a2000b277b5121a9ae52fd40e4d",
       "deckCount": 4,
       "portKeywords": [
-        "stanton djc.4",
-        "djc.4"
-      ]
-    },
-    {
-      "file": "vestax/typhoon.json",
-      "id": "vestax-typhoon",
-      "maker": "Vestax",
-      "model": "Typhoon",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "d101d2abf5d5792a156fde487f5980f6f7f41c806698a1de5eceb69a2af5330a",
-      "deckCount": 2,
-      "portKeywords": [
-        "vestax typhoon",
-        "typhoon"
-      ]
-    },
-    {
-      "file": "vestax/vci_100.json",
-      "id": "vestax-vci-100",
-      "maker": "Vestax",
-      "model": "VCI-100",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "e733bd703695e8e0e9ef5afb634262155813c82c7f48b4e96b038ee36f10d884",
-      "deckCount": 2,
-      "portKeywords": [
-        "vestax vci-100",
-        "vci-100"
-      ]
-    },
-    {
-      "file": "vestax/vci_100mkii.json",
-      "id": "vestax-vci-100mkii",
-      "maker": "Vestax",
-      "model": "VCI-100MKII",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "d895311eabcaa2d05d4e5437abc2477661bd75d530f9deb2424587740b672e49",
-      "deckCount": 2,
-      "portKeywords": [
-        "vestax vci-100mkii",
-        "vci-100mkii"
-      ]
-    },
-    {
-      "file": "vestax/vci_300.json",
-      "id": "vestax-vci-300",
-      "maker": "Vestax",
-      "model": "VCI-300",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-11",
-      "sha256": "43a4d21d8cba474e5758d02c96dad370b4b89c4984e8c5abbd4a2fe320f18d4c",
-      "deckCount": 2,
-      "portKeywords": [
-        "vestax vci-300",
-        "vci-300"
-      ]
-    },
-    {
-      "file": "vestax/vci_400.json",
-      "id": "vestax-vci-400",
-      "maker": "Vestax",
-      "model": "VCI-400",
-      "revision": 1,
-      "state": "from-documentation",
-      "author": "Jenila",
-      "date": "2026-12-10",
-      "sha256": "5d8099ad6975b738a578b189f6273f547e0e798b6ff9aaf69304090a6a1fbdb5",
-      "deckCount": 4,
-      "portKeywords": [
-        "vestax vci-400",
-        "vci-400"
+        "terminal mix 8",
+        "reloop terminal mix 8"
       ]
     }
   ]

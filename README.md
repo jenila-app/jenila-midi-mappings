@@ -14,12 +14,25 @@ file, so that approving a mapping does not change its hash.
 
 | State | Meaning |
 |---|---|
-| `from-documentation` | Written from the manufacturer's MIDI document, never played |
+| `from-documentation` | Written from a document, never played. The file's `sources` name it |
 | `community-submitted` | Sent by an owner of the controller |
 | `community-approved` | Confirmed by two other owners |
 | `jenila-certified` | Played and checked by the Jenila team |
 
 Jenila never calls a controller supported without naming its state.
+
+## Where the numbers come from
+
+`defaultSource` names the document behind a file's controls:
+
+- `manufacturer`: every message was read in the maker's own list, whose
+  address is in `url`. A control the list leaves unclear is `ambiguous`, with
+  the reason in its `note`.
+- `measurement`: captured from the unit.
+
+Jog resolutions are rarely in a maker's list. `measurements` names where each
+one comes from and says when it is an estimate; a file without one leaves the
+jog resolution to be set in Jenila's MIDI settings.
 
 ## Files
 
