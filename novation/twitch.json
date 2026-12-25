@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "novation.twitch",
+  "manufacturer": "Novation",
+  "model": "Twitch",
+  "portNames": [
+    "Twitch",
+    "Novation Twitch"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "Twitch programmer's reference manual",
+      "url": "https://fael-downloads-prod.focusrite.com/customer/dev/s3fs-public/novation/downloads/25322/twitch-programmers-reference2.pdf",
+      "note": "For the unit's basic mode, the one it starts in. The pad modes follow the names printed on the unit: HOT CUES, SLICER, AUTO LOOP and LOOP ROLL. The load buttons do not say whether decks C and D are chosen, so they load decks A and B. The tempo knob turns without end, which Jenila cannot read as a tempo, and the touchstrip's DROP position has no equivalent: both are left out. The touchstrip bends the pitch and does not scratch."
+    }
+  },
+  "channelGroups": {
+    "deck": [8, 9, 10, 11],
+    "pad": [8, 9, 10, 11],
+    "browser": [8]
+  },
+  "padModes": {
+    "modes": [
+      "unused0",
+      "unused1",
+      "unused2",
+      "unused3",
+      "unused4",
+      "unused5",
+      "unused6",
+      "unused7",
+      "unused8",
+      "unused9",
+      "unused10",
+      "unused11",
+      "hotCue",
+      "slicer",
+      "beatLoop",
+      "roll"
+    ],
+    "rule": {"kind": "bands", "channels": [7, 8, 9, 10], "width": 8}
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 23}, "page": 13},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 22}, "page": 13},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 13},
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 13},
+    {"id": "deck.beatJumpBack", "fig": "-", "label": "Back", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 18}, "page": 13},
+    {"id": "deck.beatJumpForward", "fig": "-", "label": "Fwd", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 19}, "page": 13},
+    {"id": "deck.jog.side", "fig": "-", "label": "TOUCHSTRIP (SWIPE)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 53, "encoding": "twosComplement"}, "page": 16},
+    {"id": "mixer.headphoneCue", "fig": "-", "label": "Headphone cue", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 13}, "page": 13},
+    {"id": "mixer.channelFader", "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 7}, "page": 13},
+    {"id": "mixer.trim", "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 9}, "page": 13},
+    {"id": "mixer.eqLow", "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 70}, "page": 13},
+    {"id": "mixer.eqMid", "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 71}, "page": 13},
+    {"id": "mixer.eqHigh", "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "deck", "message": {"type": "cc", "number": 72}, "page": 13},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 8}, "page": 12},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 85, "encoding": "twosComplement"}, "page": 9},
+    {"id": "browser.select", "fig": "-", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 85}, "page": 9},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 84}, "page": 9},
+    {"id": "browser.load", "deck": 1, "fig": "-", "label": "Load A/C, Load B/D", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 82}, "page": 9},
+    {"id": "browser.load", "deck": 2, "fig": "-", "label": "Load A/C, Load B/D", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 83}, "page": 9},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 96}, "page": 10},
+    {"id": "pads.pad", "condition": "slicer", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 104}, "page": 10},
+    {"id": "pads.pad", "condition": "beatLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 112}, "page": 10},
+    {"id": "pads.pad", "condition": "roll", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 120}, "page": 10},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 56}, "page": 10},
+    {"id": "pads.mode.slicer", "fig": "-", "label": "SLICER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 57}, "page": 10},
+    {"id": "pads.mode.beatLoop", "fig": "-", "label": "BEAT LOOP mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 58}, "page": 10},
+    {"id": "pads.mode.roll", "fig": "-", "label": "ROLL mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 59}, "page": 10}
+  ],
+  "mapping": {
+    "id": "novation-twitch",
+    "name": "Twitch",
+    "profileId": "factory.novation-twitch",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.shift", "action": "transport.shift", "mode": "gate"},
+      {"control": "deck.beatJumpBack", "action": "beatJump.back"},
+      {"control": "deck.beatJumpForward", "action": "beatJump.forward"},
+      {"control": "deck.jog.side", "action": "transport.jogBend"},
+      {"control": "mixer.headphoneCue", "action": "monitoring.headphoneCue"},
+      {"control": "mixer.channelFader", "action": "mixer.channelVolume"},
+      {"control": "mixer.trim", "action": "mixer.trimGain"},
+      {"control": "mixer.eqLow", "action": "mixer.eqLow"},
+      {"control": "mixer.eqMid", "action": "mixer.eqMid"},
+      {"control": "mixer.eqHigh", "action": "mixer.eqHigh"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.slicer", "action": "pads.mode.slicer"},
+      {"control": "pads.mode.beatLoop", "action": "pads.mode.beatLoop"},
+      {"control": "pads.mode.roll", "action": "pads.mode.roll"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "slicer", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "beatLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "roll", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.back", "scope": "library", "action": "back"},
+      {"control": "browser.load", "scope": "deckA", "action": "library.loadTrack", "deck": 1},
+      {"control": "browser.load", "scope": "deckB", "action": "library.loadTrack", "deck": 2}
+    ]
+  }
+}

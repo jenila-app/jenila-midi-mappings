@@ -122,6 +122,22 @@
       ]
     },
     {
+      "file": "american_audio/vms4.json",
+      "id": "american-audio-vms4",
+      "maker": "American Audio",
+      "model": "VMS4",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "f15c28c908bc4d15c08ad28002be056ff380e9b5d32297958116b145c8316c7a",
+      "deckCount": 2,
+      "portKeywords": [
+        "vms4",
+        "american audio vms4"
+      ]
+    },
+    {
       "file": "denon/dn_hc4500.json",
       "id": "denon-dn-hc4500",
       "maker": "Denon DJ",
@@ -514,6 +530,22 @@
       ]
     },
     {
+      "file": "novation/twitch.json",
+      "id": "novation-twitch",
+      "maker": "Novation",
+      "model": "Twitch",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "6d5452b1898b811ae5ad04e254ab7671144aa8bb404474989d7b5bf3caca6230",
+      "deckCount": 4,
+      "portKeywords": [
+        "twitch",
+        "novation twitch"
+      ]
+    },
+    {
       "file": "numark/dj2go.json",
       "id": "numark-dj2go",
       "maker": "Numark",
@@ -559,6 +591,23 @@
       "portKeywords": [
         "total control",
         "numark total control"
+      ]
+    },
+    {
+      "file": "pioneer/cdj_900nxs.json",
+      "id": "pioneer-cdj-900nxs",
+      "maker": "Pioneer",
+      "model": "CDJ-900NXS",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "7f09a0915581820a94b9e97b616db06a6cd9ab42b54101a24ba0b5ceec780192",
+      "deckCount": 4,
+      "portKeywords": [
+        "cdj-900nxs",
+        "cdj-900nexus",
+        "pioneer cdj-900nxs"
       ]
     },
     {
@@ -642,6 +691,22 @@
       "portKeywords": [
         "ddj-800",
         "pioneer ddj-800"
+      ]
+    },
+    {
+      "file": "pioneer/ddj_ergo.json",
+      "id": "pioneer-ddj-ergo",
+      "maker": "Pioneer",
+      "model": "DDJ-ERGO",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "6b85e2f4641fa26a3ab5f1be92d0adcc237791469b1e4de40c167b240e49f4f7",
+      "deckCount": 4,
+      "portKeywords": [
+        "ddj-ergo",
+        "pioneer ddj-ergo"
       ]
     },
     {
@@ -1067,6 +1132,70 @@
       ]
     },
     {
+      "file": "pioneer/djm_750.json",
+      "id": "pioneer-djm-750",
+      "maker": "Pioneer",
+      "model": "DJM-750",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "22aef23f8abedbcd140a8ebfc51a37cbd2ba752bab186176384bc4008bdc19e2",
+      "deckCount": 4,
+      "portKeywords": [
+        "djm-750",
+        "pioneer djm-750"
+      ]
+    },
+    {
+      "file": "pioneer/djm_850.json",
+      "id": "pioneer-djm-850",
+      "maker": "Pioneer",
+      "model": "DJM-850",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "c80cdb8cd2e80302235ad0ed70100cd28992367ed04a6c376d17a94515038b82",
+      "deckCount": 4,
+      "portKeywords": [
+        "djm-850",
+        "pioneer djm-850"
+      ]
+    },
+    {
+      "file": "pioneer/djm_a9.json",
+      "id": "pioneer-djm-a9",
+      "maker": "Pioneer",
+      "model": "DJM-A9",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "6a884ce743e877386c06ef2a4e4dddd662381698f7e657621c8a49301981f108",
+      "deckCount": 4,
+      "portKeywords": [
+        "djm-a9",
+        "pioneer djm-a9"
+      ]
+    },
+    {
+      "file": "pioneer/djm_s11.json",
+      "id": "pioneer-djm-s11",
+      "maker": "Pioneer",
+      "model": "DJM-S11",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "694951f4a601a1b2b6b48f8f997c5d3b9293f682a78cc1da69eb516840345c94",
+      "deckCount": 2,
+      "portKeywords": [
+        "djm-s11",
+        "pioneer djm-s11"
+      ]
+    },
+    {
       "file": "pioneer/djm_s5.json",
       "id": "pioneer-djm-s5",
       "maker": "Pioneer DJ",
@@ -1128,6 +1257,22 @@
       "portKeywords": [
         "opus-quad",
         "pioneer dj opus-quad"
+      ]
+    },
+    {
+      "file": "pioneer/xdj_1000.json",
+      "id": "pioneer-xdj-1000",
+      "maker": "Pioneer",
+      "model": "XDJ-1000",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "e5f5f9774facbcc3203e495bcfb953e4e72c09f8be41314b0fdb429031d7826e",
+      "deckCount": 4,
+      "portKeywords": [
+        "xdj-1000",
+        "pioneer xdj-1000"
       ]
     },
     {

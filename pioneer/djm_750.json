@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.djm-750",
+  "manufacturer": "Pioneer",
+  "model": "DJM-750",
+  "portNames": [
+    "DJM-750",
+    "Pioneer DJM-750"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "DJM-750 operating instructions, List of MIDI Messages",
+      "edition": "DRI1125-A",
+      "url": "https://downloads.support.alphatheta.com/drivers/dj-mixers/DJM-750/DRI1125A.pdf",
+      "note": "CUE and the crossfader assign switches are left out: Jenila cannot follow their messages. The channel number of the mixer is the deck's. Keep the mixer on MIDI channel 1. The mixer processes the audio it plays itself: the knobs and faders also move the software's own mixer."
+    }
+  },
+  "channelGroups": {
+    "mixer": [1]
+  },
+  "controls": [
+    {"id": "mixer.trim", "deck": 1, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 1}, "page": 19},
+    {"id": "mixer.trim", "deck": 2, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 6}, "page": 19},
+    {"id": "mixer.trim", "deck": 3, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 12}, "page": 19},
+    {"id": "mixer.trim", "deck": 4, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 80}, "page": 19},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 2}, "page": 19},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 7}, "page": 19},
+    {"id": "mixer.eqHigh", "deck": 3, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 14}, "page": 19},
+    {"id": "mixer.eqHigh", "deck": 4, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 81}, "page": 19},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 3}, "page": 19},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 8}, "page": 19},
+    {"id": "mixer.eqMid", "deck": 3, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 15}, "page": 19},
+    {"id": "mixer.eqMid", "deck": 4, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 92}, "page": 19},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 4}, "page": 19},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 9}, "page": 19},
+    {"id": "mixer.eqLow", "deck": 3, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 21}, "page": 19},
+    {"id": "mixer.eqLow", "deck": 4, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 82}, "page": 19},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 17}, "page": 19},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 18}, "page": 19},
+    {"id": "mixer.channelFader", "deck": 3, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 19}, "page": 19},
+    {"id": "mixer.channelFader", "deck": 4, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 20}, "page": 19},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "mixer", "message": {"type": "cc", "number": 11}, "page": 19},
+    {"id": "mixer.masterLevel", "fig": "-", "label": "MASTER LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 24}, "page": 19},
+    {"id": "mixer.boothLevel", "fig": "-", "label": "BOOTH LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 25}, "page": 19},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 27}, "page": 20},
+    {"id": "mixer.headphonesLevel", "fig": "-", "label": "HEADPHONES LEVEL", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 26}, "page": 20},
+    {"id": "mixer.micEqHigh", "fig": "-", "label": "MIC EQ HI", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 30}, "page": 20},
+    {"id": "mixer.micEqLow", "fig": "-", "label": "MIC EQ LOW", "gesture": "rotate", "channel": "mixer", "message": {"type": "cc", "number": 31}, "page": 20}
+  ],
+  "mapping": {
+    "id": "pioneer-djm-750",
+    "name": "DJM-750",
+    "profileId": "factory.pioneer-djm-750",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "mixer.trim", "controlDeck": true, "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"}
+    ],
+    "global": [
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "mixer.masterLevel", "scope": "mixer", "action": "mixer.masterGain"},
+      {"control": "mixer.boothLevel", "scope": "mixer", "action": "monitoring.boothLevel"},
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.headphonesLevel", "scope": "mixer", "action": "monitoring.headphoneVolume"},
+      {"control": "mixer.micEqHigh", "scope": "mixer", "action": "microphone.eqHigh"},
+      {"control": "mixer.micEqLow", "scope": "mixer", "action": "microphone.eqLow"}
+    ]
+  }
+}

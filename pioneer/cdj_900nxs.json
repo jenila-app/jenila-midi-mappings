@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.cdj-900nxs",
+  "manufacturer": "Pioneer",
+  "model": "CDJ-900NXS",
+  "portNames": [
+    "CDJ-900NXS",
+    "CDJ-900nexus",
+    "Pioneer CDJ-900NXS"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "CDJ-900NXS operating instructions, List of MIDI Messages",
+      "edition": "DRI1168",
+      "url": "https://downloads.support.alphatheta.com/manuals/CDJ_900NXS_DRI1168_manual.pdf",
+      "note": "The player sends on the MIDI channel chosen in its UTILITY menu: give each player the channel of its deck, 1 to 4. The jog dial sends its speed, not its movement, which Jenila cannot read: it is left out."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4]
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 0}, "page": 36},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 1}, "page": 36},
+    {"id": "deck.searchForward", "fig": "-", "label": "SEARCH forward", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "page": 36},
+    {"id": "deck.searchBack", "fig": "-", "label": "SEARCH back", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "page": 36},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 36},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 7}, "page": 36},
+    {"id": "deck.reloopExit", "fig": "-", "label": "RELOOP/EXIT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 36},
+    {"id": "deck.quantize", "fig": "-", "label": "QUANTIZE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 36},
+    {"id": "deck.cueLoopCallRight", "fig": "-", "label": "CUE/LOOP CALL right", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 11}, "page": 36},
+    {"id": "deck.cueLoopCallLeft", "fig": "-", "label": "CUE/LOOP CALL left", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "page": 36},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 36},
+    {"id": "deck.keyLock", "fig": "-", "label": "MASTER TEMPO", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 36},
+    {"id": "deck.syncMaster", "fig": "-", "label": "MASTER", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 30}, "page": 36},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 31}, "page": 36},
+    {"id": "deck.censor", "fig": "-", "label": "REVERSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 33}, "page": 36},
+    {"id": "deck.beatLoop4", "fig": "-", "label": "4 BEAT LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 42}, "page": 36},
+    {"id": "deck.tempo", "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 29}, "page": 36},
+    {"id": "browser.rotate", "fig": "-", "label": "Rotary selector", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 79, "encoding": "twosComplement"}, "page": 36},
+    {"id": "browser.load", "fig": "-", "label": "Rotary selector (push)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 51}, "page": 36},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 50}, "page": 36},
+    {"id": "deck.slip", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 44}, "page": 36}
+  ],
+  "mapping": {
+    "id": "pioneer-cdj-900nxs",
+    "name": "CDJ-900NXS",
+    "profileId": "factory.pioneer-cdj-900nxs",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.quantize", "action": "transport.quantize"},
+      {"control": "deck.cueLoopCallRight", "action": "loop.double"},
+      {"control": "deck.cueLoopCallLeft", "action": "loop.halve"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.syncMaster", "action": "transport.syncOff"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.beatLoop4", "action": "loop.auto"},
+      {"control": "deck.tempo", "action": "transport.tempo"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "deck.slip", "action": "transport.slip", "mode": "gate"}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 0},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 1},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 2},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 3},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 0},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 1},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 3}
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "pioneer.xdj-1000",
+  "manufacturer": "Pioneer",
+  "model": "XDJ-1000",
+  "portNames": [
+    "XDJ-1000",
+    "Pioneer XDJ-1000"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "XDJ-1000 operating instructions, List of MIDI Messages",
+      "edition": "DRI1238-A",
+      "url": "https://downloads.support.alphatheta.com/manuals/XDJ_1000_DRI1238A_manual.pdf",
+      "note": "The player sends on the MIDI channel chosen in its UTILITY menu: give each player the channel of its deck, 1 to 4. The jog dial sends its speed, not its movement, which Jenila cannot read: it is left out."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4]
+  },
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 0}, "page": 32},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 1}, "page": 32},
+    {"id": "deck.searchForward", "fig": "-", "label": "SEARCH forward", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 2}, "page": 32},
+    {"id": "deck.searchBack", "fig": "-", "label": "SEARCH back", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 3}, "page": 32},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 6}, "page": 32},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 7}, "page": 32},
+    {"id": "deck.reloopExit", "fig": "-", "label": "RELOOP/EXIT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 8}, "page": 32},
+    {"id": "deck.quantize", "fig": "-", "label": "QUANTIZE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 9}, "page": 32},
+    {"id": "deck.cueLoopCallRight", "fig": "-", "label": "CUE/LOOP CALL right", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 11}, "page": 32},
+    {"id": "deck.cueLoopCallLeft", "fig": "-", "label": "CUE/LOOP CALL left", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 12}, "page": 32},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 16}, "page": 32},
+    {"id": "deck.keyLock", "fig": "-", "label": "MASTER TEMPO", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 17}, "page": 32},
+    {"id": "deck.syncMaster", "fig": "-", "label": "MASTER", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 30}, "page": 32},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 31}, "page": 32},
+    {"id": "deck.censor", "fig": "-", "label": "REVERSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 33}, "page": 32},
+    {"id": "deck.beatLoop4", "fig": "-", "label": "4 BEAT LOOP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 42}, "page": 33},
+    {"id": "deck.tempo", "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "deck", "message": {"type": "cc", "number": 29}, "page": 32},
+    {"id": "browser.rotate", "fig": "-", "label": "Rotary selector", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 79, "encoding": "twosComplement"}, "page": 32},
+    {"id": "browser.load", "fig": "-", "label": "Rotary selector (push)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 51}, "page": 32},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 50}, "page": 33},
+    {"id": "deck.slip", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 45}, "page": 33},
+    {"id": "deck.beatJumpBack", "fig": "-", "label": "JUMP/SHIFT 4 REV", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 61}, "page": 33},
+    {"id": "deck.beatJumpForward", "fig": "-", "label": "JUMP/SHIFT 4 FWD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 58}, "page": 33},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 24}, "page": 32},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 25}, "page": 32},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 26}, "page": 32}
+  ],
+  "mapping": {
+    "id": "pioneer-xdj-1000",
+    "name": "XDJ-1000",
+    "profileId": "factory.pioneer-xdj-1000",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.searchForward", "action": "beatJump.forward"},
+      {"control": "deck.searchBack", "action": "beatJump.back"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.quantize", "action": "transport.quantize"},
+      {"control": "deck.cueLoopCallRight", "action": "loop.double"},
+      {"control": "deck.cueLoopCallLeft", "action": "loop.halve"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.syncMaster", "action": "transport.syncOff"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.censor", "action": "transport.censor", "mode": "gate"},
+      {"control": "deck.beatLoop4", "action": "loop.auto"},
+      {"control": "deck.tempo", "action": "transport.tempo"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "deck.slip", "action": "transport.slip", "mode": "gate"},
+      {"control": "deck.beatJumpBack", "action": "beatJump.back"},
+      {"control": "deck.beatJumpForward", "action": "beatJump.forward"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 0},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 1},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 2},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 3},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 0},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 1},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 3}
+    ]
+  }
+}
