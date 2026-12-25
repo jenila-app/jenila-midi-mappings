@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.rp-8000",
+  "manufacturer": "Reloop",
+  "model": "RP-8000",
+  "portNames": [
+    "RP-8000",
+    "Reloop RP-8000"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "RP-8000 user manual, MIDI map",
+      "url": "https://www.reloop.com/media/catalog/product/pdf/2/2/8/228337_Reloop_IM.pdf",
+      "note": "A turntable for timecode records: the mapping covers its pads and its TRAX knob. The pads of the USER mode are left free. The motor's own buttons are left out, since the record already carries what they do. The channel chosen on the turntable is the deck it controls."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4],
+    "pad": [1, 2, 3, 4]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "savedLoop",
+      "sampler"
+    ],
+    "rule": {"kind": "bands", "channels": [0, 1, 2, 3], "width": 8}
+  },
+  "controls": [
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 64, "encoding": "offsetBinary"}, "page": 6},
+    {"id": "browser.load", "fig": "-", "label": "TRAX (push)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 1},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "page": 6},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "page": 6},
+    {"id": "pads.pad", "condition": "savedLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "page": 6},
+    {"id": "pads.pad", "condition": "savedLoop", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "page": 6},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "page": 2},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "page": 3},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 65}, "page": 6},
+    {"id": "pads.mode.savedLoop", "fig": "-", "label": "SAVED LOOP mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 6},
+    {"id": "pads.mode.sampler", "fig": "-", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 67}, "page": 6}
+  ],
+  "mapping": {
+    "id": "reloop-rp-8000",
+    "name": "RP-8000",
+    "profileId": "factory.reloop-rp-8000",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.savedLoop", "action": "pads.mode.savedLoop"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 0},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 1},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 2},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 3}
+    ]
+  }
+}

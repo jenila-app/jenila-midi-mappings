@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.rmp-4",
+  "manufacturer": "Reloop",
+  "model": "RMP-4",
+  "portNames": [
+    "RMP-4",
+    "Reloop RMP-4"
+  ],
+  "deckCount": 4,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "RMP-4 user manual, MIDI map",
+      "url": "https://www.reloop.com/media/catalog/product/pdf/2/3/3/233662_Reloop_IM.pdf",
+      "note": "The deck button moves the player between channels 1 to 4, one for each deck. With two players, set the first to channel 1 and the second to channel 2. The pitch fader sends MIDI pitch bend, which Jenila cannot read: it is left out."
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2, 3, 4],
+    "pad": [1, 2, 3, 4]
+  },
+  "padModes": {
+    "modes": [
+      "hotCue",
+      "savedLoop",
+      "sampler",
+      "roll"
+    ],
+    "rule": {"kind": "bands", "channels": [0, 1, 2, 3], "width": 8}
+  },
+  "feedback": {
+    "decks": 4,
+    "deck": [
+      {"kind": "actionNote", "action": "transport.playPause", "state": "playing"},
+      {"kind": "actionNote", "action": "transport.cue", "state": "cueActive"},
+      {"kind": "actionNote", "action": "transport.sync", "state": "syncOn"}
+    ]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 76}, "page": 9},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 75}, "page": 9},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 72}, "page": 9},
+    {"id": "deck.keyLock", "fig": "-", "label": "KEY LOCK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 73}, "page": 9},
+    {"id": "deck.tempoReset", "fig": "-", "label": "TEMPO RESET", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 74}, "page": 9},
+    {"id": "deck.tempoRange", "fig": "-", "label": "TEMPO RANGE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 94}, "page": 9},
+    {"id": "deck.vinyl", "fig": "-", "label": "VINYL", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 70}, "page": 9},
+    {"id": "deck.slip", "fig": "-", "label": "SLIP", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 69}, "page": 9},
+    {"id": "deck.loopIn", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 64}, "page": 3},
+    {"id": "deck.loopIn", "modifier": "shift", "fig": "-", "label": "LOOP IN", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 96}, "page": 9},
+    {"id": "deck.loopOut", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 65}, "page": 9},
+    {"id": "deck.loopOut", "modifier": "shift", "fig": "-", "label": "LOOP OUT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 97}, "page": 9},
+    {"id": "deck.reloopExit", "fig": "-", "label": "RELOOP/EXIT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 66}, "page": 9},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 88}, "page": 9},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 89}, "page": 9},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 91}, "page": 9},
+    {"id": "deck.jog.touch", "modifier": "shift", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 123}, "page": 9},
+    {"id": "deck.jog.top", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 1, "encoding": "offsetBinary"}, "page": 9},
+    {"id": "deck.jog.top", "modifier": "shift", "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 2, "encoding": "offsetBinary"}, "page": 9},
+    {"id": "browser.rotate", "fig": "-", "label": "SELECT", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 3, "encoding": "offsetBinary"}, "page": 9},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "SELECT", "gesture": "rotate", "channel": "deck", "message": {"type": "relative", "number": 4, "encoding": "offsetBinary"}, "page": 9},
+    {"id": "browser.load", "fig": "-", "label": "SELECT (push)", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 90}, "page": 1},
+    {"id": "browser.back", "fig": "-", "label": "BACK", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 77}, "page": 9},
+    {"id": "pads.pad", "condition": "hotCue", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 0}, "page": 8},
+    {"id": "pads.pad", "condition": "hotCue", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 32}, "page": 3},
+    {"id": "pads.pad", "condition": "savedLoop", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 8}, "page": 8},
+    {"id": "pads.pad", "condition": "savedLoop", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 40}, "page": 6},
+    {"id": "pads.pad", "condition": "sampler", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 16}, "page": 8},
+    {"id": "pads.pad", "condition": "sampler", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 48}, "page": 18},
+    {"id": "pads.pad", "condition": "roll", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 24}, "page": 8},
+    {"id": "pads.pad", "condition": "roll", "modifier": "shift", "index": {"count": 8, "step": 1}, "fig": "-", "label": "PAD 1-8", "gesture": "press", "channel": "pad", "message": {"type": "note", "number": 56}, "page": 19},
+    {"id": "pads.mode.hotCue", "fig": "-", "label": "HOT CUE mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 124}, "page": 8},
+    {"id": "pads.mode.hotLoop", "fig": "-", "label": "HOT LOOP mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 125}, "page": 8},
+    {"id": "pads.mode.roll", "fig": "-", "label": "ROLL mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 126}, "page": 8},
+    {"id": "pads.mode.sampler", "fig": "-", "label": "SAMPLER mode", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 127}, "page": 8}
+  ],
+  "mapping": {
+    "id": "reloop-rmp-4",
+    "name": "RMP-4",
+    "profileId": "factory.reloop-rmp-4",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 4,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.keyLock", "action": "transport.keyLock"},
+      {"control": "deck.tempoReset", "action": "transport.tempoReset"},
+      {"control": "deck.tempoRange", "action": "transport.tempoRange"},
+      {"control": "deck.vinyl", "action": "transport.vinyl"},
+      {"control": "deck.slip", "action": "transport.slip", "mode": "gate"},
+      {"control": "deck.loopIn", "action": "loop.in", "mode": "gate"},
+      {"control": "deck.loopIn", "action": "loop.inAdjust", "modifier": "shift"},
+      {"control": "deck.loopOut", "action": "loop.out"},
+      {"control": "deck.loopOut", "action": "loop.outAdjust", "modifier": "shift"},
+      {"control": "deck.reloopExit", "action": "loop.active"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "modifier": "shift", "mode": "gate"},
+      {"control": "deck.jog.top", "action": "transport.jogScratch"},
+      {"control": "deck.jog.top", "action": "transport.jogSearch", "modifier": "shift"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "pads.mode.hotCue", "action": "pads.mode.hotCue"},
+      {"control": "pads.mode.hotLoop", "action": "pads.mode.savedLoop"},
+      {"control": "pads.mode.roll", "action": "pads.mode.roll"},
+      {"control": "pads.mode.sampler", "action": "pads.mode.sampler"},
+      {"pads": [1, 8], "each": [
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.hotCue{pad}", "modifier": "shift", "condition": "hotCue", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "savedLoop", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "sampler", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "condition": "roll", "mode": "gate"},
+        {"control": "pads.pad", "action": "pads.pad{pad}", "modifier": "shift", "condition": "roll", "mode": "gate"}
+      ]}
+    ],
+    "global": [
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 0},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 1},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 2},
+      {"control": "browser.rotate", "scope": "library", "action": "browse", "bindingDeck": 3},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift", "bindingDeck": 0},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift", "bindingDeck": 1},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift", "bindingDeck": 2},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift", "bindingDeck": 3},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 0},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 1},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 2},
+      {"control": "browser.back", "scope": "library", "action": "back", "bindingDeck": 3}
+    ]
+  }
+}

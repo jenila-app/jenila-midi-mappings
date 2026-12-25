@@ -514,6 +514,22 @@
       ]
     },
     {
+      "file": "numark/dj2go.json",
+      "id": "numark-dj2go",
+      "maker": "Numark",
+      "model": "DJ2GO",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "0bb638fbd21dd5840f30471b8dcf5a155c23b0ff09c965e1689f1f8b6f7eabe9",
+      "deckCount": 2,
+      "portKeywords": [
+        "dj2go",
+        "numark dj2go"
+      ]
+    },
+    {
       "file": "numark/mixtrack_go.json",
       "id": "numark-mixtrack-go",
       "maker": "Numark",
@@ -527,6 +543,22 @@
       "portKeywords": [
         "mixtrack go",
         "mixtrackgo"
+      ]
+    },
+    {
+      "file": "numark/total_control.json",
+      "id": "numark-total-control",
+      "maker": "Numark",
+      "model": "Total Control",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "0d1a07c1590432eb81c25f5a2f51f55e6bd6e61f530ab5909eeb6445428f13b4",
+      "deckCount": 2,
+      "portKeywords": [
+        "total control",
+        "numark total control"
       ]
     },
     {
@@ -1163,6 +1195,22 @@
       ]
     },
     {
+      "file": "reloop/beatmix.json",
+      "id": "reloop-beatmix",
+      "maker": "Reloop",
+      "model": "Beatmix",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "47d6d2925f5c15f140ae89cea59926a1fe2b9d6c056e6b67ab036a606297390b",
+      "deckCount": 2,
+      "portKeywords": [
+        "beatmix",
+        "reloop beatmix"
+      ]
+    },
+    {
       "file": "reloop/beatmix_2_4_mk2.json",
       "id": "reloop-beatmix-2-4-mk2",
       "maker": "Reloop",
@@ -1194,6 +1242,88 @@
         "reloop beatpad",
         "beatpad",
         "beatpad 2"
+      ]
+    },
+    {
+      "file": "reloop/contour.json",
+      "id": "reloop-contour",
+      "maker": "Reloop",
+      "model": "Contour",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "427a73f761876302949952fe26e567bd3416b18463e6487d232d489eb415405a",
+      "deckCount": 4,
+      "portKeywords": [
+        "contour",
+        "reloop contour"
+      ]
+    },
+    {
+      "file": "reloop/digital_jockey_2_me.json",
+      "id": "reloop-digital-jockey-2-me",
+      "maker": "Reloop",
+      "model": "Digital Jockey 2 Master Edition",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "55d03c7835b85230dbb3f921ad91b9a9f6f97ae8c5a6d998193dd104736458b3",
+      "deckCount": 2,
+      "portKeywords": [
+        "digital jockey 2 me",
+        "digital jockey 2 master edition",
+        "reloop digital jockey 2 master edition"
+      ]
+    },
+    {
+      "file": "reloop/jockey_3_me.json",
+      "id": "reloop-jockey-3-me",
+      "maker": "Reloop",
+      "model": "Jockey 3 Master Edition",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "e14ae782ac976288618783f70c8c3dde37768fa804ae7a788cf7fec8e52594ee",
+      "deckCount": 4,
+      "portKeywords": [
+        "jockey 3 me",
+        "jockey 3 master edition",
+        "reloop jockey 3 me"
+      ]
+    },
+    {
+      "file": "reloop/jockey_3_remix.json",
+      "id": "reloop-jockey-3-remix",
+      "maker": "Reloop",
+      "model": "Jockey 3 Remix",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "32ee537ce1e65c116e7de27e7716b892ff538a718264bec6416f865231538334",
+      "deckCount": 4,
+      "portKeywords": [
+        "jockey 3 remix",
+        "reloop jockey 3 remix"
+      ]
+    },
+    {
+      "file": "reloop/mixage.json",
+      "id": "reloop-mixage",
+      "maker": "Reloop",
+      "model": "Mixage",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "4724948f365a8bb184f70bce5f05837efcbbb1cda6e07c4dfa2570ba20881c66",
+      "deckCount": 2,
+      "portKeywords": [
+        "mixage",
+        "reloop mixage"
       ]
     },
     {
@@ -1233,15 +1363,31 @@
       "id": "reloop-neon",
       "maker": "Reloop",
       "model": "Neon",
-      "revision": 1,
+      "revision": 2,
       "state": "from-documentation",
       "author": "Jenila",
       "date": "2026-12-25",
-      "sha256": "f02d10431d35dcaf9419e4e6b70bcf051fbfa7e27d7616f8ee2483bf6645c8fa",
+      "sha256": "a71bd9b0027eb6897b9abec684d2e90f0ab894c8694a71a7686d29878a99c2e2",
       "deckCount": 4,
       "portKeywords": [
         "neon",
         "reloop neon"
+      ]
+    },
+    {
+      "file": "reloop/rmp_4.json",
+      "id": "reloop-rmp-4",
+      "maker": "Reloop",
+      "model": "RMP-4",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "7b601a46c6db63879d42f865f7d92ddfe4891e4df95ecc88816359261ee67847",
+      "deckCount": 4,
+      "portKeywords": [
+        "rmp-4",
+        "reloop rmp-4"
       ]
     },
     {
@@ -1258,6 +1404,40 @@
       "portKeywords": [
         "rmx-90 dvs",
         "reloop rmx-90 dvs"
+      ]
+    },
+    {
+      "file": "reloop/rp_8000.json",
+      "id": "reloop-rp-8000",
+      "maker": "Reloop",
+      "model": "RP-8000",
+      "revision": 1,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "f9c97237725a562178d05fabd745cfac4372f7a9a70db57d380c25eedc556f40",
+      "deckCount": 4,
+      "portKeywords": [
+        "rp-8000",
+        "reloop rp-8000"
+      ]
+    },
+    {
+      "file": "reloop/terminal_mix_2_4.json",
+      "id": "reloop-terminal-mix-2-4",
+      "maker": "Reloop",
+      "model": "Terminal Mix 2/4",
+      "revision": 2,
+      "state": "from-documentation",
+      "author": "Jenila",
+      "date": "2026-12-25",
+      "sha256": "e0c51bfc4d3aeac68c4aff31340777e7a62cb27490d0b01c207190421dce9a9a",
+      "deckCount": 4,
+      "portKeywords": [
+        "terminal mix 4",
+        "terminal mix 2",
+        "reloop terminal mix 4",
+        "reloop terminal mix 2"
       ]
     },
     {

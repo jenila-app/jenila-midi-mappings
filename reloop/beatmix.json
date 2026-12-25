@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "reloop.beatmix",
+  "manufacturer": "Reloop",
+  "model": "Beatmix",
+  "portNames": [
+    "Beatmix",
+    "Reloop Beatmix"
+  ],
+  "deckCount": 2,
+  "defaultSource": "midi-list",
+  "sources": {
+    "midi-list": {
+      "kind": "manufacturer",
+      "title": "Beatmix user manual, MIDI assignment chart",
+      "url": "https://www.reloop.com/media/catalog/product/pdf/2/2/5/225067_Reloop_IM.pdf"
+    }
+  },
+  "channelGroups": {
+    "deck": [1, 2],
+    "l": [1],
+    "r": [2],
+    "browser": [4]
+  },
+  "feedback": {
+    "decks": 2,
+    "deck": [
+      {"kind": "actionNote", "action": "transport.playPause", "state": "playing"},
+      {"kind": "actionNote", "action": "transport.cue", "state": "cueActive"},
+      {"kind": "actionNote", "action": "transport.sync", "state": "syncOn"}
+    ]
+  },
+  "capabilities": [
+    "jogPlatters"
+  ],
+  "controls": [
+    {"id": "deck.playPause", "fig": "-", "label": "PLAY/PAUSE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 47}, "page": 10},
+    {"id": "deck.cue", "fig": "-", "label": "CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 46}, "page": 10},
+    {"id": "deck.sync", "fig": "-", "label": "SYNC", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 44}, "page": 10},
+    {"id": "deck.shift", "fig": "-", "label": "SHIFT", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 40}, "page": 10},
+    {"id": "deck.pitchBendDown", "fig": "-", "label": "PITCH BEND -", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 38}, "page": 10},
+    {"id": "deck.pitchBendUp", "fig": "-", "label": "PITCH BEND +", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 39}, "page": 10},
+    {"id": "deck.autoLoop", "deck": 1, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "l", "message": {"type": "note", "number": 34}, "page": 10},
+    {"id": "deck.autoLoop", "deck": 2, "fig": "-", "label": "AUTO LOOP", "gesture": "press", "channel": "r", "message": {"type": "note", "number": 33}, "page": 10},
+    {"id": "deck.jog.touch", "fig": "-", "label": "JOG DIAL (platter touch)", "gesture": "touch", "channel": "deck", "message": {"type": "note", "number": 63}, "page": 10},
+    {"id": "browser.load", "fig": "-", "label": "LOAD", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 50}, "page": 10},
+    {"id": "mixer.headphoneCue", "fig": "-", "label": "CH CUE", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 35}, "page": 10},
+    {"id": "browser.select", "fig": "-", "label": "BROWSE (push)", "gesture": "press", "channel": "browser", "message": {"type": "note", "number": 32}, "page": 9},
+    {"id": "mixer.headphonesMix", "fig": "-", "label": "HEADPHONES MIX", "gesture": "rotate", "channel": "browser", "message": {"type": "cc", "number": 82}, "page": 10},
+    {"id": "mixer.crossfader", "fig": "-", "label": "CROSSFADER", "gesture": "slide", "channel": "browser", "message": {"type": "cc", "number": 83}, "page": 10},
+    {"id": "browser.rotate", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 24, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "browser.rotate", "modifier": "shift", "fig": "-", "label": "BROWSE", "gesture": "rotate", "channel": "browser", "message": {"type": "relative", "number": 25, "encoding": "offsetBinary"}, "page": 5, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.loopSize", "deck": 1, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "l", "message": {"type": "relative", "number": 18, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.loopSize", "deck": 2, "fig": "-", "label": "LOOP", "gesture": "rotate", "channel": "r", "message": {"type": "relative", "number": 22, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.top", "deck": 1, "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "l", "message": {"type": "relative", "number": 36, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.top", "deck": 2, "fig": "-", "label": "JOG DIAL (platter)", "gesture": "rotate", "channel": "r", "message": {"type": "relative", "number": 42, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.side", "deck": 1, "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "l", "message": {"type": "relative", "number": 32, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.side", "deck": 2, "fig": "-", "label": "JOG DIAL (wheel side)", "gesture": "rotate", "channel": "r", "message": {"type": "relative", "number": 34, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.search", "deck": 1, "fig": "-", "label": "JOG DIAL (search mode)", "gesture": "rotate", "channel": "l", "message": {"type": "relative", "number": 40, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "deck.jog.search", "deck": 2, "fig": "-", "label": "JOG DIAL (search mode)", "gesture": "rotate", "channel": "r", "message": {"type": "relative", "number": 38, "encoding": "offsetBinary"}, "page": 10, "status": "ambiguous", "note": "The manual says the encoder is relative without giving its values. Read as an offset around 64, as Reloop's other manuals say; not checked on the unit."},
+    {"id": "mixer.trim", "deck": 1, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "l", "message": {"type": "cc", "number": 50}, "page": 10},
+    {"id": "mixer.trim", "deck": 2, "fig": "-", "label": "TRIM", "gesture": "rotate", "channel": "r", "message": {"type": "cc", "number": 66}, "page": 10},
+    {"id": "mixer.eqHigh", "deck": 1, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "l", "message": {"type": "cc", "number": 51}, "page": 10},
+    {"id": "mixer.eqHigh", "deck": 2, "fig": "-", "label": "EQ HI", "gesture": "rotate", "channel": "r", "message": {"type": "cc", "number": 67}, "page": 10},
+    {"id": "mixer.eqMid", "deck": 1, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "l", "message": {"type": "cc", "number": 52}, "page": 10},
+    {"id": "mixer.eqMid", "deck": 2, "fig": "-", "label": "EQ MID", "gesture": "rotate", "channel": "r", "message": {"type": "cc", "number": 68}, "page": 10},
+    {"id": "mixer.filter", "deck": 1, "fig": "-", "label": "FILTER", "gesture": "rotate", "channel": "l", "message": {"type": "cc", "number": 49}, "page": 10},
+    {"id": "mixer.filter", "deck": 2, "fig": "-", "label": "FILTER", "gesture": "rotate", "channel": "r", "message": {"type": "cc", "number": 64}, "page": 10},
+    {"id": "mixer.channelFader", "deck": 1, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "l", "message": {"type": "cc", "number": 55}, "page": 10},
+    {"id": "mixer.channelFader", "deck": 2, "fig": "-", "label": "CH FADER", "gesture": "slide", "channel": "r", "message": {"type": "cc", "number": 71}, "page": 10},
+    {"id": "mixer.eqLow", "deck": 1, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "l", "message": {"type": "cc", "number": 53}, "page": 10},
+    {"id": "mixer.eqLow", "deck": 2, "fig": "-", "label": "EQ LOW", "gesture": "rotate", "channel": "r", "message": {"type": "cc", "number": 69}, "page": 10, "status": "ambiguous", "note": "The chart prints channel 1 on this row. Read as channel 2, as on every other row of deck B."},
+    {"id": "deck.tempo", "deck": 1, "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "l", "message": {"type": "cc", "number": 54}, "page": 1, "note": "The most significant half is 0x36 and the least significant one 0x76, which Jenila cannot pair: only the first is read."},
+    {"id": "deck.tempo", "deck": 2, "fig": "-", "label": "TEMPO", "gesture": "slide", "channel": "r", "message": {"type": "cc", "number": 70}, "page": 10, "note": "The most significant half is 0x46 and the least significant one 0x76, which Jenila cannot pair: only the first is read."},
+    {"id": "pads.hotCue1", "fig": "-", "label": "HOT CUE 1", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 41}, "page": 10},
+    {"id": "pads.hotCue2", "fig": "-", "label": "HOT CUE 2", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 42}, "page": 10},
+    {"id": "pads.hotCue3", "fig": "-", "label": "HOT CUE 3", "gesture": "press", "channel": "deck", "message": {"type": "note", "number": 43}, "page": 10}
+  ],
+  "mapping": {
+    "id": "reloop-beatmix",
+    "name": "Beatmix",
+    "profileId": "factory.reloop-beatmix",
+    "revision": 1,
+    "updatedAt": "2026-12-25",
+    "decks": 2,
+    "perDeck": [
+      {"control": "deck.playPause", "action": "transport.playPause"},
+      {"control": "deck.cue", "action": "transport.cue", "mode": "gate"},
+      {"control": "deck.sync", "action": "transport.sync"},
+      {"control": "deck.shift", "action": "transport.shift", "mode": "gate"},
+      {"control": "deck.autoLoop", "controlDeck": true, "action": "loop.auto"},
+      {"control": "deck.jog.touch", "action": "transport.jogTouch", "mode": "gate"},
+      {"control": "browser.load", "action": "library.loadTrack"},
+      {"control": "mixer.headphoneCue", "action": "monitoring.headphoneCue"},
+      {"control": "deck.loopSize", "controlDeck": true, "action": "loop.size"},
+      {"control": "deck.jog.top", "controlDeck": true, "action": "transport.jogScratch"},
+      {"control": "deck.jog.side", "controlDeck": true, "action": "transport.jogBend"},
+      {"control": "deck.jog.search", "controlDeck": true, "action": "transport.jogSearch"},
+      {"control": "mixer.trim", "controlDeck": true, "action": "mixer.trimGain"},
+      {"control": "mixer.eqHigh", "controlDeck": true, "action": "mixer.eqHigh"},
+      {"control": "mixer.eqMid", "controlDeck": true, "action": "mixer.eqMid"},
+      {"control": "mixer.filter", "controlDeck": true, "action": "mixer.filter"},
+      {"control": "mixer.channelFader", "controlDeck": true, "action": "mixer.channelVolume"},
+      {"control": "mixer.eqLow", "controlDeck": true, "action": "mixer.eqLow"},
+      {"control": "deck.tempo", "controlDeck": true, "action": "transport.tempo"},
+      {"control": "pads.hotCue1", "action": "pads.hotCue1", "mode": "gate"},
+      {"control": "pads.hotCue2", "action": "pads.hotCue2", "mode": "gate"},
+      {"control": "pads.hotCue3", "action": "pads.hotCue3", "mode": "gate"}
+    ],
+    "global": [
+      {"control": "mixer.headphonesMix", "scope": "mixer", "action": "monitoring.cueMix"},
+      {"control": "mixer.crossfader", "scope": "mixer", "action": "crossfader"},
+      {"control": "browser.rotate", "scope": "library", "action": "browse"},
+      {"control": "browser.rotate", "scope": "library", "action": "browseFast", "modifier": "shift"}
+    ]
+  }
+}
